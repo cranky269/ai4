@@ -1,0 +1,35 @@
+<launch>
+  <arg name="ort_detector" default="false"/>
+  <arg name="model_path" default=""/>
+  <arg name="vision_imgsz" default="320"/>
+  <group>
+    <remap from="/state" to="/px4_sitl/mux_state"/>
+    <include file="$(find uav_tracking)/launch/control_mux.launch"/>
+  </group>
+  <include file="$(find uav_tracking)/launch/cluster.launch"/>
+  <include file="$(find uav_tracking)/launch/tracker.launch"/>
+  <group>
+    <remap from="/mavros/local_position/pose" to="/px4_sitl/observer_pose_world"/>
+    <remap from="/ctrl/radar" to="/px4_sitl/radar_world"/>
+    <include file="$(find uav_tracking)/launch/navigator.launch"/>
+  </group>
+  <include file="$(find uav_tracking)/launch/state_machine.launch"/>
+  <group>
+    <remap from="/ctrl/visual" to="/px4_sitl/visual_body"/>
+    <include file="$(find uav_tracking)/launch/pid_controller.launch"/>
+
+  </group>
+  <include file="$(find uav_tracking)/launch/visual_tracker.launch"/>
+  <node if="$(arg ort_detector)" pkg="uav_tracking" type="detector_node.py"
+        name="detector" required="true" output="screen"
+        launch-prefix="/usr/bin/python3 -B -u '$(find uav_sim)/../../../test/flow/M0-M4/python/run-detector-ort1.py'">
+    <env name="PYTHONPATH"
+         value="$(find uav_sim)/../../../lib/m4:$(find uav_sim)/../../../lib/m4_onnx:$(optenv PYTHONPATH)"/>
+    <env name="YOLO_CONFIG_DIR" value="$(env ROS_HOME)"/>
+    <env name="YOLO_AUTOINSTALL" value="false"/>
+    <env name="M4_TIMING_LOG" value="1"/>
+    <rosparam command="load" file="$(find uav_tracking)/config/detector.yaml"/>
+    <param name="model_path" value="$(arg model_path)"/>
+    <param name="imgsz" value="$(arg vision_imgsz)"/>
+  </node>
+</launch>

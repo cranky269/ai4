@@ -20,6 +20,10 @@
   <build_depend>xacro</build_depend>
 
   <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>mavros</exec_depend>
+  <exec_depend>mavros_msgs</exec_depend>
+  <exec_depend>rosgraph</exec_depend>
+  <exec_depend>topic_tools</exec_depend>
   <exec_depend>tf2_ros</exec_depend>
   <exec_depend>tf</exec_depend>
   <exec_depend>std_srvs</exec_depend>
@@ -39,4 +43,5 @@
   <exec_depend>xacro</exec_depend>
   <exec_depend>robot_state_publisher</exec_depend>
   <exec_depend>uav_description</exec_depend>
+  <exec_depend>uav_tracking</exec_depend>
 </package>

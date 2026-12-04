@@ -1,0 +1,31 @@
+<launch>
+  <arg name="run_dir"/>
+  <arg name="gui" default="false"/>
+  <param name="/gazebo/pub_clock_frequency" value="100"/>
+  <include file="$(find gazebo_ros)/launch/empty_world.launch">
+    <arg name="world_name" value="$(arg run_dir)/px4.world"/>
+    <arg name="server_required" value="true"/>
+    <arg name="gui" value="$(arg gui)"/>
+  </include>
+  <include file="$(find mavros)/launch/px4.launch">
+    <arg name="fcu_url" value="udp://127.0.0.1:14540@127.0.0.1:14580"/>
+    <arg name="tgt_system" value="1"/>
+    <arg name="tgt_component" value="1"/>
+  </include>
+  <node pkg="uav_sim" type="figure_eight_target.py" name="figure_eight_target" required="true" output="screen">
+    <param name="model_file" value="$(find uav_description)/models/ai4_target_iris/model.sdf"/>
+    <param name="height" value="1.42"/>
+  </node>
+  <node pkg="uav_sim" type="ray_cloud_bridge" name="ray_cloud_bridge" required="true" output="screen"
+        launch-prefix="bash $(find uav_sim)/scripts/native_gzclient.sh --wait-world-exec">
+    <rosparam command="load" file="$(arg run_dir)/radar_pose.yaml"/>
+    <param name="publish_uav_pose" value="true"/>
+    <param name="gazebo_topic" value="/gazebo/base_scene/static_uav/base_link/ray_3d/scan"/>
+  </node>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="px4_radar_mount"
+        args="0.30 0 0.12 0 0 0 1 uav_base_link radar_link"/>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="px4_camera_mount"
+        args="0.20 0 0.12 -0.5 0.5 -0.5 0.5 uav_base_link uav_camera_optical_frame"/>
+  <node pkg="topic_tools" type="relay" name="px4_camera_info" args="/uav/front_camera/camera_info /camera/camera_info"/>
+  <node pkg="topic_tools" type="relay" name="px4_camera" args="/uav/front_camera/image_raw /camera/image_raw"/>
+</launch>
