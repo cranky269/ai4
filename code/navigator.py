@@ -150,12 +150,14 @@ def on_timer(
     tracks: List[Track],
     valid_age: float,
     last_cmd: Optional[PositionCommand],
-    current_pose: Pose,
+    current_pose: Optional[Pose],
     hold_timeout: float = NAVIGATOR_HOLD_TIMEOUT,
-) -> PositionCommand:
+) -> Optional[PositionCommand]:
     """时钟层三选一：新鲜航点、短时重发、长时当前位置保持。
 
     valid_age 是距上次非空输入的时间；断流后的非空缓存也会超时。
+    新鲜航点和短时重发不依赖位姿；只有长时丢失需要有效位姿。没有位姿时
+    返回 ``None``，由节点保持安全静默，不伪造悬停位置。
     """
     if not _is_number(valid_age):
         if _reject("on_timer: valid_age 必须为非负有限数值或 inf"):
@@ -176,4 +178,7 @@ def on_timer(
         if isinstance(last_cmd, PositionCommand):
             return last_cmd
         return send_waypoint(last_cmd)
-    return hover_setpoint(current_pose)
+    pose = _as_pose(current_pose)
+    if pose is None:
+        return None
+    return hover_setpoint(pose)

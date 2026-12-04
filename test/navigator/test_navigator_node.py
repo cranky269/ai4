@@ -88,9 +88,7 @@ def test_topics_are_intermediate_radar_only_and_rate_is_50hz():
     assert NAVIGATOR_RATE_HZ == 50.0
 
 
-@pytest.mark.parametrize("send_empty", [False, True], ids=["upstream_silent", "empty_array"])
-def test_valid_target_then_loss_enters_hover(monkeypatch, send_empty):
-    # Exercise the real node callbacks with ROS messages, but no master or real timer.
+def _node_without_ros_transport(monkeypatch):
     clock = [10.0]
     published = []
     monkeypatch.setattr(rospy.Time, "now", lambda: rospy.Time.from_sec(clock[0]))
@@ -99,7 +97,101 @@ def test_valid_target_then_loss_enters_hover(monkeypatch, send_empty):
     monkeypatch.setattr(rospy, "Subscriber", lambda *a, **kw: None)
     monkeypatch.setattr(rospy, "Timer", lambda *a, **kw: None)
     monkeypatch.setattr(rospy, "loginfo", lambda *a, **kw: None)
-    instance = navigator_node.NavigatorNode()
+    return navigator_node.NavigatorNode(), clock, published
+
+
+def test_fresh_track_without_pose_publishes_target(monkeypatch):
+    instance, _clock, published = _node_without_ros_transport(monkeypatch)
+    msg = TrackArray()
+    msg.tracks.append(_message_track())
+    instance.on_tracks(msg)
+
+    instance.on_timer(None)
+
+    assert len(published) == 1
+    target = published[-1]
+    assert (target.position.x, target.position.y, target.position.z) == (1.0, 2.0, 3.0)
+    assert target.coordinate_frame == PositionTarget.FRAME_LOCAL_NED
+    assert target.type_mask == 3576
+
+
+@pytest.mark.parametrize("send_empty", [False, True], ids=["upstream_silent", "empty_array"])
+def test_short_loss_without_pose_repeats_last_command(monkeypatch, send_empty):
+    instance, clock, published = _node_without_ros_transport(monkeypatch)
+    msg = TrackArray()
+    msg.tracks.append(_message_track())
+    instance.on_tracks(msg)
+    instance.on_timer(None)
+    first = published[-1]
+
+    clock[0] += instance.hold_timeout / 2.0
+    if send_empty:
+        instance.on_tracks(TrackArray())
+    instance.on_timer(None)
+
+    assert len(published) == 2
+    assert published[-1] == first
+    assert instance._last_valid_time.to_sec() == 10.0
+
+
+def test_long_loss_without_pose_is_silent_and_does_not_fake_origin(monkeypatch):
+    instance, clock, published = _node_without_ros_transport(monkeypatch)
+    msg = TrackArray()
+    msg.tracks.append(_message_track())
+    instance.on_tracks(msg)
+    instance.on_timer(None)
+    assert len(published) == 1
+
+    clock[0] += instance.hold_timeout + 0.01
+    instance.on_timer(None)
+
+    assert len(published) == 1
+
+
+def test_no_track_and_no_pose_is_silent_then_pose_enables_hover(monkeypatch):
+    instance, _clock, published = _node_without_ros_transport(monkeypatch)
+    instance.on_timer(None)
+    assert published == []
+
+    pose = PoseStamped()
+    pose.pose.position.x, pose.pose.position.y, pose.pose.position.z = (4.0, -2.0, 1.5)
+    instance.on_pose(pose)
+    instance.on_timer(None)
+
+    assert len(published) == 1
+    hover = published[-1]
+    assert (hover.position.x, hover.position.y, hover.position.z) == (4.0, -2.0, 1.5)
+    assert hover.coordinate_frame == PositionTarget.FRAME_LOCAL_NED
+    assert hover.type_mask == 3576
+
+
+def test_pose_recovery_after_long_loss_enables_hover(monkeypatch):
+    instance, clock, published = _node_without_ros_transport(monkeypatch)
+    msg = TrackArray()
+    msg.tracks.append(_message_track())
+    instance.on_tracks(msg)
+    instance.on_timer(None)
+
+    clock[0] += instance.hold_timeout + 0.01
+    instance.on_timer(None)
+    assert len(published) == 1
+
+    pose = PoseStamped()
+    pose.pose.position.x, pose.pose.position.y, pose.pose.position.z = (4.0, -2.0, 1.5)
+    instance.on_pose(pose)
+    instance.on_timer(None)
+
+    assert len(published) == 2
+    hover = published[-1]
+    assert (hover.position.x, hover.position.y, hover.position.z) == (4.0, -2.0, 1.5)
+    assert hover.coordinate_frame == PositionTarget.FRAME_LOCAL_NED
+    assert hover.type_mask == 3576
+
+
+@pytest.mark.parametrize("send_empty", [False, True], ids=["upstream_silent", "empty_array"])
+def test_valid_target_then_loss_enters_hover(monkeypatch, send_empty):
+    # Exercise the real node callbacks with ROS messages, but no master or real timer.
+    instance, clock, published = _node_without_ros_transport(monkeypatch)
     pose = PoseStamped()
     pose.pose.position.x, pose.pose.position.y, pose.pose.position.z = (4.0, -2.0, 1.5)
     instance.on_pose(pose)
