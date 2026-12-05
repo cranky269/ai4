@@ -20,6 +20,12 @@ Iris `base_link`。Ray 使用项目默认的 0.02 米径向高斯标准差。场
 Classic 的 TCP 插件对 `inet_addr` 结果再次调用 `htonl`，本机小端版本在生成场景时
 按这一实现配置模拟器回环绑定。MAVROS 连接串直接指定两个回环地址。
 
+M0 的 `--sim-gnss-height-accuracy` 通过该启动入口加载本地 Classic GPS 插件，并在
+EKF2 启动前设置 GNSS 位置噪声下限。Gazebo GPS 继续使用原有噪声及延迟，垂直精度
+声明从 1 m 改为 0.10 m。PX4 v1.14.0 取垂直精度与 `1.5 × EKF2_GPS_P_NOISE` 的
+较大值，故两处合起来调整 GNSS 高度观测方差。水平精度声明 1 m 仍决定水平融合权重。
+配置限于该仿真机型。省略选项可运行原生参数基线。
+
 ## 位姿和命令边界
 
 `/mavros/local_position/pose` 保留 native local ENU / body FLU。

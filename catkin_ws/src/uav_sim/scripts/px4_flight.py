@@ -64,6 +64,7 @@ class Flight:
         self.estimator = None
         self.local = None
         self.truth = None
+        self.truth_sample = None
         self.target = None
         self.frame = None
         self.pose_wall = 0.0
@@ -150,7 +151,10 @@ class Flight:
 
     def on_truth(self, data):
         if "static_uav" in data.name:
-            self.truth = data.pose[data.name.index("static_uav")]
+            index = data.name.index("static_uav")
+            self.truth = data.pose[index]
+            self.truth_sample = (time.monotonic(), rospy.Time.now().to_sec(),
+                                 self.truth, data.twist[index])
         if "target_uav" in data.name:
             self.target = data.pose[data.name.index("target_uav")]
 
@@ -284,7 +288,8 @@ class Flight:
         return self.wait(check, 40 if landing else 20, phase, allow_stop=landing)
 
     def fly(self, seconds, vision, check_loss):
-        if not self.wait(lambda: self.valid() and self.truth is not None and
+        if not self.wait(lambda: self.valid() and self.estimator.pos_horiz_abs_status_flag
+                         and self.truth is not None and
                          self.extended.landed_state == ExtendedState.LANDED_STATE_ON_GROUND,
                          120, "WAIT_EKF"):
             return
@@ -302,16 +307,29 @@ class Flight:
         check_graph()
         offsets = []
         stamp = None
-        calibration_start = rospy.Time.now().to_sec()
+        calibration_start = None
 
         def calibrated():
-            nonlocal stamp
-            local = self.local
-            if self.valid() and local.header.stamp != stamp:
+            nonlocal stamp, calibration_start
+            local, truth = self.local, self.truth_sample
+            if (not self.valid() or not self.estimator.pos_horiz_abs_status_flag
+                    or self.estimator.gps_glitch_status_flag
+                    or self.extended.landed_state != ExtendedState.LANDED_STATE_ON_GROUND
+                    or not truth or time.monotonic() - truth[0] > 0.5
+                    or math.dist(xyz(truth[3].linear), (0, 0, 0)) > 0.05):
+                offsets.clear()
+                calibration_start = None
+                return False
+            if abs(local.header.stamp.to_sec() - truth[1]) > 0.10:
+                return False
+            if local.header.stamp != stamp:
                 stamp = local.header.stamp
-                offsets.append(tuple(a - b for a, b in zip(xyz(self.truth.position),
+                if calibration_start is None:
+                    calibration_start = stamp.to_sec()
+                offsets.append(tuple(a - b for a, b in zip(xyz(truth[2].position),
                                                            xyz(local.pose.position))))
-            return len(offsets) >= 20 and rospy.Time.now().to_sec() - calibration_start >= 2
+            return (len(offsets) >= 20 and calibration_start is not None
+                    and stamp.to_sec() - calibration_start >= 2)
 
         if not self.wait(calibrated, 20, "ALIGN"):
             return
@@ -349,6 +367,11 @@ class Flight:
         if not self.request(lambda: self.arm(True), lambda: self.state.armed and
                             self.state.mode == "OFFBOARD", "ARM"):
             return
+
+        self.fly_goals((x, y, z), heading, seconds, vision, check_loss, check_graph)
+
+    def fly_goals(self, start, heading, seconds, vision, check_loss, check_graph):
+        x, y, z = start
 
         def reached(goal):
             if not self.state.armed or self.state.mode != "OFFBOARD":
@@ -421,7 +444,7 @@ class Flight:
                         print("PX4 confirms on ground and disarmed", flush=True)
 
 
-def main():
+def main(flight_class=Flight):
     run, mode, seconds, check_loss, vision_imgsz, *model = sys.argv[1:]
     stop = False
 
@@ -441,7 +464,7 @@ def main():
             raise RuntimeError("isolated ROS master did not start")
         time.sleep(0.2)
     rospy.init_node("px4_business_flight" if mode == "business" else "px4_basic_test", disable_signals=True)
-    flight = Flight(Path(run), mode == "business")
+    flight = flight_class(Path(run), mode == "business")
     flight.stop = stop
     for sig in (signal.SIGINT, signal.SIGTERM):
         signal.signal(sig, lambda *_: setattr(flight, "stop", True))
