@@ -19,9 +19,11 @@ from prepare_px4_scene import generate
 from build_px4_gnss_plugin import PLUGIN, VERTICAL_ACCURACY_M, build_overlay
 
 
-def position_test_startup(build, run, ground_effect_dz, baro_noise, gnss_epv=None):
-    """Apply the Classic Iris test calibration before EKF2 starts."""
-    if ground_effect_dz is None and baro_noise is None and gnss_epv is None:
+def position_test_startup(build, run, ground_effect_dz, baro_noise, gnss_epv=None,
+                          mpc_xy_vel_max=None, gnd_eff_dz=None):
+    """在 EKF2 启动前写入测试/覆写参数；任一参数非空即生成定制 rcS。"""
+    if (ground_effect_dz is None and baro_noise is None and gnss_epv is None
+            and mpc_xy_vel_max is None and gnd_eff_dz is None):
         return []
     source = build / "etc/init.d-posix/rcS"
     startup = source.read_text()
@@ -37,6 +39,11 @@ def position_test_startup(build, run, ground_effect_dz, baro_noise, gnss_epv=Non
         # GNSS height has a floor of 1.5 * EKF2_GPS_P_NOISE in v1.14.
         # Classic's unchanged horizontal accuracy (1 m) still sets XY variance.
         settings.append(f"param set EKF2_GPS_P_NOISE {gnss_epv / 1.5:.6f} || exit 1")
+    if mpc_xy_vel_max is not None:
+        # 用 param set（非 set-default）插在 anchor 后执行，覆盖 parameters_backup.bson。
+        settings.append(f"param set MPC_XY_VEL_MAX {mpc_xy_vel_max} || exit 1")
+    if gnd_eff_dz is not None:
+        settings.append(f"param set EKF2_GND_EFF_DZ {gnd_eff_dz} || exit 1")
     script = run / "px4-position-test.rcS"
     script.write_text(startup.replace(anchor, anchor + "\n".join(settings) + "\n"))
     return ["-s", str(script)]
@@ -142,8 +149,14 @@ def capture_batch(args, scenarios):
                        "--capture-count", str(args.capture_count)]
             if args.capture_scenes:
                 command += ["--capture-scenes", str(args.capture_scenes.resolve())]
-            if args.gui:
-                command.append("--gui")
+            if args.gazebo_gui:
+                command.append("--gazebo-gui")
+            if args.viewer:
+                command.append("--viewer")
+            for option, value in (("--mpc-xy-vel-max", args.mpc_xy_vel_max),
+                                  ("--ekf2-gnd-eff-dz", args.ekf2_gnd_eff_dz)):
+                if value is not None:
+                    command.extend((option, str(value)))
             if args.trace_resources:
                 command.append("--trace-resources")
             with subprocess.Popen(command, start_new_session=True) as child:
@@ -182,7 +195,11 @@ def main():
                         help="Use the M0 Classic Iris GNSS height accuracy profile")
     parser.add_argument("--trace-resources", action="store_true")
     parser.add_argument("--gui", action="store_true",
-                        help="Open Gazebo and the camera and radar windows in basic/capture mode")
+                        help="兼容旧参数：等价于同时开启 --gazebo-gui 与 --viewer")
+    parser.add_argument("--gazebo-gui", action="store_true",
+                        help="开启 Gazebo 图形界面（gzclient）；与传感器查看器相互独立")
+    parser.add_argument("--viewer", action="store_true",
+                        help="开启传感器查看器窗口（相机画面 + world 系雷达点云）；与 Gazebo 界面相互独立")
     parser.add_argument("--world-x", type=float, default=0.7)
     parser.add_argument("--world-y", type=float, default=0.45)
     parser.add_argument("--world-z", type=float, default=0.16)
@@ -191,6 +208,10 @@ def main():
     parser.add_argument("--position-hold-sim", type=float, default=0,
                         help="Position test: minimum fixed hold in simulation seconds")
     parser.add_argument("--check-setpoint-loss", action="store_true", help="Basic test: stop setpoints and observe PX4 failsafe")
+    parser.add_argument("--mpc-xy-vel-max", type=float,
+                        help="启动前 rcS 注入 MPC_XY_VEL_MAX（m/s），覆盖 parameters_backup.bson 中的旧值")
+    parser.add_argument("--ekf2-gnd-eff-dz", type=float,
+                        help="启动前 rcS 注入 EKF2_GND_EFF_DZ（m）；任意模式可用，可与 --sim-gnss-height-accuracy 共存")
     parser.add_argument("--radar-only", action="store_true", help="Business diagnostic without live detections")
     parser.add_argument("--vision-imgsz", type=int, choices=(320, 640), default=320,
                         help="Detector input size; camera resolution stays at 640x480")
@@ -208,6 +229,9 @@ def main():
     parser.add_argument("--capture-count", type=int, default=30)
     parser.add_argument("--capture-output", type=Path)
     args = parser.parse_args()
+    if args.gui:  # 向后兼容：旧的 --gui 等价于同时开 Gazebo 界面与传感器查看器
+        args.gazebo_gui = True
+        args.viewer = True
     config = args.root / "catkin_ws/src/uav_sim/config"
     profile = args.radar_profile or ("legacy" if args.mode in ("position-test", "business") else "long")
     radar = (args.radar_config.resolve() if args.radar_config else
@@ -239,7 +263,7 @@ def main():
         if output and (args.root / "data").resolve() not in output.parents:
             parser.error("--capture-output must be a new directory below data/")
         capture = dict(scene_id=args.capture_scene, scene=scene, coordinates=scenarios["coordinates"],
-                       camera_profile=args.capture_camera, gui=args.gui,
+                       camera_profile=args.capture_camera, gui=args.viewer,
                        capture_start_sim=args.capture_start_sim, capture_rate_hz=args.capture_rate_hz,
                        capture_count=args.capture_count,
                        observer_spawn=[args.world_x, args.world_y, args.world_z, args.world_yaw],
@@ -253,6 +277,11 @@ def main():
     ):
         if value is not None and (args.mode != "position-test" or not minimum <= value <= maximum):
             parser.error(f"{option} requires position-test and {minimum}–{maximum} m")
+    if args.ekf2_gnd_eff_dz is not None:
+        if not 0 <= args.ekf2_gnd_eff_dz <= 10:
+            parser.error("--ekf2-gnd-eff-dz must be within 0–10 m")
+        if args.position_ground_effect_dz is not None:
+            parser.error("use either --ekf2-gnd-eff-dz or --position-ground-effect-dz, not both")
     if args.mode == "business":
         if args.radar_only == bool(args.model_path):
             parser.error("business mode requires either --radar-only or --model-path")
@@ -275,9 +304,7 @@ def main():
                    if args.sim_gnss_height_accuracy else None)
         if args.model_path:
             args.model_path = args.model_path.resolve()
-            subprocess.run(["bash", str(args.root / "test/flow/M0-M4/run.sh"),
-                            "--model", str(args.model_path), "--check"],
-                           check=True, timeout=60)
+            # 已改用 ultralytics .pt 加载（见 px4_business.launch），不再做 onnx SHA 校验
         run = data / datetime.datetime.now().strftime("%Y%m%d-%H%M%S-%f")
         run.mkdir()
         (run / "px4").mkdir()
@@ -306,7 +333,8 @@ def main():
             target_args.append(f"target_config:={target}")
         startup = position_test_startup(args.build, run, args.position_ground_effect_dz,
                                         args.position_baro_noise,
-                                        VERTICAL_ACCURACY_M if overlay else None)
+                                        VERTICAL_ACCURACY_M if overlay else None,
+                                        args.mpc_xy_vel_max, args.ekf2_gnd_eff_dz)
         if overlay:
             (run / "classic-gps-overlay.txt").write_text(str(overlay / PLUGIN) + "\n")
         children = []
@@ -333,7 +361,7 @@ def main():
                 scene_env = dict(os.environ)
                 scene_env["GAZEBO_PLUGIN_PATH"] = f"{overlay}:{os.environ['GAZEBO_PLUGIN_PATH']}"
             start("scene", ["roslaunch", "uav_sim", "px4_scene.launch",
-                            f"run_dir:={run}", f"gui:={str(args.gui).lower()}", *target_args], env=scene_env)
+                            f"run_dir:={run}", f"gui:={str(args.gazebo_gui).lower()}", *target_args], env=scene_env)
             start("px4", [str(args.build / "bin/px4"), "-d", *startup, str(args.build / "etc")],
                   run / "px4")
             cmd = [sys.executable, str(Path(__file__).with_name("px4_flight.py")),
@@ -346,7 +374,7 @@ def main():
                 cmd[1] = str(Path(__file__).with_name("px4_capture.py"))
             if args.model_path:
                 cmd.append(str(args.model_path.resolve()))
-            if args.gui and args.mode != "business":
+            if args.viewer:
                 viewer_command = ["rosrun", "uav_sim", "sensor_viewer.py", "--run", str(run)]
                 if args.mode in ("basic", "capture"):
                     viewer_command.append("--separate-windows")

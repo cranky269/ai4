@@ -21,10 +21,9 @@
   </group>
   <include file="$(find uav_tracking)/launch/visual_tracker.launch"/>
   <node if="$(arg ort_detector)" pkg="uav_tracking" type="detector_node.py"
-        name="detector" required="true" output="screen"
-        launch-prefix="/usr/bin/python3 -B -u '$(find uav_sim)/../../../test/flow/M0-M4/python/run-detector-ort1.py'">
+        name="detector" required="true" output="screen">
     <env name="PYTHONPATH"
-         value="$(find uav_sim)/../../../lib/m4:$(find uav_sim)/../../../lib/m4_onnx:$(optenv PYTHONPATH)"/>
+         value="$(find uav_sim)/../../../lib/m4:$(optenv PYTHONPATH)"/>
     <env name="YOLO_CONFIG_DIR" value="$(env ROS_HOME)"/>
     <env name="YOLO_AUTOINSTALL" value="false"/>
     <env name="M4_TIMING_LOG" value="1"/>

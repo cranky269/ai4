@@ -147,9 +147,6 @@ class NavigatorNode:
 
     def on_timer(self, _event):
         """50Hz 时钟层：生成并发布唯一的中间雷达指令。"""
-        if self._current_pose is None:
-            # 没有当前位置时不能构造可靠的长时悬停点；不发布伪造位置。
-            return
         if self._last_valid_time is None:
             valid_age = float("inf")
         else:
@@ -162,6 +159,9 @@ class NavigatorNode:
             self._current_pose,
             self.hold_timeout,
         )
+        if command is None:
+            # 只有长时丢失需要当前位置；无位姿时不伪造悬停点。
+            return
         self._last_waypoint = command
         self.pub.publish(position_command_to_position_target(command))
 

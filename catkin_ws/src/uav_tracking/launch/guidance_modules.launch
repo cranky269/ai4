@@ -14,6 +14,10 @@
        注：detector 的 model_path 默认取 config/detector.yaml 里的 "yolov8n.pt"，
        按「启动时的工作目录」解析；跨目录启动时可单独覆盖：
          roslaunch uav_tracking detector.launch model_path:=/abs/path/yolov8n.pt -->
-  <include file="$(find uav_tracking)/launch/detector.launch" />
+  <!-- detector 模型已指向仓库根 models/yolo11s-drone-best.pt（M4 实测模型，HuggingFace 下载，
+       sha256=337390e1...，见 design_module/M4/模块说明文档/模型与依赖.md） -->
+  <include file="$(find uav_tracking)/launch/detector.launch">
+    <arg name="model_path" value="$(find uav_tracking)/../../../models/yolo11s-drone-best.pt"/>
+  </include>
   <include file="$(find uav_tracking)/launch/visual_tracker.launch" />
 </launch>

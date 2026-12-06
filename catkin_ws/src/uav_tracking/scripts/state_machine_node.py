@@ -136,7 +136,9 @@ class StateMachineNode:
         self._visual_tracks = []
         self._radar_tracks = []
 
-        self.pub = rospy.Publisher(TOPIC_STATE, String, queue_size=QUEUE_SIZE)
+        # latch=True：让后启动的订阅者（如 live_panel / 重启的 control_mux）能立即
+        # 收到「当前状态」，而非只在状态变化时才能收到（/state 是状态话题，黑板语义）。
+        self.pub = rospy.Publisher(TOPIC_STATE, String, queue_size=QUEUE_SIZE, latch=True)
         rospy.Subscriber(TOPIC_DETECTIONS, Detections, self.on_detections,
                          queue_size=QUEUE_SIZE)
         rospy.Subscriber(TOPIC_VISUAL_TRACKS, VisualTrackArray,

@@ -48,6 +48,34 @@ def test_on_timer_short_loss_repeats_last_position_command():
     assert out == last
 
 
+def test_on_timer_fresh_track_does_not_require_pose():
+    out = navigator.on_timer(
+        [_track(3, 4, (10, 20, 5))],
+        valid_age=0.0,
+        last_cmd=None,
+        current_pose=None,
+    )
+    assert isinstance(out, PositionCommand)
+    assert out.position == (10.0, 20.0, 5.0)
+    assert out.coordinate_frame == 1
+    assert out.type_mask == 3576
+
+
+def test_on_timer_short_loss_does_not_require_pose():
+    last = navigator.send_waypoint(Waypoint(position=(5.0, 6.0, 7.0), yaw=0.0))
+    assert navigator.on_timer(
+        [], valid_age=0.5, last_cmd=last, current_pose=None, hold_timeout=0.5
+    ) == last
+
+
+@pytest.mark.parametrize("valid_age", [0.51, float("inf")])
+def test_on_timer_long_loss_without_pose_is_silent(valid_age):
+    last = navigator.send_waypoint(Waypoint(position=(5.0, 6.0, 7.0), yaw=0.0))
+    assert navigator.on_timer(
+        [], valid_age=valid_age, last_cmd=last, current_pose=None, hold_timeout=0.5
+    ) is None
+
+
 def test_on_timer_long_loss_holds_current_pose():
     out = navigator.on_timer(
         [], valid_age=0.51,

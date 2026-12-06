@@ -90,3 +90,9 @@ bash scripts/冲突库下载/install_m0_deps.sh --check
 - [PX4 位置控制检查](../../../test/uav_sim/px4_sitl/check_position.py) 由启动脚本的 `--mode position-test --sim-gnss-height-accuracy` 运行。加 `--position-hold-sim 600` 验证 600 仿真秒固定保持及 0.18 m 真值误差，记录位置真值、遥测、节点图和传感器 bag。需要时可加 `--trace-resources` 保存进程资源轨迹。
 - [传感器回读](../../../test/uav_sim/px4_sitl/inspect_position_sensors.py) 接受位置测试运行目录和 `--total-check`，导出 PNG、NPZ 和配对记录。[位置与 ULog 审计](../../../test/uav_sim/px4_sitl/audit_position.py) 使用安装脚本的 `--position-audit` 隔离依赖，运行时将 `lib/venv/position_audit` 加入 `PYTHONPATH`。
 - [雷达 world 回归](../../../test/uav_sim/radar_pose/README.md) 包含物理步真值对照、真实扫描 XYZ 独立重建和离线记录器测试。
+
+## 联调启动选项
+
+`--gui` 同时启用 Gazebo 和实时传感器窗口。联调时也可单独用 `--gazebo-gui` 开启 Gazebo，或用 `--viewer` 开启相机与 world 雷达点云。基础和采集模式的相机与雷达使用独立显示窗口。
+
+上游联调参数 `--mpc-xy-vel-max`（m/s）和 `--ekf2-gnd-eff-dz`（m）写入本轮 PX4 启动脚本。默认不覆写，后者与位置测试参数 `--position-ground-effect-dz` 互斥。联调入口见 [M7–M8 测试说明](../../../test/flow/M7-M8/readme.md)。
