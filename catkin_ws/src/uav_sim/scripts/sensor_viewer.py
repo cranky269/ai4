@@ -67,7 +67,7 @@ class Window(QtWidgets.QMainWindow):
   else:
    for w in (self.mode,self.prev,self.next,self.play,self.slider):w.setEnabled(False)
    self.pending={};self.pending_lock=threading.Lock()
-   self.subs=[rospy.Subscriber('/camera/image_raw',Image,lambda m:self.receive_latest('camera',m),queue_size=1,buff_size=4*1024*1024),rospy.Subscriber('/radar/points',PointCloud2,lambda m:self.receive_latest('radar',m),queue_size=1)]
+   self.subs=[rospy.Subscriber('/camera/image_raw',Image,lambda m:self.receive_latest('camera',m),queue_size=1,buff_size=8*1024*1024),rospy.Subscriber('/radar/points',PointCloud2,lambda m:self.receive_latest('radar',m),queue_size=1)]
    self.live_timer=QtCore.QTimer();self.live_timer.timeout.connect(self.flush_live);self.live_timer.start(100)
    rospy.set_param('~ready',True)
  def receive_latest(self,kind,msg):
@@ -163,11 +163,26 @@ class Window(QtWidgets.QMainWindow):
    assert advanced
   QtCore.QTimer.singleShot(1500,finish)
 if __name__=='__main__':
- p=argparse.ArgumentParser();p.add_argument('--run');p.add_argument('--offline',action='store_true');p.add_argument('--self-test',action='store_true');args,_=p.parse_known_args()
+ p=argparse.ArgumentParser()
+ p.add_argument('--run')
+ p.add_argument('--offline',action='store_true')
+ p.add_argument('--self-test',action='store_true')
+ p.add_argument('--separate-windows',action='store_true')
+ args,_=p.parse_known_args()
  rospy.init_node('sensor_viewer',disable_signals=True)
  run=args.run or rospy.get_param('~run_dir')
- app=QtWidgets.QApplication(sys.argv);window=Window(run,args.offline,args.self_test);window.show()
- if not args.offline:
+ app=QtWidgets.QApplication(sys.argv);window=Window(run,args.offline,args.self_test)
+ if args.separate_windows:
+  camera_window = QtWidgets.QMainWindow()
+  camera_window.setWindowTitle('AI4 Live Camera')
+  camera_window.setCentralWidget(window.image)
+  camera_window.resize(840, 500)
+  window.setWindowTitle('AI4 Radar Point Cloud')
+  window.resize(920, 680)
+  camera_window.show()
+ window.show()
+ layout_process = None
+ if not args.offline and not args.separate_windows:
   # Window discovery and Gazebo transport may wait: keep them off the Qt thread.
   layout_log=(Path(run)/'layout.log').open('w')
   layout_process=subprocess.Popen([sys.executable,str(Path(__file__).with_name('teaching_capture.py')),'layout-live',run],stdout=layout_log,stderr=subprocess.STDOUT)
@@ -181,7 +196,7 @@ if __name__=='__main__':
  # process rather than invoking unsafe SIP destructors. Preserve Qt's exit code.
  timer.stop();window.timer.stop();window.evidence.stop()
  if hasattr(window,'live_timer'):window.live_timer.stop()
- if not args.offline and layout_process.poll() is None:layout_process.terminate()
+ if layout_process is not None and layout_process.poll() is None:layout_process.terminate()
  for sub in getattr(window,'subs',[]):sub.unregister()
  window.manager.stopUpdate()
  rospy.signal_shutdown('viewer closed')

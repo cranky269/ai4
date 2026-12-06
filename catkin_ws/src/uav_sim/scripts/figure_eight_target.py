@@ -22,7 +22,8 @@ class FigureEightTarget:
         self.ay = float(rospy.get_param('~scale_y', 0.9))
         self.period = float(rospy.get_param('~period', 12.0))
         self.hz = float(rospy.get_param('~update_rate', 20.0))
-        values = [self.cx, self.cy, self.height, self.ax, self.ay, self.period, self.hz]
+        self.yaw = float(rospy.get_param("~yaw", 0.0))
+        values = [self.yaw, self.cx, self.cy, self.height, self.ax, self.ay, self.period, self.hz]
         if not all(math.isfinite(v) for v in values) or min(self.height, self.ax, self.ay, self.period, self.hz) <= 0:
             raise ValueError('轨迹参数须有限，尺度/高度/周期/频率必须为正')
         # 对本轮默认模型碰撞尺寸及观测机位置作保守安全检查。
@@ -67,7 +68,8 @@ class FigureEightTarget:
         get_state = rospy.ServiceProxy('/gazebo/get_model_state', GetModelState)
         pose = Pose()
         pose.position.x, pose.position.y, pose.position.z = self.cx, self.cy, self.height
-        pose.orientation.w = 1.0
+        pose.orientation.z = math.sin(self.yaw / 2)
+        pose.orientation.w = math.cos(self.yaw / 2)
         sdf = Path(rospy.get_param('~model_file')).read_text()
         response = spawn(self.name, sdf, '/target', pose, 'world')
         if not response.success:
@@ -93,7 +95,7 @@ class FigureEightTarget:
             command.pose.position.x = self.cx + self.ax * math.sin(phase)
             command.pose.position.y = self.cy + self.ay * math.sin(2 * phase)
             command.pose.position.z = self.height
-            command.pose.orientation.w = 1.0
+            command.pose.orientation = pose.orientation
             with self.lock:
                 if self.paused:
                     continue

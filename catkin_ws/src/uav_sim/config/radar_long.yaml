@@ -1,0 +1,13 @@
+# EchoFlight 参数参考的几何回波仿真，窄扇区高密度 Ray。
+horizontal_samples: 57
+horizontal_min_angle: -0.061086523819801536
+horizontal_max_angle: 0.061086523819801536
+vertical_samples: 121
+vertical_min_angle: -0.026179938779914945
+vertical_max_angle: 0.026179938779914945
+range_min: 0.1
+range_max: 225
+range_resolution: 0.001
+update_rate: 2
+noise_stddev: 0.02
+noise_mean: 0.0

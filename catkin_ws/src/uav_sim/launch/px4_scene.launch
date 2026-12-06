@@ -1,6 +1,7 @@
 <launch>
   <arg name="run_dir"/>
   <arg name="gui" default="false"/>
+  <arg name="target_config" default=""/>
   <param name="/gazebo/pub_clock_frequency" value="100"/>
   <include file="$(find gazebo_ros)/launch/empty_world.launch">
     <arg name="world_name" value="$(arg run_dir)/px4.world"/>
@@ -14,7 +15,8 @@
   </include>
   <node pkg="uav_sim" type="figure_eight_target.py" name="figure_eight_target" required="true" output="screen">
     <param name="model_file" value="$(find uav_description)/models/ai4_target_iris/model.sdf"/>
-    <param name="height" value="1.42"/>
+    <param if="$(eval arg('target_config') == '')" name="height" value="1.42"/>
+    <rosparam if="$(eval arg('target_config') != '')" command="load" file="$(arg target_config)"/>
   </node>
   <node pkg="uav_sim" type="ray_cloud_bridge" name="ray_cloud_bridge" required="true" output="screen"
         launch-prefix="bash $(find uav_sim)/scripts/native_gzclient.sh --wait-world-exec">

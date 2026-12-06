@@ -13,6 +13,8 @@ import subprocess
 import sys
 import time
 
+import yaml
+
 from prepare_px4_scene import generate
 from build_px4_gnss_plugin import PLUGIN, VERTICAL_ACCURACY_M, build_overlay
 
@@ -45,7 +47,12 @@ def check_ports():
                         (socket.SOCK_DGRAM, (14540, 14580, 18570, 14280, 13030))):
         for port in ports:
             with socket.socket(socket.AF_INET, kind) as probe:
-                probe.bind(("0.0.0.0", port))
+                if kind == socket.SOCK_STREAM:
+                    probe.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+                try:
+                    probe.bind(("0.0.0.0", port))
+                except OSError as exc:
+                    raise RuntimeError(f"could not reserve local PX4 session port {port}: {exc}") from exc
 
 
 def stop_group(child):
@@ -85,11 +92,88 @@ def process_sample(children):
     return dict(wall=time.monotonic(), processes=records)
 
 
+def capture_batch(args, scenarios):
+    output = (args.root / args.capture_output).resolve() if args.capture_output else (
+        args.root / "data/px4_sitl" / datetime.datetime.now().strftime("capture-%Y%m%d-%H%M%S-%f"))
+    if (args.root / "data").resolve() not in output.parents:
+        raise ValueError("batch output must be a new directory below data/")
+    output.mkdir(parents=True, exist_ok=args.capture_resume)
+    config = dict(scenarios=scenarios, camera_profile=args.capture_camera, capture_start_sim=args.capture_start_sim,
+                  capture_rate_hz=args.capture_rate_hz, capture_count=args.capture_count,
+                  radar=Path(args.radar_config).read_text())
+    plan = output / "batch-plan.json"
+    if plan.exists():
+        saved_plan = json.loads(plan.read_text())
+        saved_plan.setdefault("camera_profile", "wide")
+        if saved_plan != config:
+            raise ValueError("capture resume requires the original scene, timing and radar configuration")
+    else:
+        plan.write_text(json.dumps(config, indent=2))
+    index_path = output / "batch.jsonl"
+    previous = ({row["scene_id"]: row for row in map(json.loads, index_path.read_text().splitlines())}
+                if args.capture_resume and index_path.exists() else {})
+    print(f"Capture batch directory: {output}", flush=True)
+    with index_path.open("a" if args.capture_resume else "x") as index:
+        failed = False
+        for scene in scenarios["scenes"]:
+            if not scene or Path(scene).name != scene or scene in (".", ".."):
+                raise ValueError(f"invalid scene directory: {scene}")
+            prior = previous.get(scene)
+            folder = output / scene
+            if prior and prior["exit_code"] == 0:
+                completed = output / prior.get("directory", scene)
+                saved_config = json.loads((completed / "configuration.json").read_text())
+                saved_result = json.loads((completed / "result.json").read_text())
+                if (saved_config["scene"] == scenarios["scenes"][scene] and
+                        saved_config.get("camera_profile", "wide") == args.capture_camera and
+                        all(saved_config[key] == config[key] for key in
+                            ("capture_start_sim", "capture_rate_hz", "capture_count")) and
+                        saved_result["status"] == "passed" and saved_result["saved"] == args.capture_count):
+                    print(f"Retained completed capture: {completed}", flush=True)
+                    continue
+            if folder.exists():
+                suffix = datetime.datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+                folder = output / f"{scene}-retry-{suffix}"
+            command = [sys.executable, __file__, str(args.root), str(args.build), str(args.classic),
+                       "--mode", "capture", "--capture-scene", scene, "--capture-camera", args.capture_camera,
+                       "--capture-output", str(folder), "--radar-config", str(args.radar_config),
+                       "--capture-start-sim", str(args.capture_start_sim),
+                       "--capture-rate-hz", str(args.capture_rate_hz),
+                       "--capture-count", str(args.capture_count)]
+            if args.capture_scenes:
+                command += ["--capture-scenes", str(args.capture_scenes.resolve())]
+            if args.gui:
+                command.append("--gui")
+            if args.trace_resources:
+                command.append("--trace-resources")
+            with subprocess.Popen(command, start_new_session=True) as child:
+                interrupted = False
+
+                def stop(*_):
+                    nonlocal interrupted
+                    interrupted = True
+                    child.send_signal(signal.SIGINT)
+
+                signals = (signal.SIGTERM, signal.SIGINT)
+                handlers = [signal.signal(sig, stop) for sig in signals]
+                try:
+                    status = child.wait()
+                finally:
+                    for sig, handler in zip(signals, handlers):
+                        signal.signal(sig, handler)
+            index.write(json.dumps(dict(scene_id=scene, directory=folder.name, exit_code=status)) + "\n")
+            index.flush()
+            if interrupted:
+                return 130
+            failed |= status != 0
+    return int(failed)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("root", "build", "classic"):
         parser.add_argument(name, type=Path)
-    parser.add_argument("--mode", choices=("basic", "business", "position-test"), default="basic")
+    parser.add_argument("--mode", choices=("basic", "business", "position-test", "capture"), default="basic")
     parser.add_argument("--position-ground-effect-dz", type=float,
                         help="Position test: override Classic barometer ground-effect deadzone in metres")
     parser.add_argument("--position-baro-noise", type=float,
@@ -97,7 +181,8 @@ def main():
     parser.add_argument("--sim-gnss-height-accuracy", action="store_true",
                         help="Use the M0 Classic Iris GNSS height accuracy profile")
     parser.add_argument("--trace-resources", action="store_true")
-    parser.add_argument("--gui", action="store_true")
+    parser.add_argument("--gui", action="store_true",
+                        help="Open Gazebo and the camera and radar windows in basic/capture mode")
     parser.add_argument("--world-x", type=float, default=0.7)
     parser.add_argument("--world-y", type=float, default=0.45)
     parser.add_argument("--world-z", type=float, default=0.16)
@@ -110,7 +195,55 @@ def main():
     parser.add_argument("--vision-imgsz", type=int, choices=(320, 640), default=320,
                         help="Detector input size; camera resolution stays at 640x480")
     parser.add_argument("--model-path", type=Path, help="Existing detector model for business mode")
+    parser.add_argument("--radar-profile", choices=("long", "legacy"))
+    parser.add_argument("--radar-config", type=Path)
+    parser.add_argument("--camera-profile", "--capture-camera", dest="capture_camera",
+                        choices=("wide", "tele10"), default="wide")
+    parser.add_argument("--capture-batch", action="store_true")
+    parser.add_argument("--capture-resume", action="store_true")
+    parser.add_argument("--capture-scene", default="near-front")
+    parser.add_argument("--capture-scenes", type=Path)
+    parser.add_argument("--capture-start-sim", type=float, default=32)
+    parser.add_argument("--capture-rate-hz", type=float, default=1)
+    parser.add_argument("--capture-count", type=int, default=30)
+    parser.add_argument("--capture-output", type=Path)
     args = parser.parse_args()
+    config = args.root / "catkin_ws/src/uav_sim/config"
+    profile = args.radar_profile or ("legacy" if args.mode in ("position-test", "business") else "long")
+    radar = (args.radar_config.resolve() if args.radar_config else
+             config / ("radar_long.yaml" if profile == "long" else "radar_3d.yaml"))
+    capture = None
+    if args.capture_resume and (not args.capture_batch or not args.capture_output):
+        parser.error("--capture-resume requires --capture-batch and --capture-output")
+    if args.capture_batch and args.mode != "capture":
+        parser.error("--capture-batch requires --mode capture")
+    if args.mode == "capture":
+        args.sim_gnss_height_accuracy = True
+        if args.seconds or args.model_path or args.radar_only:
+            parser.error("capture duration is controlled by its frame schedule")
+        if not (math.isfinite(args.capture_start_sim) and args.capture_start_sim >= 0
+                and 0 < args.capture_rate_hz <= 15 and args.capture_count > 0):
+            parser.error("capture needs finite start >=0, rate in (0,15] and positive count")
+        scenarios = json.loads((args.capture_scenes or config / "capture_scenes.json").read_text())
+        if args.capture_batch:
+            args.radar_config = radar
+            return capture_batch(args, scenarios)
+        if args.capture_scene not in scenarios["scenes"]:
+            parser.error("unknown capture scene")
+        scene = scenarios["scenes"][args.capture_scene]
+        hold = scene.get("observer_world_xyz_m", [0.7, 0.45, 1.3])
+        args.world_x, args.world_y = hold[:2]
+        args.world_z = 0.16
+        args.world_yaw = math.radians(scene["observer_yaw_deg"])
+        output = (args.root / args.capture_output).resolve() if args.capture_output else None
+        if output and (args.root / "data").resolve() not in output.parents:
+            parser.error("--capture-output must be a new directory below data/")
+        capture = dict(scene_id=args.capture_scene, scene=scene, coordinates=scenarios["coordinates"],
+                       camera_profile=args.capture_camera, gui=args.gui,
+                       capture_start_sim=args.capture_start_sim, capture_rate_hz=args.capture_rate_hz,
+                       capture_count=args.capture_count,
+                       observer_spawn=[args.world_x, args.world_y, args.world_z, args.world_yaw],
+                       observer_hold=hold)
     if args.sim_gnss_height_accuracy and (args.position_baro_noise is not None
                                          or args.position_ground_effect_dz is not None):
         parser.error("GNSS accuracy profile requires native barometer parameters")
@@ -156,7 +289,21 @@ def main():
         os.environ["ROS_LOG_DIR"] = str(run / "ros/log")
         print(f"PX4 data directory: {run}", flush=True)
         generate(args.root, args.classic / "models/iris/iris.sdf", run,
-                 (args.world_x, args.world_y, args.world_z, args.world_yaw))
+                 (args.world_x, args.world_y, args.world_z, args.world_yaw), radar, capture,
+                 camera_profile=args.capture_camera)
+        target_args = []
+        if capture:
+            out = output or run / "capture"
+            out.mkdir(parents=True)
+            capture["output"] = str(out)
+            capture["run_dir"] = str(run)
+            (run / "capture.json").write_text(json.dumps(capture, indent=2))
+            cx, cy, height = scene["target_world_xyz_m"]
+            scale = min(.8, scene["horizontal_m"] * .025)
+            target = run / "target.yaml"
+            target.write_text(yaml.safe_dump(dict(center_x=cx, center_y=cy, height=height,
+                yaw=math.radians(scene["target_yaw_deg"]), scale_x=scale, scale_y=scale * .75)))
+            target_args.append(f"target_config:={target}")
         startup = position_test_startup(args.build, run, args.position_ground_effect_dz,
                                         args.position_baro_noise,
                                         VERTICAL_ACCURACY_M if overlay else None)
@@ -186,7 +333,7 @@ def main():
                 scene_env = dict(os.environ)
                 scene_env["GAZEBO_PLUGIN_PATH"] = f"{overlay}:{os.environ['GAZEBO_PLUGIN_PATH']}"
             start("scene", ["roslaunch", "uav_sim", "px4_scene.launch",
-                            f"run_dir:={run}", f"gui:={str(args.gui).lower()}"], env=scene_env)
+                            f"run_dir:={run}", f"gui:={str(args.gui).lower()}", *target_args], env=scene_env)
             start("px4", [str(args.build / "bin/px4"), "-d", *startup, str(args.build / "etc")],
                   run / "px4")
             cmd = [sys.executable, str(Path(__file__).with_name("px4_flight.py")),
@@ -195,10 +342,15 @@ def main():
             if args.mode == "position-test":
                 cmd[1] = str(args.root / "test/uav_sim/px4_sitl/check_position.py")
                 cmd[4] = str(args.position_hold_sim)
-                if args.gui:
-                    viewer = start("viewer", ["rosrun", "uav_sim", "sensor_viewer.py", "--run", str(run)])
+            if capture:
+                cmd[1] = str(Path(__file__).with_name("px4_capture.py"))
             if args.model_path:
                 cmd.append(str(args.model_path.resolve()))
+            if args.gui and args.mode != "business":
+                viewer_command = ["rosrun", "uav_sim", "sensor_viewer.py", "--run", str(run)]
+                if args.mode in ("basic", "capture"):
+                    viewer_command.append("--separate-windows")
+                viewer = start("viewer", viewer_command)
             controller = start("flight", cmd)
             with (run / "process-resources.jsonl").open("w") if args.trace_resources else open(os.devnull, "w") as trace:
                 while not stopping and all(child.poll() is None for child in children):
@@ -223,4 +375,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
