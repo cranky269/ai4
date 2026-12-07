@@ -1,0 +1,132 @@
+{
+  "best": {
+    "epoch": 1,
+    "path": "Release/yolo11s-drone-finetuned-20261207.pt",
+    "sha256": "7a7b10951f1fa5b2669df86d5d91c66bd76120246663c4aac960616934a8317f",
+    "summary": {
+      "near": {
+        "frames": 230,
+        "correct": 230,
+        "high_correct": 230,
+        "top_joint": 230,
+        "frames_with_boxes": 230,
+        "wrong_high_boxes": 0,
+        "mean_matched_confidence": 0.9544083061425582
+      },
+      "small": {
+        "frames": 54,
+        "correct": 48,
+        "high_correct": 38,
+        "top_joint": 0,
+        "frames_with_boxes": 49,
+        "wrong_high_boxes": 0
+      },
+      "negative": {
+        "frames": 43,
+        "correct": 0,
+        "high_correct": 0,
+        "top_joint": 0,
+        "frames_with_boxes": 0,
+        "wrong_high_boxes": 0
+      },
+      "cohorts": {
+        "attitude": {
+          "frames": 128,
+          "correct": 128,
+          "top_joint": 128,
+          "mean_matched_confidence": 0.9707490555010736
+        },
+        "attitude_negative": {
+          "frames": 0,
+          "correct": 0,
+          "top_joint": 0,
+          "mean_matched_confidence": 0.0
+        },
+        "existing": {
+          "frames": 54,
+          "correct": 54,
+          "top_joint": 54,
+          "mean_matched_confidence": 0.934556410268501
+        },
+        "extra_far": {
+          "frames": 0,
+          "correct": 0,
+          "top_joint": 0,
+          "mean_matched_confidence": 0.0
+        },
+        "extra_negative": {
+          "frames": 0,
+          "correct": 0,
+          "top_joint": 0,
+          "mean_matched_confidence": 0.0
+        },
+        "new_clear": {
+          "frames": 24,
+          "correct": 24,
+          "top_joint": 24,
+          "mean_matched_confidence": 0.9398550391197205
+        },
+        "new_negative": {
+          "frames": 0,
+          "correct": 0,
+          "top_joint": 0,
+          "mean_matched_confidence": 0.0
+        },
+        "new_occluded": {
+          "frames": 24,
+          "correct": 24,
+          "top_joint": 24,
+          "mean_matched_confidence": 0.9264776756366094
+        }
+      },
+      "far_new": {
+        "frames": 24,
+        "correct": 18,
+        "mean_matched_confidence": 0.5633793622255325
+      },
+      "old_far": {
+        "frames": 30,
+        "correct": 30,
+        "mean_matched_confidence": 0.864789233605067
+      },
+      "attitude": {
+        "frames": 128,
+        "correct": 128,
+        "top_joint": 128,
+        "mean_matched_confidence": 0.9707490555010736,
+        "min_matched_confidence": 0.9204623699188232
+      },
+      "attitude_kinds": {
+        "grid": {
+          "frames": 108,
+          "top_joint": 108
+        },
+        "pitch_axis": {
+          "frames": 8,
+          "top_joint": 8
+        },
+        "roll_axis": {
+          "frames": 12,
+          "top_joint": 12
+        }
+      },
+      "tiny_native": {
+        "n": 16,
+        "correct": 10,
+        "mean_confidence": 0.43186264112591743
+      }
+    }
+  },
+  "processed_epochs": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "locked_test_files_unchanged": 9970,
+  "selected_validation_safe": true,
+  "test_images_used_in_training": false,
+  "selection": "validation only",
+  "image_augmentation_note": "Training-only frozen old teacher guides correct tiny-target P3 positive logits with Bernoulli KL; no inference teacher or confidence scaling; tests remain untrained known regression. Raw former rotation test is locked, never used in training. Inference architecture/settings unchanged; no confidence multipliers.",
+  "wall": 1796608859.1986537
+}

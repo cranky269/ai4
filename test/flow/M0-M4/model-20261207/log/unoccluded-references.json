@@ -1,0 +1,245 @@
+{
+  "partial_occlusion_000": {
+    "bbox": [
+      688.0,
+      475.0,
+      540.0,
+      131.0
+    ],
+    "green_pixels": 25783.0,
+    "area": 0.03411458333333333,
+    "samples": [
+      {
+        "stamp_ns": 122836000000,
+        "seq": 274,
+        "monotonic": 190943.324642561,
+        "sim": 123.548,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_000",
+        "bbox": [
+          688,
+          475,
+          540,
+          131
+        ],
+        "bbox_any": [
+          688,
+          475,
+          540,
+          131
+        ],
+        "green_pixels": 25783
+      },
+      {
+        "stamp_ns": 123936000000,
+        "seq": 276,
+        "monotonic": 190944.753960741,
+        "sim": 124.78,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_000",
+        "bbox": [
+          688,
+          475,
+          540,
+          131
+        ],
+        "bbox_any": [
+          688,
+          475,
+          540,
+          131
+        ],
+        "green_pixels": 25783
+      },
+      {
+        "stamp_ns": 125328000000,
+        "seq": 278,
+        "monotonic": 190946.034901506,
+        "sim": 125.896,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_000",
+        "bbox": [
+          688,
+          475,
+          540,
+          131
+        ],
+        "bbox_any": [
+          688,
+          475,
+          540,
+          131
+        ],
+        "green_pixels": 25783
+      }
+    ],
+    "spread_pixels": 0.0,
+    "valid": true,
+    "method": "Independent actual unoccluded source images at identical fixed target pose; never YOLO boxes."
+  },
+  "partial_occlusion_030": {
+    "bbox": [
+      595.0,
+      475.0,
+      719.0,
+      131.0
+    ],
+    "green_pixels": 35849.0,
+    "area": 0.045422935956790124,
+    "samples": [
+      {
+        "stamp_ns": 145836000000,
+        "seq": 313,
+        "monotonic": 190969.965462176,
+        "sim": 146.408,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_030",
+        "bbox": [
+          595,
+          475,
+          719,
+          131
+        ],
+        "bbox_any": [
+          595,
+          475,
+          719,
+          131
+        ],
+        "green_pixels": 35849
+      },
+      {
+        "stamp_ns": 146880000000,
+        "seq": 315,
+        "monotonic": 190971.089552825,
+        "sim": 147.432,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_030",
+        "bbox": [
+          595,
+          475,
+          719,
+          131
+        ],
+        "bbox_any": [
+          595,
+          475,
+          719,
+          131
+        ],
+        "green_pixels": 35849
+      },
+      {
+        "stamp_ns": 148012000000,
+        "seq": 317,
+        "monotonic": 190972.399487448,
+        "sim": 148.54,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_030",
+        "bbox": [
+          595,
+          475,
+          719,
+          131
+        ],
+        "bbox_any": [
+          595,
+          475,
+          719,
+          131
+        ],
+        "green_pixels": 35849
+      }
+    ],
+    "spread_pixels": 0.0,
+    "valid": true,
+    "method": "Independent actual unoccluded source images at identical fixed target pose; never YOLO boxes."
+  },
+  "partial_occlusion_060": {
+    "bbox": [
+      575.0,
+      475.0,
+      755.0,
+      130.0
+    ],
+    "green_pixels": 34855.0,
+    "area": 0.04733314043209876,
+    "samples": [
+      {
+        "stamp_ns": 168100000000,
+        "seq": 351,
+        "monotonic": 190996.080012252,
+        "sim": 168.748,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_060",
+        "bbox": [
+          575,
+          475,
+          755,
+          130
+        ],
+        "bbox_any": [
+          575,
+          475,
+          755,
+          130
+        ],
+        "green_pixels": 34855
+      },
+      {
+        "stamp_ns": 169120000000,
+        "seq": 353,
+        "monotonic": 190997.278837226,
+        "sim": 169.78,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_060",
+        "bbox": [
+          575,
+          475,
+          755,
+          130
+        ],
+        "bbox_any": [
+          575,
+          475,
+          755,
+          130
+        ],
+        "green_pixels": 34855
+      },
+      {
+        "stamp_ns": 170448000000,
+        "seq": 355,
+        "monotonic": 190998.643076517,
+        "sim": 170.984,
+        "width": 1920,
+        "height": 1080,
+        "phase": "reference_partial_occlusion_060",
+        "bbox": [
+          575,
+          475,
+          755,
+          130
+        ],
+        "bbox_any": [
+          575,
+          475,
+          755,
+          130
+        ],
+        "green_pixels": 34855
+      }
+    ],
+    "spread_pixels": 0.0,
+    "valid": true,
+    "method": "Independent actual unoccluded source images at identical fixed target pose; never YOLO boxes."
+  }
+}

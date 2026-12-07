@@ -1,0 +1,48 @@
+{
+  "version": "20261207",
+  "source_upstream_base": "9d01c4992566cdaecd7c6698899c2e09c9e634a0",
+  "runtime_core_tested": "c421ec789bda573a1d8fd6ad2227d1584f08a389",
+  "onnx": {
+    "name": "yolo11s-drone-finetuned-20261207.onnx",
+    "bytes": 37746783,
+    "sha256": "7e0b116990b28aa6011bddf4114fe040528065041e02539cd01dcd6698cdbd1c",
+    "url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/yolo11s-drone-finetuned-20261207.onnx"
+  },
+  "training_checkpoint": {
+    "name": "yolo11s-drone-finetuned-20261207.pt",
+    "bytes": 49179753,
+    "sha256": "7a7b10951f1fa5b2669df86d5d91c66bd76120246663c4aac960616934a8317f",
+    "url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/yolo11s-drone-finetuned-20261207.pt"
+  },
+  "original_rollback": {
+    "name": "yolo11s-drone.onnx",
+    "bytes": 37746458,
+    "sha256": "320ec090ff91a333116d120479f2ad2a9f97a1893e5826e99cf2ad7fd2ca1bd7",
+    "url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-yolo11s-onnx-20261117/yolo11s-drone.onnx"
+  },
+  "settings": {
+    "imgsz": 640,
+    "conf": 0.5,
+    "iou": 0.45,
+    "max_det": 20,
+    "ort_intra": 1,
+    "ort_inter": 1
+  },
+  "class_names": {
+    "0": "drone"
+  },
+  "inference_parameters": 9413187,
+  "training_teacher_used_at_inference": false,
+  "default_model_changed": false,
+  "dataset_attachment": {
+    "name": "m4-data-20261207.tar.gz",
+    "bytes": 32064950,
+    "sha256": "a27d3d32051471a73e5dc83115c5d378bea689aeca1ce59d14bdadafe25cd140",
+    "url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/m4-data-20261207.tar.gz",
+    "splits": {
+      "train": 930,
+      "val": 327,
+      "test": 379
+    }
+  }
+}

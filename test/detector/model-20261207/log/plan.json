@@ -1,0 +1,33 @@
+{
+  "method": "Tiny-target positive-logit teacher retention, training process only; normal supervised loss and near/rotation replay preserved.",
+  "initial_sha256": "89a4d549992ab24945de451849608d50e117559eda2de3dddd500005830957c1",
+  "teacher_sha256": "d66c18d8534290465df299cbcf2fe2d1a58b72ef8e72f06af83534922979fb7d",
+  "max_epochs": 6,
+  "lr": 1e-05,
+  "freeze": 10,
+  "batch": 4,
+  "nbs": 16,
+  "teacher_scope": "Training images only; GT area<.0003, decoded teacher IoU>=.30, confidence>=.25, teacher exceeds student by .05, stride8 anchors only, at most8 anchors per image; BernoulliKL weight2 added to classification loss only.",
+  "weighted_train_entries": 2034,
+  "weighted_cohorts": {
+    "existing": 694,
+    "new_clear": 96,
+    "new_occluded": 192,
+    "new_negative": 12,
+    "extra_far": 288,
+    "extra_negative": 6,
+    "attitude": 728,
+    "attitude_negative": 18
+  },
+  "selection": "Validation only, native-tiny first; all near/rotation/occlusion/negative safety gates unchanged.",
+  "test_used_in_training": false,
+  "no_runtime_or_core_change": true,
+  "final_test_goals": {
+    "old_far": 15,
+    "new_far": 15,
+    "attitude": 128,
+    "occlusion": 41,
+    "old_rotation": 502,
+    "last_rotation": 479
+  }
+}

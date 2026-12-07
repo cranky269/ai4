@@ -1,0 +1,16 @@
+{
+  "scope": "New native controlled camera-only Gazebo, not full team M0/PX4 flight or historical replay.",
+  "archive": {
+    "name": "evidence.tar.gz",
+    "bytes": 27097263,
+    "sha256": "9a2e02f9dd5f9d4ee538e78d9f9012c5cba7fc3efb7419c42324dfff3eaffb52",
+    "url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/evidence.tar.gz"
+  },
+  "bag": {
+    "name": "live.bag",
+    "bytes": 81070733,
+    "sha256": "34785d6f7fed8d1f6c2782965b221665caa204a429e88ec85fb393d3384600f4"
+  },
+  "all_original_files": 249,
+  "note": "Unpack the Release evidence archive for all raw images in the bag, model-state observations, commands, complete audit helpers and source-matching data. No model or dependency environment inside."
+}

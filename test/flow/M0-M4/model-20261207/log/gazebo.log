@@ -1,0 +1,40 @@
+[0m[ INFO] [1796611746.817127051]: Finished loading Gazebo ROS API Plugin.[0m
+[0m[ INFO] [1796611746.824228240]: waitForService: Service [/gazebo/set_physics_properties] has not been advertised, waiting...[0m
+[0m[ INFO] [1796611750.204817553]: waitForService: Service [/gazebo/set_physics_properties] is now available.[0m
+[0m[ INFO] [1796611750.388542298]: Physics dynamic reconfigure ready.[0m
+[0m[ INFO] [1796611752.312772314]: Camera Plugin: Using the 'robotNamespace' param: '/'[0m
+[0m[ INFO] [1796611752.353087307, 0.008000000]: Camera Plugin (ns = /)  <tf_prefix_>, set to ""[0m
+... logging to /home/demo/m4-final-live-2r94mh_h/ros_log/c1f70014-f1e8-11f1-a732-c36d403db9ec/roslaunch-ubuntu-255577.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+]2;/opt/ros/noetic/share/gazebo_ros/launch/empty_world.launch
+[1mstarted roslaunch server http://127.0.0.1:38245/[0m
+
+SUMMARY
+========
+
+PARAMETERS
+ * /gazebo/enable_ros_network: True
+ * /rosdistro: noetic
+ * /rosversion: 1.16.0
+ * /use_sim_time: True
+
+NODES
+  /
+    gazebo (gazebo_ros/gzserver)
+
+auto-starting new master
+[1mprocess[master]: started with pid [255587][0m
+[1mROS_MASTER_URI=http://127.0.0.1:44273/[0m
+]2;/opt/ros/noetic/share/gazebo_ros/launch/empty_world.launch http://127.0.0.1:44273/
+[1msetting /run_id to c1f70014-f1e8-11f1-a732-c36d403db9ec[0m
+[1mprocess[rosout-1]: started with pid [255600][0m
+started core service [/rosout]
+[1mprocess[gazebo-2]: started with pid [255603][0m
+[gazebo-2] killing on exit
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+[1mdone[0m

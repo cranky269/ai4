@@ -1,0 +1,9 @@
+{
+  "scope": "Publicly downloaded ONNX copied into owned scratch directory; check, no-network skip and launcher --check. NOT a successful Ubuntu internet download or new Gazebo run.",
+  "exit_code": 0,
+  "model_sha256": "7e0b116990b28aa6011bddf4114fe040528065041e02539cd01dcd6698cdbd1c",
+  "bytes": 37746783,
+  "original_model_preserved": true,
+  "no_install_no_ros_nodes": true,
+  "stderr": ""
+}

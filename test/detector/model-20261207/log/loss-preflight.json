@@ -1,0 +1,13 @@
+{
+  "training_only": true,
+  "finite_student_gradient": true,
+  "teacher_has_no_gradient": true,
+  "checks": [
+    {
+      "name": "legacy_range-100-front_001_raw",
+      "eligible_images": 1,
+      "anchors": 3,
+      "kl": 3.8190860748291016
+    }
+  ]
+}

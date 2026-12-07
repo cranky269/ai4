@@ -1,0 +1,8 @@
+{
+  "target_uav": true,
+  "capture_camera": true,
+  "capture_pole_0": true,
+  "capture_pole_1": true,
+  "capture_pole_2": true,
+  "capture_pole_3": true
+}

@@ -1,0 +1,77 @@
+[
+  {
+    "path": "image/s86820000000_debug.png",
+    "source_stamp_ns": 86820000000,
+    "tags": [
+      "far_130_worst",
+      "far_130_failure_or_uncertain"
+    ],
+    "sha256": "3550b3d8ad3d74e3f806be30da6a5a686a54cd476778e34eac56dee99147d36f",
+    "original_pixels_unchanged": true
+  },
+  {
+    "path": "image/s94344000000_debug.png",
+    "source_stamp_ns": 94344000000,
+    "tags": [
+      "far_150_worst",
+      "far_150_failure_or_uncertain"
+    ],
+    "sha256": "ee5e5232c0b63d29561e2b81ad4f9b10b1e82c8eb5fadf1ea27e3984cb14f694",
+    "original_pixels_unchanged": true
+  },
+  {
+    "path": "image/s109360000000_debug.png",
+    "source_stamp_ns": 109360000000,
+    "tags": [
+      "far_170_worst",
+      "far_170_failure_or_uncertain"
+    ],
+    "sha256": "3bbae9b668ef19e4178f2dc3355d37aac8dc25bf991aa8a3468dbf22f7089585",
+    "original_pixels_unchanged": true
+  },
+  {
+    "path": "image/s137944000000_debug.png",
+    "source_stamp_ns": 137944000000,
+    "tags": [
+      "partial_occlusion_000_worst"
+    ],
+    "sha256": "ac8cb1753dd480a11819e1f26416f8d564c9c863a164dfb687c2a6c5638aa4fb",
+    "original_pixels_unchanged": true
+  },
+  {
+    "path": "image/s263800000000_debug.png",
+    "source_stamp_ns": 263800000000,
+    "tags": [
+      "yaw_slow_360_worst"
+    ],
+    "sha256": "fdc9b4a377503a51c6f203de0471472f137ffa9140878e2a960d564c8dafa3cd",
+    "original_pixels_unchanged": true
+  },
+  {
+    "path": "image/s435844000000_debug.png",
+    "source_stamp_ns": 435844000000,
+    "tags": [
+      "roll_360_worst"
+    ],
+    "sha256": "3f0460ade83290aa54dcc348bf1ce2dac298507cd818d85ab39bdd1849dbe6d5",
+    "original_pixels_unchanged": true
+  },
+  {
+    "path": "image/s506552000000_debug.png",
+    "source_stamp_ns": 506552000000,
+    "tags": [
+      "no_target_middle"
+    ],
+    "sha256": "6555cdc5fd870c54e5977dc0d0387dae102247a651f69069e573d69b8febd603",
+    "original_pixels_unchanged": true
+  },
+  {
+    "path": "image/s523872000000_debug.png",
+    "source_stamp_ns": 523872000000,
+    "tags": [
+      "reentry_middle"
+    ],
+    "sha256": "c6731bc3e24083ce9562a3efaaf8adb01b23d9af2f60131843dd40c4cb3750fd",
+    "original_pixels_unchanged": true
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "all_outputs": {
+    "outputs": 941,
+    "predicted_large": 737,
+    "confidence_le_080": 0,
+    "min_confidence": 0.8129974007606506,
+    "reference_large_failed": 0
+  },
+  "boundary_outputs": {
+    "outputs": 141,
+    "predicted_large": 111,
+    "confidence_le_080": 0,
+    "min_confidence": 0.911177396774292,
+    "reference_large_failed": 0
+  },
+  "log_audit": {
+    "gazebo.log": {
+      "error_like_lines": []
+    },
+    "detector.log": {
+      "error_like_lines": []
+    },
+    "tracker.log": {
+      "error_like_lines": []
+    },
+    "motion.log": {
+      "error_like_lines": []
+    },
+    "bag.log": {
+      "error_like_lines": []
+    }
+  },
+  "owned_process_check": "After shutdown, ps found none of PID 255575,255577,255587,255600,255603,255701,255741,255743,255744."
+}

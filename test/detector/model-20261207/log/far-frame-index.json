@@ -1,0 +1,422 @@
+[
+  {
+    "name": "legacy_range-150-oblique_001_raw",
+    "image": "images/legacy_range-150-oblique_001_raw.png",
+    "label": "labels/legacy_range-150-oblique_001_raw.txt",
+    "bbox": [
+      779,
+      567,
+      817,
+      574
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "4ede9f1ccf4b4f9afd98dd21f4acda8aa459a81ae63e31f31ef9dc526d940151"
+  },
+  {
+    "name": "legacy_range-150-oblique_002_raw",
+    "image": "images/legacy_range-150-oblique_002_raw.png",
+    "label": "labels/legacy_range-150-oblique_002_raw.txt",
+    "bbox": [
+      814,
+      602,
+      856,
+      608
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "9f6ed5cd8001c0ed2648b99c28d491764c86ed49bbee50575b71eff9657f3b10"
+  },
+  {
+    "name": "legacy_range-150-oblique_003_raw",
+    "image": "images/legacy_range-150-oblique_003_raw.png",
+    "label": "labels/legacy_range-150-oblique_003_raw.txt",
+    "bbox": [
+      857,
+      616,
+      896,
+      623
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "6b8a63c8854b807ce0cf56855dd68eb6dbdc98954e4e5b39dff2571dc265685d"
+  },
+  {
+    "name": "legacy_range-150-oblique_004_raw",
+    "image": "images/legacy_range-150-oblique_004_raw.png",
+    "label": "labels/legacy_range-150-oblique_004_raw.txt",
+    "bbox": [
+      859,
+      569,
+      900,
+      577
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "3381bde161c256be785dbe58b82b4c682981a80f9fcad36b93efb596c5104b23"
+  },
+  {
+    "name": "legacy_range-150-oblique_005_raw",
+    "image": "images/legacy_range-150-oblique_005_raw.png",
+    "label": "labels/legacy_range-150-oblique_005_raw.txt",
+    "bbox": [
+      825,
+      584,
+      869,
+      590
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "54b28e7abaef606da5c274764ced64cf0e9be06d1ab14726f9d3ca331f6f7bda"
+  },
+  {
+    "name": "legacy_range-150-oblique_006_raw",
+    "image": "images/legacy_range-150-oblique_006_raw.png",
+    "label": "labels/legacy_range-150-oblique_006_raw.txt",
+    "bbox": [
+      783,
+      578,
+      828,
+      585
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "0c77b3c12afd5ef84c7b72f8b60a29aa99a7056cc67605fd7c39173ae38028d4"
+  },
+  {
+    "name": "legacy_range-150-oblique_007_raw",
+    "image": "images/legacy_range-150-oblique_007_raw.png",
+    "label": "labels/legacy_range-150-oblique_007_raw.txt",
+    "bbox": [
+      786,
+      587,
+      831,
+      594
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "242e45c7b29a045d642d071d30e83aa30708688d752ba80fe0712bc6ab4379be"
+  },
+  {
+    "name": "legacy_range-150-oblique_008_raw",
+    "image": "images/legacy_range-150-oblique_008_raw.png",
+    "label": "labels/legacy_range-150-oblique_008_raw.txt",
+    "bbox": [
+      822,
+      586,
+      864,
+      593
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "0a108782a0e325143009a227c634e72dbd95862aec1d742baaa9df6a7a81cfb2"
+  },
+  {
+    "name": "legacy_range-150-oblique_009_raw",
+    "image": "images/legacy_range-150-oblique_009_raw.png",
+    "label": "labels/legacy_range-150-oblique_009_raw.txt",
+    "bbox": [
+      860,
+      618,
+      904,
+      624
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "9989ccc6bbfa6fb6675aa15d742d05335f5d45c3ff635c6aa9aa9b55d2174d50"
+  },
+  {
+    "name": "legacy_range-150-oblique_010_raw",
+    "image": "images/legacy_range-150-oblique_010_raw.png",
+    "label": "labels/legacy_range-150-oblique_010_raw.txt",
+    "bbox": [
+      868,
+      580,
+      906,
+      587
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "c0319e4124bbdc4f4ffb5db352bee3af1012c35c4a7f63088315376fc8764d44"
+  },
+  {
+    "name": "legacy_range-150-oblique_011_raw",
+    "image": "images/legacy_range-150-oblique_011_raw.png",
+    "label": "labels/legacy_range-150-oblique_011_raw.txt",
+    "bbox": [
+      828,
+      615,
+      873,
+      622
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "f9e1891568c79c26766951e5b2e659f7f7fdd274d3e465cfdb370a2e85065c1c"
+  },
+  {
+    "name": "legacy_range-150-oblique_012_raw",
+    "image": "images/legacy_range-150-oblique_012_raw.png",
+    "label": "labels/legacy_range-150-oblique_012_raw.txt",
+    "bbox": [
+      801,
+      580,
+      844,
+      586
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "aeb2517d54c76950eb90dec2c8ae570055faebff84d4f94f1345345edf5c5bbd"
+  },
+  {
+    "name": "legacy_range-150-oblique_013_raw",
+    "image": "images/legacy_range-150-oblique_013_raw.png",
+    "label": "labels/legacy_range-150-oblique_013_raw.txt",
+    "bbox": [
+      812,
+      593,
+      854,
+      600
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "ead160f2f04d15aa7a4cdaf7439b37d1059ea6f875562243a99a4c1028b977d8"
+  },
+  {
+    "name": "legacy_range-150-oblique_014_raw",
+    "image": "images/legacy_range-150-oblique_014_raw.png",
+    "label": "labels/legacy_range-150-oblique_014_raw.txt",
+    "bbox": [
+      858,
+      589,
+      902,
+      596
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "77fbee3288a2aecdc94784215663ddcf188c759b1673010f4302035ff64de977"
+  },
+  {
+    "name": "legacy_range-150-oblique_015_raw",
+    "image": "images/legacy_range-150-oblique_015_raw.png",
+    "label": "labels/legacy_range-150-oblique_015_raw.txt",
+    "bbox": [
+      905,
+      585,
+      943,
+      592
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "7990328c8227e9e5c172a4772e7575f6064a31fbbdd39e742bd4d8e1cd7b915d"
+  },
+  {
+    "name": "legacy_range-150-oblique_016_raw",
+    "image": "images/legacy_range-150-oblique_016_raw.png",
+    "label": "labels/legacy_range-150-oblique_016_raw.txt",
+    "bbox": [
+      903,
+      575,
+      941,
+      582
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "f55f278035fe3de0be2f4a1ff5337922682ec26396f959692feeb8cfc6ad8861"
+  },
+  {
+    "name": "legacy_range-150-oblique_017_raw",
+    "image": "images/legacy_range-150-oblique_017_raw.png",
+    "label": "labels/legacy_range-150-oblique_017_raw.txt",
+    "bbox": [
+      862,
+      572,
+      901,
+      580
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "7329a5ed32c0cae63781b3114d7b64e4753e2fd92b8e8a7889bbf7d891b73d13"
+  },
+  {
+    "name": "legacy_range-150-oblique_018_raw",
+    "image": "images/legacy_range-150-oblique_018_raw.png",
+    "label": "labels/legacy_range-150-oblique_018_raw.txt",
+    "bbox": [
+      823,
+      591,
+      861,
+      598
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "0b1061ade907db999e8cddf11898b72afb597984ecc5c1b4679411eeea5fbdd8"
+  },
+  {
+    "name": "legacy_range-150-oblique_019_raw",
+    "image": "images/legacy_range-150-oblique_019_raw.png",
+    "label": "labels/legacy_range-150-oblique_019_raw.txt",
+    "bbox": [
+      814,
+      592,
+      854,
+      600
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "83c64f89be5a0f4f759c7e645ed46636a91174d6394edfc00d5b338f6bedf92a"
+  },
+  {
+    "name": "legacy_range-150-oblique_020_raw",
+    "image": "images/legacy_range-150-oblique_020_raw.png",
+    "label": "labels/legacy_range-150-oblique_020_raw.txt",
+    "bbox": [
+      846,
+      609,
+      888,
+      616
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "a4cce026f12ad38dbfc2fe17a25d3c92d7d9f9fc925fecafa5d2b9afadfcdf69"
+  },
+  {
+    "name": "legacy_range-150-oblique_021_raw",
+    "image": "images/legacy_range-150-oblique_021_raw.png",
+    "label": "labels/legacy_range-150-oblique_021_raw.txt",
+    "bbox": [
+      893,
+      598,
+      931,
+      605
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "9d01688f84108c63eb296710646a13bac20c0af6b6dc47b2e5718e7e4c782093"
+  },
+  {
+    "name": "legacy_range-150-oblique_022_raw",
+    "image": "images/legacy_range-150-oblique_022_raw.png",
+    "label": "labels/legacy_range-150-oblique_022_raw.txt",
+    "bbox": [
+      896,
+      598,
+      942,
+      604
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "475043a78e24a597e314bd5438163caf0fddac9f9b7ee4e45d1a9da00ec742a7"
+  },
+  {
+    "name": "legacy_range-150-oblique_023_raw",
+    "image": "images/legacy_range-150-oblique_023_raw.png",
+    "label": "labels/legacy_range-150-oblique_023_raw.txt",
+    "bbox": [
+      869,
+      575,
+      915,
+      582
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "f7a3ffec61cdea038f197ff7b2d7cff76035dfe1649206c361207392b5469b83"
+  },
+  {
+    "name": "legacy_range-150-oblique_024_raw",
+    "image": "images/legacy_range-150-oblique_024_raw.png",
+    "label": "labels/legacy_range-150-oblique_024_raw.txt",
+    "bbox": [
+      842,
+      587,
+      882,
+      594
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "92485ed258d39dd90123d54fa4b88e6d572f974f7d5979d586ec4a9a4b29bf49"
+  },
+  {
+    "name": "legacy_range-150-oblique_025_raw",
+    "image": "images/legacy_range-150-oblique_025_raw.png",
+    "label": "labels/legacy_range-150-oblique_025_raw.txt",
+    "bbox": [
+      847,
+      581,
+      888,
+      588
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "0ae4220fe2310553c2091d026ff48431e5e59fee728929556676d0ee5ad9a8a1"
+  },
+  {
+    "name": "legacy_range-150-oblique_026_raw",
+    "image": "images/legacy_range-150-oblique_026_raw.png",
+    "label": "labels/legacy_range-150-oblique_026_raw.txt",
+    "bbox": [
+      885,
+      608,
+      929,
+      615
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "15c82936ede89a6b62c1afc65485dda3a0516f31e9ddd137f5e4f42f818ad990"
+  },
+  {
+    "name": "legacy_range-150-oblique_027_raw",
+    "image": "images/legacy_range-150-oblique_027_raw.png",
+    "label": "labels/legacy_range-150-oblique_027_raw.txt",
+    "bbox": [
+      923,
+      595,
+      968,
+      602
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "d811ebec154ee116caf85d0dc2158fca6df9798f9749980f18edd82a466afcd2"
+  },
+  {
+    "name": "legacy_range-150-oblique_028_raw",
+    "image": "images/legacy_range-150-oblique_028_raw.png",
+    "label": "labels/legacy_range-150-oblique_028_raw.txt",
+    "bbox": [
+      922,
+      593,
+      967,
+      599
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "0f7522eee0aa4c4f1b30f0e32f10e1d545652ec13f0e836fe810a5d52de7f49a"
+  },
+  {
+    "name": "legacy_range-150-oblique_029_raw",
+    "image": "images/legacy_range-150-oblique_029_raw.png",
+    "label": "labels/legacy_range-150-oblique_029_raw.txt",
+    "bbox": [
+      876,
+      590,
+      921,
+      596
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "6aa3272a1d859e71db457ec479b96f67ff5f6be6d5b001f1d49e815cbfd51321"
+  },
+  {
+    "name": "legacy_range-150-oblique_030_raw",
+    "image": "images/legacy_range-150-oblique_030_raw.png",
+    "label": "labels/legacy_range-150-oblique_030_raw.txt",
+    "bbox": [
+      846,
+      585,
+      884,
+      592
+    ],
+    "width": 1920,
+    "height": 1080,
+    "sha256": "595fd64989b1bc85bcabe61e2dcd6b109fe4d3cab719821bf1dc106054296807"
+  }
+]

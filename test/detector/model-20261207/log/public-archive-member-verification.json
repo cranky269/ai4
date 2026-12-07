@@ -1,0 +1,12 @@
+[
+  {
+    "attachment": "m4-data-20261207.tar.gz",
+    "files_verified": 3277,
+    "all_members_sha256_match": true
+  },
+  {
+    "attachment": "evidence.tar.gz",
+    "files_verified": 249,
+    "all_members_sha256_match": true
+  }
+]

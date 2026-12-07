@@ -1,0 +1,10 @@
+{
+  "scope": "Actual Ubuntu download/check/skip and ONNX entry --check only; no ROS/Gazebo nodes or inference benchmark.",
+  "scratch": "/home/demo/m4-public-download-check.ecv9ni",
+  "exit_code": 2,
+  "bytes": null,
+  "sha256": null,
+  "release_url": "https://github.com/YYSY-FISH7/ai4/releases/tag/m4-drone-finetuned-20261207",
+  "existing_dependencies_reused": true,
+  "stderr": ""
+}

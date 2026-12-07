@@ -13,6 +13,14 @@ import time
 ROOT = Path(__file__).resolve().parents[4]
 PACKAGE = ROOT / 'catkin_ws/src/uav_tracking'
 MODEL_SHA = '320ec090ff91a333116d120479f2ad2a9f97a1893e5826e99cf2ad7fd2ca1bd7'
+FINETUNED_SHA = '7e0b116990b28aa6011bddf4114fe040528065041e02539cd01dcd6698cdbd1c'
+
+
+def checked_model_sha(model):
+    digest = hashlib.sha256(model.read_bytes()).hexdigest()
+    if digest not in (MODEL_SHA, FINETUNED_SHA):
+        raise ValueError('Model SHA-256 differs from both validated original and dated finetuned artifacts')
+    return digest
 
 
 def main():
@@ -22,8 +30,10 @@ def main():
     parser.add_argument('--check', action='store_true', help='Validate imports and model without starting ROS nodes')
     args = parser.parse_args()
     model = args.model.resolve(strict=True)
-    if hashlib.sha256(model.read_bytes()).hexdigest() != MODEL_SHA:
-        parser.error('Model SHA-256 differs from the validated YOLO11s ONNX artifact')
+    try:
+        model_sha = checked_model_sha(model)
+    except ValueError as error:
+        parser.error(str(error))
     deps = args.ort_deps.resolve(strict=True)
     sys.path[:0] = [str(ROOT / 'lib/m4'), str(deps)]
     os.environ['YOLO_AUTOINSTALL'] = 'false'
@@ -36,7 +46,7 @@ def main():
     if ort.__version__ != '1.19.2':
         parser.error('Expected the validated ONNX Runtime version 1.19.2')
     metadata = session.get_modelmeta().custom_metadata_map
-    print(json.dumps(dict(model=str(model), sha256=MODEL_SHA, ort=ort.__version__,
+    print(json.dumps(dict(model=str(model), sha256=model_sha, ort=ort.__version__,
                           provider=session.get_providers(), metadata=metadata), ensure_ascii=False), flush=True)
     del session
     if args.check:

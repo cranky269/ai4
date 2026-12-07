@@ -1,0 +1,6905 @@
+{
+  "scope": "Exact old source-frame OFFLINE regression, not a new live session; occlusion truth is visible silhouette.",
+  "summary": {
+    "clear_joint": 180,
+    "clear_n": 180,
+    "occlusion_joint": 41,
+    "occlusion_n": 41,
+    "negative_boxes": 0,
+    "negative_n": 33
+  },
+  "frames": [
+    {
+      "source_stamp_ns": 27148000000,
+      "phase": "clean_motion",
+      "reference": [
+        751,
+        552,
+        548,
+        100
+      ],
+      "reference_area": 0.02642746913580247,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9334316253662109,
+        "bbox": [
+          758.0590209960938,
+          552.1023559570312,
+          542.3340454101562,
+          97.18560791015625
+        ]
+      },
+      "pred_area": 0.025418144238792593,
+      "iou": 0.956972940586927,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 264.32144199498
+    },
+    {
+      "source_stamp_ns": 27632000000,
+      "phase": "clean_motion",
+      "reference": [
+        798,
+        558,
+        548,
+        101
+      ],
+      "reference_area": 0.026691743827160493,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9309844374656677,
+        "bbox": [
+          800.46826171875,
+          557.5040283203125,
+          537.1988525390625,
+          101.58856201171875
+        ]
+      },
+      "pred_area": 0.026318122561626498,
+      "iou": 0.9747217894631556,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 269.42926400806755
+    },
+    {
+      "source_stamp_ns": 28908000000,
+      "phase": "clean_motion",
+      "reference": [
+        881,
+        565,
+        558,
+        104
+      ],
+      "reference_area": 0.02798611111111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9338512420654297,
+        "bbox": [
+          886.4036865234375,
+          565.8757934570312,
+          551.8126220703125,
+          101.548828125
+        ]
+      },
+      "pred_area": 0.027023497837492163,
+      "iou": 0.9656038929525735,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 263.84442899143323
+    },
+    {
+      "source_stamp_ns": 29504000000,
+      "phase": "clean_motion",
+      "reference": [
+        922,
+        564,
+        563,
+        106
+      ],
+      "reference_area": 0.028779899691358024,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9399107694625854,
+        "bbox": [
+          922.5576782226562,
+          564.3651123046875,
+          551.8117065429688,
+          104.45135498046875
+        ]
+      },
+      "pred_area": 0.027795852836852757,
+      "iou": 0.9658078427979805,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 241.2050839920994
+    },
+    {
+      "source_stamp_ns": 30040000000,
+      "phase": "clean_motion",
+      "reference": [
+        934,
+        559,
+        569,
+        109
+      ],
+      "reference_area": 0.029909818672839508,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9429649114608765,
+        "bbox": [
+          935.7726440429688,
+          558.9315185546875,
+          570.2638549804688,
+          109.55621337890625
+        ]
+      },
+      "pred_area": 0.030129219028992037,
+      "iou": 0.9865741795666524,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 247.4952329939697
+    },
+    {
+      "source_stamp_ns": 30480000000,
+      "phase": "clean_motion",
+      "reference": [
+        941,
+        548,
+        572,
+        119
+      ],
+      "reference_area": 0.03282600308641975,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9378182291984558,
+        "bbox": [
+          943.3276977539062,
+          547.1240234375,
+          565.3325805664062,
+          120.61529541015625
+        ]
+      },
+      "pred_area": 0.032883755888311654,
+      "iou": 0.9752598889015045,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 245.87959400378168
+    },
+    {
+      "source_stamp_ns": 30992000000,
+      "phase": "clean_motion",
+      "reference": [
+        936,
+        539,
+        573,
+        126
+      ],
+      "reference_area": 0.034817708333333336,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9307606220245361,
+        "bbox": [
+          936.0086059570312,
+          541.8228759765625,
+          573.2409057617188,
+          122.7227783203125
+        ]
+      },
+      "pred_area": 0.03392636796003596,
+      "iou": 0.9735627661116317,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 266.5172870038077
+    },
+    {
+      "source_stamp_ns": 31668000000,
+      "phase": "clean_motion",
+      "reference": [
+        910,
+        519,
+        568,
+        135
+      ],
+      "reference_area": 0.03697916666666667,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9310357570648193,
+        "bbox": [
+          918.4552001953125,
+          517.6604614257812,
+          564.4486083984375,
+          135.97723388671875
+        ]
+      },
+      "pred_area": 0.03701396626216592,
+      "iou": 0.9646524284458385,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 244.78346199612133
+    },
+    {
+      "source_stamp_ns": 32408000000,
+      "phase": "clean_motion",
+      "reference": [
+        857,
+        495,
+        555,
+        142
+      ],
+      "reference_area": 0.03800636574074074,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9415402412414551,
+        "bbox": [
+          857.1463623046875,
+          493.6635437011719,
+          553.1873779296875,
+          141.75320434570312
+        ]
+      },
+      "pred_area": 0.03781639825671812,
+      "iou": 0.9764606623437198,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 243.90374100767076
+    },
+    {
+      "source_stamp_ns": 33168000000,
+      "phase": "clean_motion",
+      "reference": [
+        759,
+        463,
+        528,
+        145
+      ],
+      "reference_area": 0.0369212962962963,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9379819631576538,
+        "bbox": [
+          757.6915283203125,
+          464.0358581542969,
+          530.208740234375,
+          142.19363403320312
+        ]
+      },
+      "pred_area": 0.036358173017984365,
+      "iou": 0.9766393263807994,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 253.18246500683017
+    },
+    {
+      "source_stamp_ns": 33728000000,
+      "phase": "clean_motion",
+      "reference": [
+        693,
+        445,
+        510,
+        143
+      ],
+      "reference_area": 0.03517071759259259,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9427231550216675,
+        "bbox": [
+          691.277587890625,
+          446.77056884765625,
+          512.296630859375,
+          142.02301025390625
+        ]
+      },
+      "pred_area": 0.03508772649381879,
+      "iou": 0.9778187629081887,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.61409798217937
+    },
+    {
+      "source_stamp_ns": 34344000000,
+      "phase": "clean_motion",
+      "reference": [
+        575,
+        419,
+        507,
+        137
+      ],
+      "reference_area": 0.03349681712962963,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9196179509162903,
+        "bbox": [
+          576.5987548828125,
+          421.4717102050781,
+          504.316162109375,
+          131.18515014648438
+        ]
+      },
+      "pred_area": 0.03190528136941412,
+      "iou": 0.9524869555797969,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.59929699636996
+    },
+    {
+      "source_stamp_ns": 35196000000,
+      "phase": "clean_motion",
+      "reference": [
+        464,
+        398,
+        538,
+        130
+      ],
+      "reference_area": 0.03372878086419753,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9307909607887268,
+        "bbox": [
+          462.55609130859375,
+          397.6883239746094,
+          541.623046875,
+          134.74124145507812
+        ]
+      },
+      "pred_area": 0.0351943295411938,
+      "iou": 0.958358386248532,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 251.44621601793915
+    },
+    {
+      "source_stamp_ns": 35824000000,
+      "phase": "clean_motion",
+      "reference": [
+        379,
+        383,
+        577,
+        132
+      ],
+      "reference_area": 0.036730324074074075,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9375731945037842,
+        "bbox": [
+          380.6005554199219,
+          386.4615173339844,
+          576.2103576660156,
+          126.76455688476562
+        ]
+      },
+      "pred_area": 0.03522523662323726,
+      "iou": 0.9563828608187989,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 253.66677102283575
+    },
+    {
+      "source_stamp_ns": 36220000000,
+      "phase": "clean_motion",
+      "reference": [
+        334,
+        375,
+        599,
+        133
+      ],
+      "reference_area": 0.03841965663580247,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9381157159805298,
+        "bbox": [
+          336.94390869140625,
+          374.5912170410156,
+          594.7783813476562,
+          128.76535034179688
+        ]
+      },
+      "pred_area": 0.03693424317609849,
+      "iou": 0.9553695676840595,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 234.87251400365494
+    },
+    {
+      "source_stamp_ns": 36836000000,
+      "phase": "clean_motion",
+      "reference": [
+        284,
+        365,
+        628,
+        136
+      ],
+      "reference_area": 0.04118827160493827,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9379895329475403,
+        "bbox": [
+          281.00958251953125,
+          365.9720153808594,
+          632.7388916015625,
+          131.4990234375
+        ]
+      },
+      "pred_area": 0.040125649274947744,
+      "iou": 0.9599008903941519,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 239.74293100764044
+    },
+    {
+      "source_stamp_ns": 37324000000,
+      "phase": "clean_motion",
+      "reference": [
+        266,
+        361,
+        643,
+        139
+      ],
+      "reference_area": 0.04310233410493827,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9432541131973267,
+        "bbox": [
+          264.17822265625,
+          362.99169921875,
+          643.9434814453125,
+          133.95584106445312
+        ]
+      },
+      "pred_area": 0.04159914672790263,
+      "iou": 0.9597741236933565,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 248.15213200054131
+    },
+    {
+      "source_stamp_ns": 37972000000,
+      "phase": "clean_motion",
+      "reference": [
+        269,
+        361,
+        655,
+        141
+      ],
+      "reference_area": 0.044538483796296297,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9406610131263733,
+        "bbox": [
+          267.18896484375,
+          361.54962158203125,
+          657.1197509765625,
+          140.5286865234375
+        ]
+      },
+      "pred_area": 0.04453326364455279,
+      "iou": 0.992350077591548,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 284.2894959903788
+    },
+    {
+      "source_stamp_ns": 38536000000,
+      "phase": "clean_motion",
+      "reference": [
+        288,
+        360,
+        658,
+        152
+      ],
+      "reference_area": 0.048233024691358026,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9420773983001709,
+        "bbox": [
+          287.9532775878906,
+          361.5405578613281,
+          653.4003601074219,
+          150.56008911132812
+        ]
+      },
+      "pred_area": 0.04744213755938818,
+      "iou": 0.9821601529700429,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 274.10534699447453
+    },
+    {
+      "source_stamp_ns": 39120000000,
+      "phase": "clean_motion",
+      "reference": [
+        336,
+        364,
+        654,
+        164
+      ],
+      "reference_area": 0.051724537037037034,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9419225454330444,
+        "bbox": [
+          337.2244873046875,
+          363.55767822265625,
+          653.4539794921875,
+          160.4288330078125
+        ]
+      },
+      "pred_area": 0.05055596998179142,
+      "iou": 0.9701049840139947,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.2724930145778
+    },
+    {
+      "source_stamp_ns": 39860000000,
+      "phase": "clean_motion",
+      "reference": [
+        425,
+        374,
+        636,
+        177
+      ],
+      "reference_area": 0.054288194444444444,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9293184280395508,
+        "bbox": [
+          424.7545166015625,
+          376.79168701171875,
+          633.25537109375,
+          170.72247314453125
+        ]
+      },
+      "pred_area": 0.05213682633351799,
+      "iou": 0.9596417884836529,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 256.2991210143082
+    },
+    {
+      "source_stamp_ns": 40560000000,
+      "phase": "clean_motion",
+      "reference": [
+        522,
+        389,
+        615,
+        185
+      ],
+      "reference_area": 0.054868344907407406,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9531373977661133,
+        "bbox": [
+          522.0238037109375,
+          390.5682678222656,
+          614.7210693359375,
+          181.30416870117188
+        ]
+      },
+      "pred_area": 0.05374782622446354,
+      "iou": 0.9795780484205457,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 239.86153001897037
+    },
+    {
+      "source_stamp_ns": 41304000000,
+      "phase": "clean_motion",
+      "reference": [
+        629,
+        411,
+        599,
+        189
+      ],
+      "reference_area": 0.054596354166666666,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9320455193519592,
+        "bbox": [
+          629.4336547851562,
+          407.9768371582031,
+          598.7686157226562,
+          187.26266479492188
+        ]
+      },
+      "pred_area": 0.05407359499218324,
+      "iou": 0.9584656643406027,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.64517999999225
+    },
+    {
+      "source_stamp_ns": 41864000000,
+      "phase": "clean_motion",
+      "reference": [
+        703,
+        431,
+        600,
+        188
+      ],
+      "reference_area": 0.05439814814814815,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9373738169670105,
+        "bbox": [
+          703.4052124023438,
+          432.78607177734375,
+          600.2477416992188,
+          184.71588134765625
+        ]
+      },
+      "pred_area": 0.05346995111637322,
+      "iou": 0.9808189901670422,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 251.65750400628895
+    },
+    {
+      "source_stamp_ns": 42432000000,
+      "phase": "clean_motion",
+      "reference": [
+        799,
+        461,
+        630,
+        183
+      ],
+      "reference_area": 0.05559895833333333,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9334359169006348,
+        "bbox": [
+          798.5220336914062,
+          461.36279296875,
+          632.8948364257812,
+          180.1988525390625
+        ]
+      },
+      "pred_area": 0.05499948075898121,
+      "iou": 0.9802578654428886,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 254.88448099349625
+    },
+    {
+      "source_stamp_ns": 43144000000,
+      "phase": "clean_motion",
+      "reference": [
+        862,
+        489,
+        661,
+        172
+      ],
+      "reference_area": 0.05482831790123457,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9571115374565125,
+        "bbox": [
+          859.5034790039062,
+          489.4503479003906,
+          662.3505249023438,
+          172.03854370117188
+        ]
+      },
+      "pred_area": 0.05495265225882812,
+      "iou": 0.9891093541217291,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.96460200985894
+    },
+    {
+      "source_stamp_ns": 43568000000,
+      "phase": "clean_motion",
+      "reference": [
+        890,
+        504,
+        676,
+        166
+      ],
+      "reference_area": 0.05411651234567901,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9353878498077393,
+        "bbox": [
+          888.73828125,
+          501.67657470703125,
+          679.48583984375,
+          168.49273681640625
+        ]
+      },
+      "pred_area": 0.055212398140078965,
+      "iou": 0.9801514545407068,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 262.62445902102627
+    },
+    {
+      "source_stamp_ns": 44072000000,
+      "phase": "clean_motion",
+      "reference": [
+        921,
+        524,
+        691,
+        154
+      ],
+      "reference_area": 0.051318479938271606,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9328216910362244,
+        "bbox": [
+          917.5123901367188,
+          525.289306640625,
+          695.4389038085938,
+          153.65789794921875
+        ]
+      },
+      "pred_area": 0.05153341054751999,
+      "iou": 0.9793272420317304,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 246.75618301262148
+    },
+    {
+      "source_stamp_ns": 44516000000,
+      "phase": "clean_motion",
+      "reference": [
+        926,
+        528,
+        694,
+        152
+      ],
+      "reference_area": 0.05087191358024691,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9281080365180969,
+        "bbox": [
+          925.3222045898438,
+          529.3049926757812,
+          697.5090942382812,
+          151.0323486328125
+        ]
+      },
+      "pred_area": 0.05080364423975375,
+      "iou": 0.9842848611538373,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 244.680033007171
+    },
+    {
+      "source_stamp_ns": 45084000000,
+      "phase": "clean_motion",
+      "reference": [
+        950,
+        563,
+        709,
+        125
+      ],
+      "reference_area": 0.042739679783950615,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9305748343467712,
+        "bbox": [
+          947.83154296875,
+          561.0027465820312,
+          710.0006103515625,
+          126.52423095703125
+        ]
+      },
+      "pred_area": 0.04332189487063766,
+      "iou": 0.9759848315800258,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 251.07078399742022
+    },
+    {
+      "source_stamp_ns": 45612000000,
+      "phase": "clean_motion",
+      "reference": [
+        942,
+        569,
+        708,
+        124
+      ],
+      "reference_area": 0.042337962962962966,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9339020848274231,
+        "bbox": [
+          944.6011962890625,
+          569.5025024414062,
+          702.588134765625,
+          122.604248046875
+        ]
+      },
+      "pred_area": 0.04154142069328507,
+      "iou": 0.9811860983870504,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 246.97668000590056
+    },
+    {
+      "source_stamp_ns": 46236000000,
+      "phase": "clean_motion",
+      "reference": [
+        919,
+        574,
+        699,
+        123
+      ],
+      "reference_area": 0.04146267361111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9234157204627991,
+        "bbox": [
+          913.2588500976562,
+          573.9636840820312,
+          702.9140014648438,
+          122.2998046875
+        ]
+      },
+      "pred_area": 0.04145748702317683,
+      "iou": 0.9830957383661082,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 245.02063597901724
+    },
+    {
+      "source_stamp_ns": 46932000000,
+      "phase": "clean_motion",
+      "reference": [
+        875,
+        573,
+        687,
+        122
+      ],
+      "reference_area": 0.04041956018518519,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9101945161819458,
+        "bbox": [
+          875.2761840820312,
+          572.4992065429688,
+          676.5232543945312,
+          119.53924560546875
+        ]
+      },
+      "pred_area": 0.039000327674034954,
+      "iou": 0.9569768630183783,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 267.3074640042614
+    },
+    {
+      "source_stamp_ns": 47416000000,
+      "phase": "clean_motion",
+      "reference": [
+        832,
+        569,
+        676,
+        121
+      ],
+      "reference_area": 0.039446373456790126,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9200030565261841,
+        "bbox": [
+          828.9402465820312,
+          570.000244140625,
+          660.0449829101562,
+          119.630615234375
+        ]
+      },
+      "pred_area": 0.038079469226420005,
+      "iou": 0.9565919617888168,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 263.3013669983484
+    },
+    {
+      "source_stamp_ns": 47996000000,
+      "phase": "clean_motion",
+      "reference": [
+        778,
+        562,
+        661,
+        119
+      ],
+      "reference_area": 0.03793354552469136,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9137535095214844,
+        "bbox": [
+          775.7337036132812,
+          563.1491088867188,
+          643.7850952148438,
+          118.519775390625
+        ]
+      },
+      "pred_area": 0.036796520488375485,
+      "iou": 0.9527054358645023,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 275.21484898170456
+    },
+    {
+      "source_stamp_ns": 48620000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        726,
+        554,
+        640,
+        117
+      ],
+      "reference_area": 0.03611111111111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9246443510055542,
+        "bbox": [
+          726.5142822265625,
+          554.5250244140625,
+          646.119140625,
+          116.20037841796875
+        ]
+      },
+      "pred_area": 0.03620721867463241,
+      "iou": 0.9822563180220306,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 263.875379023375
+    },
+    {
+      "source_stamp_ns": 49276000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        657,
+        538,
+        624,
+        119
+      ],
+      "reference_area": 0.03581018518518519,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9345699548721313,
+        "bbox": [
+          655.9371337890625,
+          538.8984985351562,
+          606.946044921875,
+          116.8487548828125
+        ]
+      },
+      "pred_area": 0.03420181791578351,
+      "iou": 0.9518218582764829,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 252.798014000291
+    },
+    {
+      "source_stamp_ns": 49896000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        473,
+        399,
+        573,
+        113
+      ],
+      "reference_area": 0.03122540509259259,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9197002649307251,
+        "bbox": [
+          473.407470703125,
+          397.1547546386719,
+          573.32958984375,
+          114.05218505859375
+        ]
+      },
+      "pred_area": 0.03153428456810717,
+      "iou": 0.975098031474462,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 252.88811101927422
+    },
+    {
+      "source_stamp_ns": 50488000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        436,
+        404,
+        577,
+        116
+      ],
+      "reference_area": 0.03227816358024691,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9119205474853516,
+        "bbox": [
+          426.7350769042969,
+          404.6161193847656,
+          584.1620178222656,
+          114.11276245117188
+        ]
+      },
+      "pred_area": 0.03214715546525339,
+      "iou": 0.9649040031263457,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.82196199218743
+    },
+    {
+      "source_stamp_ns": 50900000000,
+      "phase": "poles_motion",
+      "reference": [
+        413,
+        412,
+        576,
+        117
+      ],
+      "reference_area": 0.0325,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9344650506973267,
+        "bbox": [
+          413.9667663574219,
+          411.3767395019531,
+          581.5275573730469,
+          116.48025512695312
+        ]
+      },
+      "pred_area": 0.0326661256974182,
+      "iou": 0.9724810941046725,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 244.18210401199758
+    },
+    {
+      "source_stamp_ns": 51536000000,
+      "phase": "poles_motion",
+      "reference": [
+        401,
+        423,
+        573,
+        119
+      ],
+      "reference_area": 0.032883391203703705,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9335484504699707,
+        "bbox": [
+          409.5843200683594,
+          424.0181579589844,
+          567.5888366699219,
+          114.94863891601562
+        ]
+      },
+      "pred_area": 0.03146391022334694,
+      "iou": 0.946420976057444,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.56795697310008
+    },
+    {
+      "source_stamp_ns": 52220000000,
+      "phase": "poles_motion",
+      "reference": [
+        405,
+        438,
+        568,
+        117
+      ],
+      "reference_area": 0.03204861111111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9210931658744812,
+        "bbox": [
+          402.4545593261719,
+          440.29083251953125,
+          574.4284973144531,
+          111.47149658203125
+        ]
+      },
+      "pred_area": 0.03087982459250068,
+      "iou": 0.9425839629567353,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.7306680108886
+    },
+    {
+      "source_stamp_ns": 52772000000,
+      "phase": "poles_motion",
+      "reference": [
+        419,
+        451,
+        565,
+        117
+      ],
+      "reference_area": 0.03187934027777778,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9378269910812378,
+        "bbox": [
+          422.3484191894531,
+          450.09228515625,
+          555.8623962402344,
+          113.88922119140625
+        ]
+      },
+      "pred_area": 0.030529868536549556,
+      "iou": 0.9428401352757978,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.4432380099315
+    },
+    {
+      "source_stamp_ns": 53412000000,
+      "phase": "poles_motion",
+      "reference": [
+        441,
+        464,
+        561,
+        115
+      ],
+      "reference_area": 0.031112557870370372,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9436038732528687,
+        "bbox": [
+          449.74713134765625,
+          465.35833740234375,
+          546.6845092773438,
+          110.13812255859375
+        ]
+      },
+      "pred_area": 0.029036846780320587,
+      "iou": 0.9332838174637336,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 253.94023000262678
+    },
+    {
+      "source_stamp_ns": 53824000000,
+      "phase": "poles_motion",
+      "reference": [
+        463,
+        475,
+        560,
+        113
+      ],
+      "reference_area": 0.030516975308641975,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9262635707855225,
+        "bbox": [
+          460.4944152832031,
+          475.383544921875,
+          561.6827087402344,
+          112.1905517578125
+        ]
+      },
+      "pred_area": 0.030389415994593744,
+      "iou": 0.9869934154823661,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 251.85597900417633
+    },
+    {
+      "source_stamp_ns": 54464000000,
+      "phase": "poles_motion",
+      "reference": [
+        527,
+        494,
+        541,
+        108
+      ],
+      "reference_area": 0.028177083333333332,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9422539472579956,
+        "bbox": [
+          533.5322265625,
+          494.42193603515625,
+          528.072509765625,
+          108.45135498046875
+        ]
+      },
+      "pred_area": 0.027618720684808473,
+      "iou": 0.964676984521843,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 242.45305400108919
+    },
+    {
+      "source_stamp_ns": 55164000000,
+      "phase": "poles_motion",
+      "reference": [
+        588,
+        515,
+        541,
+        102
+      ],
+      "reference_area": 0.026611689814814814,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9403905868530273,
+        "bbox": [
+          597.8549194335938,
+          516.7125244140625,
+          527.7676391601562,
+          100.7398681640625
+        ]
+      },
+      "pred_area": 0.02564006673912647,
+      "iou": 0.9550299559547423,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.08693401468918
+    },
+    {
+      "source_stamp_ns": 55836000000,
+      "phase": "poles_motion",
+      "reference": [
+        645,
+        531,
+        539,
+        98
+      ],
+      "reference_area": 0.025473572530864196,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9427664279937744,
+        "bbox": [
+          641.6810302734375,
+          528.3124389648438,
+          529.423095703125,
+          101.0086669921875
+        ]
+      },
+      "pred_area": 0.025789120935498632,
+      "iou": 0.9418723841867311,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 253.50761497975327
+    },
+    {
+      "source_stamp_ns": 56384000000,
+      "phase": "poles_motion",
+      "reference": [
+        694,
+        542,
+        545,
+        99
+      ],
+      "reference_area": 0.02601996527777778,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9337449073791504,
+        "bbox": [
+          704.59375,
+          540.2619018554688,
+          523.945068359375,
+          101.1873779296875
+        ]
+      },
+      "pred_area": 0.025567432314079874,
+      "iou": 0.9413712954587877,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 262.9659390076995
+    },
+    {
+      "source_stamp_ns": 56876000000,
+      "phase": "poles_motion",
+      "reference": [
+        749,
+        551,
+        545,
+        100
+      ],
+      "reference_area": 0.026282793209876542,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9244595766067505,
+        "bbox": [
+          743.6387939453125,
+          550.8279418945312,
+          558.1025390625,
+          98.75958251953125
+        ]
+      },
+      "pred_area": 0.02658081296339838,
+      "iou": 0.9613945584966719,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 262.9271319892723
+    },
+    {
+      "source_stamp_ns": 57432000000,
+      "phase": "poles_motion",
+      "reference": [
+        793,
+        558,
+        550,
+        100
+      ],
+      "reference_area": 0.02652391975308642,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9377111196517944,
+        "bbox": [
+          792.14453125,
+          557.2628784179688,
+          545.5103759765625,
+          98.55084228515625
+        ]
+      },
+      "pred_area": 0.025926170441638936,
+      "iou": 0.9601508545758299,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 269.87569697666913
+    },
+    {
+      "source_stamp_ns": 58068000000,
+      "phase": "poles_motion",
+      "reference": [
+        833,
+        562,
+        552,
+        102
+      ],
+      "reference_area": 0.02715277777777778,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.939234733581543,
+        "bbox": [
+          835.3225708007812,
+          561.56396484375,
+          556.9020385742188,
+          99.00714111328125
+        ]
+      },
+      "pred_area": 0.026590122839212804,
+      "iou": 0.9462677259070827,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 278.16939400509
+    },
+    {
+      "source_stamp_ns": 58604000000,
+      "phase": "poles_motion",
+      "reference": [
+        875,
+        565,
+        550,
+        103
+      ],
+      "reference_area": 0.027319637345679014,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9271895289421082,
+        "bbox": [
+          869.97802734375,
+          565.3814086914062,
+          559.9010009765625,
+          101.385498046875
+        ]
+      },
+      "pred_area": 0.027375502431014966,
+      "iou": 0.9671870127981184,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 255.5611540155951
+    },
+    {
+      "source_stamp_ns": 59232000000,
+      "phase": "poles_motion",
+      "reference": [
+        913,
+        565,
+        563,
+        105
+      ],
+      "reference_area": 0.028508391203703704,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9390947222709656,
+        "bbox": [
+          901.8641967773438,
+          565.563720703125,
+          576.3438110351562,
+          102.41436767578125
+        ]
+      },
+      "pred_area": 0.028465416170435708,
+      "iou": 0.9533360714194972,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 249.29540400626138
+    },
+    {
+      "source_stamp_ns": 59668000000,
+      "phase": "poles_motion",
+      "reference": [
+        928,
+        563,
+        567,
+        106
+      ],
+      "reference_area": 0.028984375,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9292946457862854,
+        "bbox": [
+          927.4586791992188,
+          564.5084838867188,
+          562.4314575195312,
+          104.0537109375
+        ]
+      },
+      "pred_area": 0.028222936102861744,
+      "iou": 0.9718813226112014,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 254.67183100408874
+    },
+    {
+      "source_stamp_ns": 60304000000,
+      "phase": "poles_motion",
+      "reference": [
+        941,
+        552,
+        571,
+        116
+      ],
+      "reference_area": 0.031942515432098764,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9401357173919678,
+        "bbox": [
+          947.9124755859375,
+          553.1611328125,
+          556.9449462890625,
+          116.156005859375
+        ]
+      },
+      "pred_area": 0.031198158007572165,
+      "iou": 0.9550445546883319,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 268.4267569857184
+    },
+    {
+      "source_stamp_ns": 60968000000,
+      "phase": "poles_motion",
+      "reference": [
+        938,
+        541,
+        573,
+        124
+      ],
+      "reference_area": 0.03426504629629629,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9348484873771667,
+        "bbox": [
+          938.1769409179688,
+          541.3878173828125,
+          575.9548950195312,
+          125.4598388671875
+        ]
+      },
+      "pred_area": 0.03484722623645751,
+      "iou": 0.9766163587465356,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 275.18841100391
+    },
+    {
+      "source_stamp_ns": 61432000000,
+      "phase": "poles_motion",
+      "reference": [
+        931,
+        533,
+        572,
+        129
+      ],
+      "reference_area": 0.03558449074074074,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9173554182052612,
+        "bbox": [
+          933.8190307617188,
+          536.1882934570312,
+          561.7272338867188,
+          124.46832275390625
+        ]
+      },
+      "pred_area": 0.03371780798952117,
+      "iou": 0.9475422378580676,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.72343199281022
+    },
+    {
+      "source_stamp_ns": 62052000000,
+      "phase": "poles_motion",
+      "reference": [
+        905,
+        516,
+        568,
+        137
+      ],
+      "reference_area": 0.03752700617283951,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9150675535202026,
+        "bbox": [
+          904.301513671875,
+          517.4205932617188,
+          563.6939697265625,
+          133.67266845703125
+        ]
+      },
+      "pred_area": 0.03633800015744917,
+      "iou": 0.9659571116255651,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 262.14730099309236
+    },
+    {
+      "source_stamp_ns": 62636000000,
+      "phase": "poles_motion",
+      "reference": [
+        874,
+        502,
+        560,
+        141
+      ],
+      "reference_area": 0.038078703703703705,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9190552234649658,
+        "bbox": [
+          871.773193359375,
+          502.8603515625,
+          565.114013671875,
+          137.57269287109375
+        ]
+      },
+      "pred_area": 0.03749240771606478,
+      "iou": 0.9670760257427681,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.76362100825645
+    },
+    {
+      "source_stamp_ns": 63352000000,
+      "phase": "poles_motion",
+      "reference": [
+        823,
+        483,
+        547,
+        144
+      ],
+      "reference_area": 0.03798611111111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9318812489509583,
+        "bbox": [
+          823.39013671875,
+          486.1368713378906,
+          547.147705078125,
+          139.00332641601562
+        ]
+      },
+      "pred_area": 0.036677927781032245,
+      "iou": 0.9636977131996456,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 254.81982200290076
+    },
+    {
+      "source_stamp_ns": 63960000000,
+      "phase": "poles_motion",
+      "reference": [
+        775,
+        467,
+        532,
+        146
+      ],
+      "reference_area": 0.03745756172839506,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9271561503410339,
+        "bbox": [
+          773.3565673828125,
+          471.6551513671875,
+          535.76220703125,
+          140.9970703125
+        ]
+      },
+      "pred_area": 0.036429832935747176,
+      "iou": 0.959182629853916,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 260.299453017069
+    },
+    {
+      "source_stamp_ns": 64576000000,
+      "phase": "poles_motion",
+      "reference": [
+        720,
+        452,
+        517,
+        144
+      ],
+      "reference_area": 0.035902777777777777,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9373981952667236,
+        "bbox": [
+          719.3565673828125,
+          454.2099914550781,
+          515.6851806640625,
+          138.96951293945312
+        ]
+      },
+      "pred_area": 0.0345604351789056,
+      "iou": 0.9602573211344646,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 256.2590559828095
+    },
+    {
+      "source_stamp_ns": 65272000000,
+      "phase": "poles_motion",
+      "reference": [
+        634,
+        431,
+        501,
+        141
+      ],
+      "reference_area": 0.03406684027777778,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9327985644340515,
+        "bbox": [
+          632.467529296875,
+          433.7322692871094,
+          500.9769287109375,
+          138.10250854492188
+        ]
+      },
+      "pred_area": 0.033365244298857524,
+      "iou": 0.9734927933473256,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 257.3943820025306
+    },
+    {
+      "source_stamp_ns": 65732000000,
+      "phase": "poles_motion",
+      "reference": [
+        588,
+        422,
+        505,
+        137
+      ],
+      "reference_area": 0.033364679783950614,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9128094911575317,
+        "bbox": [
+          587.4874877929688,
+          424.11163330078125,
+          501.42657470703125,
+          134.4356689453125
+        ]
+      },
+      "pred_area": 0.03250849585151257,
+      "iou": 0.9723743666816623,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 252.9825750098098
+    },
+    {
+      "source_stamp_ns": 66356000000,
+      "phase": "poles_motion",
+      "reference": [
+        527,
+        410,
+        517,
+        132
+      ],
+      "reference_area": 0.03291087962962963,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9213416576385498,
+        "bbox": [
+          527.9024658203125,
+          408.2174377441406,
+          516.7159423828125,
+          132.96310424804688
+        ]
+      },
+      "pred_area": 0.03313279114278245,
+      "iou": 0.9776991781197008,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 262.84090799163096
+    },
+    {
+      "source_stamp_ns": 67052000000,
+      "phase": "poles_motion",
+      "reference": [
+        417,
+        389,
+        559,
+        132
+      ],
+      "reference_area": 0.03558449074074074,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9331614971160889,
+        "bbox": [
+          417.147216796875,
+          391.8544006347656,
+          560.1161499023438,
+          130.45193481445312
+        ]
+      },
+      "pred_area": 0.0352373820773452,
+      "iou": 0.9663981767564652,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 263.9169309986755
+    },
+    {
+      "source_stamp_ns": 67544000000,
+      "phase": "poles_motion",
+      "reference": [
+        355,
+        378,
+        588,
+        133
+      ],
+      "reference_area": 0.03771412037037037,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9352269172668457,
+        "bbox": [
+          358.6940612792969,
+          380.1341247558594,
+          579.7624816894531,
+          129.67510986328125
+        ]
+      },
+      "pred_area": 0.03625615524097628,
+      "iou": 0.9613416642075651,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 275.19029498216696
+    },
+    {
+      "source_stamp_ns": 68032000000,
+      "phase": "poles_motion",
+      "reference": [
+        306,
+        369,
+        615,
+        135
+      ],
+      "reference_area": 0.0400390625,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9195061922073364,
+        "bbox": [
+          307.3719787597656,
+          368.6959533691406,
+          610.8471984863281,
+          132.71722412109375
+        ]
+      },
+      "pred_area": 0.03909623097282612,
+      "iou": 0.9720407736957656,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 278.7883790151682
+    },
+    {
+      "source_stamp_ns": 68680000000,
+      "phase": "poles_motion",
+      "reference": [
+        272,
+        362,
+        637,
+        138
+      ],
+      "reference_area": 0.04239293981481482,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9395826458930969,
+        "bbox": [
+          270.21368408203125,
+          363.2456359863281,
+          639.5631103515625,
+          134.33642578125
+        ]
+      },
+      "pred_area": 0.04143355628190976,
+      "iou": 0.9696543209286149,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 262.6522960199509
+    },
+    {
+      "source_stamp_ns": 69224000000,
+      "phase": "poles_motion",
+      "reference": [
+        264,
+        360,
+        652,
+        140
+      ],
+      "reference_area": 0.04402006172839506,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9328970909118652,
+        "bbox": [
+          264.30487060546875,
+          362.1054382324219,
+          648.7205200195312,
+          138.56268310546875
+        ]
+      },
+      "pred_area": 0.04334898526209549,
+      "iou": 0.9753755545808839,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 266.56368901603855
+    },
+    {
+      "source_stamp_ns": 69872000000,
+      "phase": "poles_motion",
+      "reference": [
+        283,
+        360,
+        656,
+        150
+      ],
+      "reference_area": 0.047453703703703706,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9346539974212646,
+        "bbox": [
+          284.1898498535156,
+          360.9793395996094,
+          647.6664733886719,
+          148.3011474609375
+        ]
+      },
+      "pred_area": 0.04632025519652719,
+      "iou": 0.9761146460926705,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.60689498949796
+    },
+    {
+      "source_stamp_ns": 70536000000,
+      "phase": "poles_motion",
+      "reference": [
+        341,
+        364,
+        653,
+        165
+      ],
+      "reference_area": 0.0519603587962963,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9329315423965454,
+        "bbox": [
+          341.5007629394531,
+          364.3620300292969,
+          646.1261901855469,
+          160.67898559570312
+        ]
+      },
+      "pred_area": 0.05006698534231772,
+      "iou": 0.9635611936129753,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 264.20642697485164
+    },
+    {
+      "source_stamp_ns": 71128000000,
+      "phase": "poles_motion",
+      "reference": [
+        424,
+        374,
+        636,
+        177
+      ],
+      "reference_area": 0.054288194444444444,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9342468976974487,
+        "bbox": [
+          423.441650390625,
+          374.9761047363281,
+          632.020751953125,
+          174.40756225585938
+        ]
+      },
+      "pred_area": 0.05315837125928805,
+      "iou": 0.9774778015430993,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 253.42457302031107
+    },
+    {
+      "source_stamp_ns": 71700000000,
+      "phase": "poles_motion",
+      "reference": [
+        476,
+        381,
+        625,
+        182
+      ],
+      "reference_area": 0.054856288580246916,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9348562955856323,
+        "bbox": [
+          476.51947021484375,
+          379.0834655761719,
+          623.3280639648438,
+          180.10226440429688
+        ]
+      },
+      "pred_area": 0.05413907975830187,
+      "iou": 0.9662753831350938,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.19858399336226
+    },
+    {
+      "source_stamp_ns": 72396000000,
+      "phase": "poles_motion",
+      "reference": [
+        584,
+        400,
+        601,
+        188
+      ],
+      "reference_area": 0.054488811728395065,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9412679076194763,
+        "bbox": [
+          581.6986083984375,
+          402.7425842285156,
+          601.5531005859375,
+          182.89889526367188
+        ]
+      },
+      "pred_area": 0.053059123041861715,
+      "iou": 0.9664360937668872,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 253.37976700393483
+    },
+    {
+      "source_stamp_ns": 73136000000,
+      "phase": "poles_motion",
+      "reference": [
+        705,
+        431,
+        601,
+        189
+      ],
+      "reference_area": 0.054778645833333334,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9291386604309082,
+        "bbox": [
+          705.23583984375,
+          433.93048095703125,
+          598.928955078125,
+          182.0401611328125
+        ]
+      },
+      "pred_area": 0.05257963131246571,
+      "iou": 0.9598563548365502,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 277.88544399663806
+    },
+    {
+      "source_stamp_ns": 73828000000,
+      "phase": "poles_motion",
+      "reference": [
+        797,
+        461,
+        629,
+        182
+      ],
+      "reference_area": 0.05520736882716049,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9323614835739136,
+        "bbox": [
+          797.4744873046875,
+          461.151611328125,
+          634.784912109375,
+          180.75299072265625
+        ]
+      },
+      "pred_area": 0.05533336773215086,
+      "iou": 0.9826870573703953,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 273.51974201155826
+    },
+    {
+      "source_stamp_ns": 74372000000,
+      "phase": "poles_motion",
+      "reference": [
+        838,
+        478,
+        648,
+        177
+      ],
+      "reference_area": 0.0553125,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.937298059463501,
+        "bbox": [
+          838.71533203125,
+          476.0904235839844,
+          649.875732421875,
+          180.68130493164062
+        ]
+      },
+      "pred_area": 0.05662634807937408,
+      "iou": 0.9746686628774122,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 279.4140759797301
+    },
+    {
+      "source_stamp_ns": 74992000000,
+      "phase": "poles_motion",
+      "reference": [
+        899,
+        509,
+        680,
+        163
+      ],
+      "reference_area": 0.053452932098765435,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9349955320358276,
+        "bbox": [
+          897.7688598632812,
+          507.8724060058594,
+          683.5025024414062,
+          164.92233276367188
+        ]
+      },
+      "pred_area": 0.05436189581039933,
+      "iou": 0.9832793963844798,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 275.09267200366594
+    },
+    {
+      "source_stamp_ns": 75680000000,
+      "phase": "poles_motion",
+      "reference": [
+        934,
+        535,
+        698,
+        147
+      ],
+      "reference_area": 0.04948206018518519,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9403296709060669,
+        "bbox": [
+          936.2169799804688,
+          536.4038696289062,
+          692.6622924804688,
+          144.4456787109375
+        ]
+      },
+      "pred_area": 0.04825042194966011,
+      "iou": 0.9751093986201119,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 278.94296500016935
+    },
+    {
+      "source_stamp_ns": 76356000000,
+      "phase": "poles_motion",
+      "reference": [
+        948,
+        554,
+        707,
+        133
+      ],
+      "reference_area": 0.0453467399691358,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9222121238708496,
+        "bbox": [
+          948.0573120117188,
+          555.4609375,
+          710.2003784179688,
+          130.27313232421875
+        ]
+      },
+      "pred_area": 0.04461806899804894,
+      "iou": 0.9750172943009043,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 286.98345200973563
+    },
+    {
+      "source_stamp_ns": 77036000000,
+      "phase": "poles_motion",
+      "reference": [
+        951,
+        569,
+        702,
+        123
+      ],
+      "reference_area": 0.041640625,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9394068717956543,
+        "bbox": [
+          944.9349975585938,
+          569.2328491210938,
+          709.3031616210938,
+          121.4820556640625
+        ]
+      },
+      "pred_area": 0.04155459402138755,
+      "iou": 0.9776140283595071,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 260.28961801785044
+    },
+    {
+      "source_stamp_ns": 77632000000,
+      "phase": "poles_motion",
+      "reference": [
+        927,
+        573,
+        702,
+        123
+      ],
+      "reference_area": 0.041640625,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9331060647964478,
+        "bbox": [
+          935.80810546875,
+          574.1358642578125,
+          690.239501953125,
+          122.18280029296875
+        ]
+      },
+      "pred_area": 0.040671004639977276,
+      "iou": 0.971691937042389,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 270.0609479798004
+    },
+    {
+      "source_stamp_ns": 78180000000,
+      "phase": "poles_motion",
+      "reference": [
+        899,
+        574,
+        695,
+        123
+      ],
+      "reference_area": 0.04122540509259259,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9222298860549927,
+        "bbox": [
+          896.1522216796875,
+          576.7451171875,
+          692.586669921875,
+          117.63629150390625
+        ]
+      },
+      "pred_area": 0.039290763596956685,
+      "iou": 0.9454477201922483,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 317.43776198709384
+    },
+    {
+      "source_stamp_ns": 78664000000,
+      "phase": "poles_motion",
+      "reference": [
+        867,
+        573,
+        686,
+        121
+      ],
+      "reference_area": 0.04002989969135803,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9190179109573364,
+        "bbox": [
+          865.2696533203125,
+          572.5778198242188,
+          691.1993408203125,
+          119.02642822265625
+        ]
+      },
+      "pred_area": 0.03967543823673623,
+      "iou": 0.9695885552458563,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 274.8333550116513
+    },
+    {
+      "source_stamp_ns": 79256000000,
+      "phase": "poles_motion",
+      "reference": [
+        823,
+        568,
+        673,
+        121
+      ],
+      "reference_area": 0.039271315586419754,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.914795994758606,
+        "bbox": [
+          822.5372314453125,
+          568.8621826171875,
+          675.58935546875,
+          119.5257568359375
+        ]
+      },
+      "pred_area": 0.03894209540061032,
+      "iou": 0.984076087636488,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 266.97696902556345
+    },
+    {
+      "source_stamp_ns": 79884000000,
+      "phase": "poles_motion",
+      "reference": [
+        753,
+        558,
+        650,
+        118
+      ],
+      "reference_area": 0.03698881172839506,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9259324073791504,
+        "bbox": [
+          754.5349731445312,
+          560.0437622070312,
+          631.9341430664062,
+          117.84124755859375
+        ]
+      },
+      "pred_area": 0.03591237837278944,
+      "iou": 0.9407571568073043,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 267.3786800005473
+    },
+    {
+      "source_stamp_ns": 80432000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        702,
+        548,
+        636,
+        118
+      ],
+      "reference_area": 0.03619212962962963,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9185603857040405,
+        "bbox": [
+          707.2298583984375,
+          549.7390747070312,
+          635.876220703125,
+          117.92578125
+        ]
+      },
+      "pred_area": 0.03616232643938727,
+      "iou": 0.9561102059319161,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 279.20075398287736
+    },
+    {
+      "source_stamp_ns": 81064000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        637,
+        533,
+        615,
+        119
+      ],
+      "reference_area": 0.03529369212962963,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9200519919395447,
+        "bbox": [
+          634.017822265625,
+          534.9344482421875,
+          605.2525634765625,
+          113.798583984375
+        ]
+      },
+      "pred_area": 0.03321609021824164,
+      "iou": 0.9321741798980213,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 285.20779198152013
+    },
+    {
+      "source_stamp_ns": 81632000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        478,
+        399,
+        555,
+        113
+      ],
+      "reference_area": 0.030244502314814816,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9251861572265625,
+        "bbox": [
+          476.3612365722656,
+          397.9325866699219,
+          554.4756774902344,
+          113.66656494140625
+        ]
+      },
+      "pred_area": 0.03039416744013983,
+      "iou": 0.9804318218424413,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.8853729830589
+    },
+    {
+      "source_stamp_ns": 82092000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        442,
+        404,
+        559,
+        117
+      ],
+      "reference_area": 0.03154079861111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9179368019104004,
+        "bbox": [
+          436.8453369140625,
+          404.060791015625,
+          566.6455688476562,
+          116.59368896484375
+        ]
+      },
+      "pred_area": 0.03186115798974276,
+      "iou": 0.9831274961122315,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 286.51362398522906
+    },
+    {
+      "source_stamp_ns": 82512000000,
+      "phase": "pose_change",
+      "reference": [
+        422,
+        411,
+        562,
+        117
+      ],
+      "reference_area": 0.03171006944444445,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9356997013092041,
+        "bbox": [
+          416.2086181640625,
+          410.78778076171875,
+          567.7142944335938,
+          115.119873046875
+        ]
+      },
+      "pred_area": 0.03151774570895618,
+      "iou": 0.9703830500621196,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 292.23364999052137
+    },
+    {
+      "source_stamp_ns": 83136000000,
+      "phase": "pose_change",
+      "reference": [
+        405,
+        423,
+        564,
+        119
+      ],
+      "reference_area": 0.03236689814814815,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9349899291992188,
+        "bbox": [
+          407.0391540527344,
+          423.52532958984375,
+          564.5177307128906,
+          116.60723876953125
+        ]
+      },
+      "pred_area": 0.03174520342152391,
+      "iou": 0.9720318554148503,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 282.309817004716
+    },
+    {
+      "source_stamp_ns": 83644000000,
+      "phase": "pose_change",
+      "reference": [
+        407,
+        436,
+        563,
+        118
+      ],
+      "reference_area": 0.032038001543209876,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9411133527755737,
+        "bbox": [
+          408.2119445800781,
+          433.2684631347656,
+          561.2237243652344,
+          117.71713256835938
+        ]
+      },
+      "pred_area": 0.03186036244290638,
+      "iou": 0.9494702008694957,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 283.89655498904176
+    },
+    {
+      "source_stamp_ns": 84112000000,
+      "phase": "pose_change",
+      "reference": [
+        415,
+        447,
+        563,
+        116
+      ],
+      "reference_area": 0.03149498456790124,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9335347414016724,
+        "bbox": [
+          423.019775390625,
+          445.6483154296875,
+          552.4683837890625,
+          117.8994140625
+        ]
+      },
+      "pred_area": 0.03141189175192267,
+      "iou": 0.9657757107132775,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 274.83844000380486
+    },
+    {
+      "source_stamp_ns": 84724000000,
+      "phase": "pose_change",
+      "reference": [
+        444,
+        463,
+        556,
+        115
+      ],
+      "reference_area": 0.030835262345679012,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9494855999946594,
+        "bbox": [
+          450.72564697265625,
+          463.4732666015625,
+          549.5238647460938,
+          113.6414794921875
+        ]
+      },
+      "pred_area": 0.030116080732065408,
+      "iou": 0.9758004601085826,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 272.79808901948854
+    },
+    {
+      "source_stamp_ns": 85252000000,
+      "phase": "pose_change",
+      "reference": [
+        465,
+        475,
+        559,
+        113
+      ],
+      "reference_area": 0.030462480709876543,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9490005970001221,
+        "bbox": [
+          466.4249267578125,
+          473.98040771484375,
+          556.0155029296875,
+          113.11688232421875
+        ]
+      },
+      "pred_area": 0.030331182588415686,
+      "iou": 0.9779383057062443,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 277.4430959834717
+    },
+    {
+      "source_stamp_ns": 85744000000,
+      "phase": "pose_change",
+      "reference": [
+        518,
+        493,
+        547,
+        109
+      ],
+      "reference_area": 0.028753375771604937,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9475363492965698,
+        "bbox": [
+          518.6259155273438,
+          492.59600830078125,
+          549.1482543945312,
+          107.81268310546875
+        ]
+      },
+      "pred_area": 0.028551864741974794,
+      "iou": 0.9757660875475324,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 290.4953029938042
+    },
+    {
+      "source_stamp_ns": 86260000000,
+      "phase": "pose_change",
+      "reference": [
+        553,
+        503,
+        540,
+        106
+      ],
+      "reference_area": 0.027604166666666666,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9360391497612,
+        "bbox": [
+          554.2687377929688,
+          504.0522766113281,
+          537.2603149414062,
+          104.45523071289062
+        ]
+      },
+      "pred_area": 0.027063874493675186,
+      "iou": 0.980427151468988,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 353.0869619862642
+    },
+    {
+      "source_stamp_ns": 86832000000,
+      "phase": "pose_change",
+      "reference": [
+        618,
+        522,
+        531,
+        100
+      ],
+      "reference_area": 0.025607638888888888,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9365799427032471,
+        "bbox": [
+          610.8694458007812,
+          522.5452880859375,
+          539.3822631835938,
+          98.56951904296875
+        ]
+      },
+      "pred_area": 0.0256397811836009,
+      "iou": 0.9705927732660613,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 286.8925130169373
+    },
+    {
+      "source_stamp_ns": 87504000000,
+      "phase": "pose_change",
+      "reference": [
+        686,
+        538,
+        526,
+        99
+      ],
+      "reference_area": 0.025112847222222224,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9419071078300476,
+        "bbox": [
+          695.2181396484375,
+          537.826904296875,
+          515.429931640625,
+          98.06085205078125
+        ]
+      },
+      "pred_area": 0.024374758038751748,
+      "iou": 0.9672386178214926,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 299.6725109987892
+    },
+    {
+      "source_stamp_ns": 88084000000,
+      "phase": "pose_change",
+      "reference": [
+        739,
+        547,
+        516,
+        99
+      ],
+      "reference_area": 0.024635416666666667,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9559036493301392,
+        "bbox": [
+          736.1012573242188,
+          545.1640014648438,
+          509.37506103515625,
+          98.63836669921875
+        ]
+      },
+      "pred_area": 0.02423028745072467,
+      "iou": 0.9374431848573402,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 292.4126359866932
+    },
+    {
+      "source_stamp_ns": 88680000000,
+      "phase": "pose_change",
+      "reference": [
+        806,
+        556,
+        503,
+        100
+      ],
+      "reference_area": 0.02425733024691358,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9502376317977905,
+        "bbox": [
+          801.6729125976562,
+          555.2421875,
+          505.38275146484375,
+          100.36767578125
+        ]
+      },
+      "pred_area": 0.02446184999250554,
+      "iou": 0.9764463822598269,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 321.30441200570203
+    },
+    {
+      "source_stamp_ns": 89220000000,
+      "phase": "pose_change",
+      "reference": [
+        864,
+        562,
+        487,
+        101
+      ],
+      "reference_area": 0.023720582561728393,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9434195160865784,
+        "bbox": [
+          862.494873046875,
+          561.92236328125,
+          491.3052978515625,
+          100.38995361328125
+        ]
+      },
+      "pred_area": 0.02378574269930444,
+      "iou": 0.9837904199095923,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 278.1875029904768
+    },
+    {
+      "source_stamp_ns": 89832000000,
+      "phase": "pose_change",
+      "reference": [
+        918,
+        565,
+        472,
+        103
+      ],
+      "reference_area": 0.023445216049382715,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9440606832504272,
+        "bbox": [
+          919.4782104492188,
+          564.6722412109375,
+          473.70367431640625,
+          101.59918212890625
+        ]
+      },
+      "pred_area": 0.02320983115451613,
+      "iou": 0.9706054088217274,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 286.79920101421885
+    },
+    {
+      "source_stamp_ns": 90324000000,
+      "phase": "pose_change",
+      "reference": [
+        959,
+        565,
+        455,
+        104
+      ],
+      "reference_area": 0.022820216049382717,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9423747658729553,
+        "bbox": [
+          962.0074462890625,
+          565.0250244140625,
+          452.6220703125,
+          103.14093017578125
+        ]
+      },
+      "pred_area": 0.022513436222086763,
+      "iou": 0.9838345962966456,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 277.80558800441213
+    },
+    {
+      "source_stamp_ns": 90796000000,
+      "phase": "pose_change",
+      "reference": [
+        990,
+        563,
+        452,
+        106
+      ],
+      "reference_area": 0.02310570987654321,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9390883445739746,
+        "bbox": [
+          992.2172241210938,
+          563.138671875,
+          447.23321533203125,
+          104.5887451171875
+        ]
+      },
+      "pred_area": 0.022557658548563873,
+      "iou": 0.9762806972429047,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 270.1246080105193
+    },
+    {
+      "source_stamp_ns": 91316000000,
+      "phase": "pose_change",
+      "reference": [
+        1003,
+        557,
+        466,
+        111
+      ],
+      "reference_area": 0.024945023148148147,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9472787380218506,
+        "bbox": [
+          1006.6276245117188,
+          555.3651123046875,
+          466.60650634765625,
+          112.4176025390625
+        ]
+      },
+      "pred_area": 0.025296481854133565,
+      "iou": 0.9672371800886018,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 278.52650498971343
+    },
+    {
+      "source_stamp_ns": 91888000000,
+      "phase": "pose_change",
+      "reference": [
+        991,
+        545,
+        498,
+        121
+      ],
+      "reference_area": 0.02905960648148148,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9442464709281921,
+        "bbox": [
+          999.0421142578125,
+          547.5443115234375,
+          494.272705078125,
+          118.532958984375
+        ]
+      },
+      "pred_area": 0.02825405395356938,
+      "iou": 0.9544625633451238,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 254.9494480190333
+    },
+    {
+      "source_stamp_ns": 92340000000,
+      "phase": "pose_change",
+      "reference": [
+        975,
+        536,
+        518,
+        127
+      ],
+      "reference_area": 0.031725501543209876,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9382222294807434,
+        "bbox": [
+          985.142578125,
+          538.489013671875,
+          510.8514404296875,
+          124.559326171875
+        ]
+      },
+      "pred_area": 0.03068639621617169,
+      "iou": 0.9554321705222112,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 263.14214000012726
+    },
+    {
+      "source_stamp_ns": 92924000000,
+      "phase": "pose_change",
+      "reference": [
+        941,
+        522,
+        547,
+        134
+      ],
+      "reference_area": 0.03534818672839506,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9172062873840332,
+        "bbox": [
+          946.4957885742188,
+          521.43115234375,
+          542.0364379882812,
+          133.29400634765625
+        ]
+      },
+      "pred_area": 0.03484288599820165,
+      "iou": 0.975491073107211,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 265.8763060171623
+    },
+    {
+      "source_stamp_ns": 93476000000,
+      "phase": "pose_change",
+      "reference": [
+        892,
+        506,
+        576,
+        140
+      ],
+      "reference_area": 0.03888888888888889,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9246233105659485,
+        "bbox": [
+          903.9098510742188,
+          507.4772033691406,
+          568.1615600585938,
+          138.50186157226562
+        ]
+      },
+      "pred_area": 0.03794918679683538,
+      "iou": 0.9621155834228157,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 310.0490299984813
+    },
+    {
+      "source_stamp_ns": 94056000000,
+      "phase": "pose_change",
+      "reference": [
+        837,
+        491,
+        602,
+        144
+      ],
+      "reference_area": 0.041805555555555554,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9395290613174438,
+        "bbox": [
+          848.4933471679688,
+          493.3751220703125,
+          587.7432250976562,
+          142.17669677734375
+        ]
+      },
+      "pred_area": 0.040298702882738985,
+      "iou": 0.9566352794298709,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 271.6306319925934
+    },
+    {
+      "source_stamp_ns": 94696000000,
+      "phase": "pose_change",
+      "reference": [
+        744,
+        469,
+        638,
+        146
+      ],
+      "reference_area": 0.04492091049382716,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9284030199050903,
+        "bbox": [
+          744.656005859375,
+          469.7790832519531,
+          638.9044189453125,
+          145.05770874023438
+        ]
+      },
+      "pred_area": 0.04469425690404023,
+      "iou": 0.9901183551888973,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 283.32040598616004
+    },
+    {
+      "source_stamp_ns": 95228000000,
+      "phase": "pose_change",
+      "reference": [
+        687,
+        457,
+        656,
+        146
+      ],
+      "reference_area": 0.04618827160493827,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9173800945281982,
+        "bbox": [
+          686.7498779296875,
+          456.3593444824219,
+          655.754150390625,
+          145.36392211914062
+        ]
+      },
+      "pred_area": 0.0459698086644898,
+      "iou": 0.9858090621067872,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 278.0867830151692
+    },
+    {
+      "source_stamp_ns": 95844000000,
+      "phase": "pose_change",
+      "reference": [
+        584,
+        437,
+        686,
+        143
+      ],
+      "reference_area": 0.04730806327160494,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9268699884414673,
+        "bbox": [
+          591.7157592773438,
+          436.0517578125,
+          678.7008666992188,
+          143.9197998046875
+        ]
+      },
+      "pred_area": 0.04710575465982806,
+      "iou": 0.9815206172269731,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 285.4405480029527
+    },
+    {
+      "source_stamp_ns": 96344000000,
+      "phase": "pose_change",
+      "reference": [
+        507,
+        424,
+        707,
+        139
+      ],
+      "reference_area": 0.04739245756172839,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9363937377929688,
+        "bbox": [
+          504.0634460449219,
+          423.2003173828125,
+          708.7224426269531,
+          138.0672607421875
+        ]
+      },
+      "pred_area": 0.04718912339892726,
+      "iou": 0.9762065767585741,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.6658259970136
+    },
+    {
+      "source_stamp_ns": 96916000000,
+      "phase": "pose_change",
+      "reference": [
+        423,
+        410,
+        727,
+        134
+      ],
+      "reference_area": 0.04698013117283951,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9414123296737671,
+        "bbox": [
+          421.0304260253906,
+          406.5495300292969,
+          725.4394226074219,
+          134.64987182617188
+        ]
+      },
+      "pred_area": 0.047106638344782736,
+      "iou": 0.9474872429871143,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.99145599780604
+    },
+    {
+      "source_stamp_ns": 97604000000,
+      "phase": "pose_change",
+      "reference": [
+        343,
+        395,
+        746,
+        132
+      ],
+      "reference_area": 0.04748842592592593,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9396312832832336,
+        "bbox": [
+          345.6805725097656,
+          396.54632568359375,
+          745.4394226074219,
+          129.4920654296875
+        ]
+      },
+      "pred_area": 0.046551162464385,
+      "iou": 0.9747580518034921,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 275.25540901115164
+    },
+    {
+      "source_stamp_ns": 98160000000,
+      "phase": "pose_change",
+      "reference": [
+        281,
+        382,
+        758,
+        134
+      ],
+      "reference_area": 0.04898341049382716,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.934186577796936,
+        "bbox": [
+          284.232421875,
+          383.3041076660156,
+          747.2930908203125,
+          136.22842407226562
+        ]
+      },
+      "pred_area": 0.049094598805239024,
+      "iou": 0.9515495244464183,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 303.93177102087066
+    },
+    {
+      "source_stamp_ns": 98728000000,
+      "phase": "pose_change",
+      "reference": [
+        233,
+        372,
+        768,
+        136
+      ],
+      "reference_area": 0.05037037037037037,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.930392861366272,
+        "bbox": [
+          232.95144653320312,
+          374.5890197753906,
+          769.8222351074219,
+          131.21337890625
+        ]
+      },
+      "pred_area": 0.04871285523997223,
+      "iou": 0.9626006779745562,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 265.4236769885756
+    },
+    {
+      "source_stamp_ns": 99184000000,
+      "phase": "pose_change",
+      "reference": [
+        195,
+        364,
+        774,
+        138
+      ],
+      "reference_area": 0.05151041666666667,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9312385320663452,
+        "bbox": [
+          190.45999145507812,
+          365.4813537597656,
+          774.8202209472656,
+          135.98126220703125
+        ]
+      },
+      "pred_area": 0.05081068269094329,
+      "iou": 0.9750004965636285,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.00320401322097
+    },
+    {
+      "source_stamp_ns": 99692000000,
+      "phase": "pose_change",
+      "reference": [
+        183,
+        362,
+        774,
+        139
+      ],
+      "reference_area": 0.051883680555555554,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9358986020088196,
+        "bbox": [
+          184.84384155273438,
+          363.80303955078125,
+          765.3083801269531,
+          135.5068359375
+        ]
+      },
+      "pred_area": 0.050011823450741184,
+      "iou": 0.9639220447591408,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 247.83886098884977
+    },
+    {
+      "source_stamp_ns": 100396000000,
+      "phase": "pose_change",
+      "reference": [
+        193,
+        362,
+        765,
+        141
+      ],
+      "reference_area": 0.052018229166666666,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9338850975036621,
+        "bbox": [
+          196.46939086914062,
+          362.00006103515625,
+          765.2243347167969,
+          140.38046264648438
+        ]
+      },
+      "pred_area": 0.05180485442510231,
+      "iou": 0.9863493307551401,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 249.99601201852784
+    },
+    {
+      "source_stamp_ns": 100980000000,
+      "phase": "pose_change",
+      "reference": [
+        227,
+        364,
+        749,
+        150
+      ],
+      "reference_area": 0.05418113425925926,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9386060833930969,
+        "bbox": [
+          223.95590209960938,
+          363.45904541015625,
+          748.4190979003906,
+          147.79037475585938
+        ]
+      },
+      "pred_area": 0.053341598646383555,
+      "iou": 0.9695497228638883,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 255.56723901536316
+    },
+    {
+      "source_stamp_ns": 101652000000,
+      "phase": "pose_change",
+      "reference": [
+        287,
+        369,
+        726,
+        163
+      ],
+      "reference_area": 0.05706886574074074,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9418601393699646,
+        "bbox": [
+          287.4868469238281,
+          370.588623046875,
+          723.9237365722656,
+          160.2498779296875
+        ]
+      },
+      "pred_area": 0.055945549004682106,
+      "iou": 0.9803164699091486,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 274.7385859838687
+    },
+    {
+      "source_stamp_ns": 102204000000,
+      "phase": "pose_change",
+      "reference": [
+        370,
+        379,
+        695,
+        173
+      ],
+      "reference_area": 0.05798369984567901,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9425819516181946,
+        "bbox": [
+          378.1524353027344,
+          379.178466796875,
+          686.2938537597656,
+          169.2176513671875
+        ]
+      },
+      "pred_area": 0.056005514120835063,
+      "iou": 0.9658837616414819,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 257.35927699133754
+    },
+    {
+      "source_stamp_ns": 102864000000,
+      "phase": "pose_change",
+      "reference": [
+        468,
+        394,
+        660,
+        180
+      ],
+      "reference_area": 0.057291666666666664,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9465394020080566,
+        "bbox": [
+          473.4099426269531,
+          395.88336181640625,
+          653.0087585449219,
+          176.22802734375
+        ]
+      },
+      "pred_area": 0.05549693545358928,
+      "iou": 0.9686737824626492,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.93383798049763
+    },
+    {
+      "source_stamp_ns": 103532000000,
+      "phase": "pose_change",
+      "reference": [
+        568,
+        411,
+        629,
+        183
+      ],
+      "reference_area": 0.05551070601851852,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9371821284294128,
+        "bbox": [
+          567.9337768554688,
+          409.2265319824219,
+          626.4133911132812,
+          183.38357543945312
+        ]
+      },
+      "pred_area": 0.055398306021173835,
+      "iou": 0.9786718102367681,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 269.4450579874683
+    },
+    {
+      "source_stamp_ns": 104068000000,
+      "phase": "pose_change",
+      "reference": [
+        667,
+        429,
+        617,
+        185
+      ],
+      "reference_area": 0.05504677854938272,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9481213092803955,
+        "bbox": [
+          669.4352416992188,
+          433.1269226074219,
+          612.6517944335938,
+          181.30020141601562
+        ]
+      },
+      "pred_area": 0.05356572807132231,
+      "iou": 0.9685817041142596,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 280.3281079977751
+    },
+    {
+      "source_stamp_ns": 104776000000,
+      "phase": "pose_change",
+      "reference": [
+        801,
+        459,
+        606,
+        182
+      ],
+      "reference_area": 0.05318865740740741,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9435616135597229,
+        "bbox": [
+          798.5247802734375,
+          457.4078063964844,
+          608.655029296875,
+          181.42727661132812
+        ]
+      },
+      "pred_area": 0.05325358042106489,
+      "iou": 0.9753128762760005,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 282.0585439912975
+    },
+    {
+      "source_stamp_ns": 105340000000,
+      "phase": "pose_change",
+      "reference": [
+        874,
+        483,
+        626,
+        176
+      ],
+      "reference_area": 0.05313271604938272,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9409242868423462,
+        "bbox": [
+          870.3217163085938,
+          484.8668518066406,
+          628.1963500976562,
+          171.20761108398438
+        ]
+      },
+      "pred_area": 0.05186728221059897,
+      "iou": 0.9649521443629548,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.87663099658675
+    },
+    {
+      "source_stamp_ns": 105932000000,
+      "phase": "pose_change",
+      "reference": [
+        925,
+        507,
+        653,
+        168
+      ],
+      "reference_area": 0.052905092592592594,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9305236339569092,
+        "bbox": [
+          926.646240234375,
+          509.395751953125,
+          653.41259765625,
+          166.002685546875
+        ]
+      },
+      "pred_area": 0.052309146402921114,
+      "iou": 0.977894562962261,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 260.54704500711523
+    },
+    {
+      "source_stamp_ns": 106528000000,
+      "phase": "pose_change",
+      "reference": [
+        958,
+        527,
+        669,
+        158
+      ],
+      "reference_area": 0.05097511574074074,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9513561725616455,
+        "bbox": [
+          956.969970703125,
+          529.966064453125,
+          672.1395263671875,
+          154.43731689453125
+        ]
+      },
+      "pred_area": 0.05005952210209755,
+      "iou": 0.9729882301326389,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 253.1827710045036
+    },
+    {
+      "source_stamp_ns": 107140000000,
+      "phase": "pose_change",
+      "reference": [
+        977,
+        546,
+        682,
+        146
+      ],
+      "reference_area": 0.048018904320987654,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9390038847923279,
+        "bbox": [
+          976.7649536132812,
+          545.7740478515625,
+          678.5044555664062,
+          144.387451171875
+        ]
+      },
+      "pred_area": 0.04724514320408667,
+      "iou": 0.9801636387892718,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 257.1887629746925
+    },
+    {
+      "source_stamp_ns": 107700000000,
+      "phase": "pose_change",
+      "reference": [
+        980,
+        563,
+        689,
+        131
+      ],
+      "reference_area": 0.04352768132716049,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9323787689208984,
+        "bbox": [
+          977.09033203125,
+          562.3638305664062,
+          693.5888671875,
+          127.58990478515625
+        ]
+      },
+      "pred_area": 0.04267695675371215,
+      "iou": 0.9582430684533154,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 257.1597630158067
+    },
+    {
+      "source_stamp_ns": 108180000000,
+      "phase": "pose_change",
+      "reference": [
+        970,
+        570,
+        689,
+        123
+      ],
+      "reference_area": 0.040869502314814815,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.933849573135376,
+        "bbox": [
+          966.6785888671875,
+          569.7885131835938,
+          694.240478515625,
+          124.67266845703125
+        ]
+      },
+      "pred_area": 0.0417403612111445,
+      "iou": 0.9791362874910347,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 257.2226619813591
+    },
+    {
+      "source_stamp_ns": 109664000000,
+      "phase": "pose_change",
+      "reference": [
+        854,
+        569,
+        669,
+        120
+      ],
+      "reference_area": 0.03871527777777778,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9208966493606567,
+        "bbox": [
+          853.5473022460938,
+          569.0182495117188,
+          669.8109741210938,
+          118.32879638671875
+        ]
+      },
+      "pred_area": 0.0382223796172669,
+      "iou": 0.984896021336545,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 244.6272659872193
+    },
+    {
+      "source_stamp_ns": 110452000000,
+      "phase": "pose_change",
+      "reference": [
+        837,
+        567,
+        666,
+        120
+      ],
+      "reference_area": 0.03854166666666667,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.924468457698822,
+        "bbox": [
+          841.4152221679688,
+          565.8246459960938,
+          655.4933471679688,
+          118.73992919921875
+        ]
+      },
+      "pred_area": 0.037535317145680716,
+      "iou": 0.9550425059774454,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 252.34554498456419
+    },
+    {
+      "source_stamp_ns": 111232000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        684,
+        539,
+        625,
+        115
+      ],
+      "reference_area": 0.034661940586419755,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9200352430343628,
+        "bbox": [
+          677.8005981445312,
+          541.3408813476562,
+          623.9581909179688,
+          114.93255615234375
+        ]
+      },
+      "pred_area": 0.03458386854475032,
+      "iou": 0.9405909908187511,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 255.4878179798834
+    },
+    {
+      "source_stamp_ns": 111816000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        671,
+        540,
+        617,
+        110
+      ],
+      "reference_area": 0.03273051697530864,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9240689873695374,
+        "bbox": [
+          666.2247924804688,
+          539.7304077148438,
+          624.4739379882812,
+          111.40399169921875
+        ]
+      },
+      "pred_area": 0.03354981163388548,
+      "iou": 0.9755797538443004,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.6173030124046
+    },
+    {
+      "source_stamp_ns": 112496000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        437,
+        404,
+        462,
+        115
+      ],
+      "reference_area": 0.025622106481481482,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9080818891525269,
+        "bbox": [
+          439.045166015625,
+          404.8012390136719,
+          462.672607421875,
+          113.75387573242188
+        ]
+      },
+      "pred_area": 0.02538136684484162,
+      "iou": 0.9790881388937972,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 248.72305599274114
+    },
+    {
+      "source_stamp_ns": 113028000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        414,
+        411,
+        485,
+        117
+      ],
+      "reference_area": 0.02736545138888889,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9292848110198975,
+        "bbox": [
+          415.4065246582031,
+          411.18658447265625,
+          486.4617004394531,
+          116.16156005859375
+        ]
+      },
+      "pred_area": 0.02725122976070755,
+      "iou": 0.9841760019045457,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.6244000105653
+    },
+    {
+      "source_stamp_ns": 113444000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        404,
+        418,
+        495,
+        119
+      ],
+      "reference_area": 0.028407118055555555,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.91120445728302,
+        "bbox": [
+          404.231689453125,
+          420.0720520019531,
+          497.6575927734375,
+          114.77029418945312
+        ]
+      },
+      "pred_area": 0.02754451597618754,
+      "iou": 0.9586083762747722,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 249.1958680038806
+    },
+    {
+      "source_stamp_ns": 114052000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        403,
+        433,
+        496,
+        118
+      ],
+      "reference_area": 0.028225308641975307,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9187453389167786,
+        "bbox": [
+          407.78118896484375,
+          431.20001220703125,
+          495.3599853515625,
+          119.7978515625
+        ]
+      },
+      "pred_area": 0.028618374804759192,
+      "iou": 0.9675250078000351,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 255.7133160007652
+    },
+    {
+      "source_stamp_ns": 114616000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        412,
+        444,
+        487,
+        117
+      ],
+      "reference_area": 0.02747829861111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.888329267501831,
+        "bbox": [
+          411.434326171875,
+          443.4996032714844,
+          493.4791259765625,
+          116.98635864257812
+        ]
+      },
+      "pred_area": 0.027840627900327996,
+      "iou": 0.9784066091261879,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 274.2603410151787
+    },
+    {
+      "source_stamp_ns": 115152000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        430,
+        457,
+        469,
+        116
+      ],
+      "reference_area": 0.026236496913580248,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9246172904968262,
+        "bbox": [
+          444.14190673828125,
+          457.2242431640625,
+          457.213623046875,
+          114.845947265625
+        ]
+      },
+      "pred_area": 0.025322690799366682,
+      "iou": 0.9554469920989397,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 283.0182439938653
+    },
+    {
+      "source_stamp_ns": 115652000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        458,
+        471,
+        441,
+        114
+      ],
+      "reference_area": 0.024244791666666668,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9230155944824219,
+        "bbox": [
+          456.3310546875,
+          471.19281005859375,
+          446.58966064453125,
+          111.5885009765625
+        ]
+      },
+      "pred_area": 0.02403273089455777,
+      "iou": 0.9668509277577916,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 272.1331909997389
+    },
+    {
+      "source_stamp_ns": 116236000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        509,
+        487,
+        541,
+        110
+      ],
+      "reference_area": 0.028698881172839506,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9253692626953125,
+        "bbox": [
+          490.83526611328125,
+          485.0472106933594,
+          558.5674438476562,
+          111.10488891601562
+        ]
+      },
+      "pred_area": 0.029928421007328627,
+      "iou": 0.9425184928484127,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 267.3655769904144
+    },
+    {
+      "source_stamp_ns": 116744000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        539,
+        500,
+        545,
+        107
+      ],
+      "reference_area": 0.0281225887345679,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9155455827713013,
+        "bbox": [
+          535.3641967773438,
+          501.73663330078125,
+          546.7538452148438,
+          103.57781982421875
+        ]
+      },
+      "pred_area": 0.027310750032726597,
+      "iou": 0.9584845812886618,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 260.0064060243312
+    },
+    {
+      "source_stamp_ns": 117360000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        599,
+        518,
+        540,
+        101
+      ],
+      "reference_area": 0.026302083333333334,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9234055876731873,
+        "bbox": [
+          598.9122924804688,
+          517.736083984375,
+          530.2529907226562,
+          105.80145263671875
+        ]
+      },
+      "pred_area": 0.027055139218471056,
+      "iou": 0.9378551672096797,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 265.41693101171404
+    },
+    {
+      "source_stamp_ns": 117972000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        663,
+        535,
+        542,
+        99
+      ],
+      "reference_area": 0.02587673611111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9260361194610596,
+        "bbox": [
+          662.9741821289062,
+          533.2346801757812,
+          546.4462280273438,
+          101.071044921875
+        ]
+      },
+      "pred_area": 0.026634785522926703,
+      "iou": 0.9715391208552036,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 276.9398959935643
+    },
+    {
+      "source_stamp_ns": 118372000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        679,
+        539,
+        542,
+        99
+      ],
+      "reference_area": 0.02587673611111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9238095283508301,
+        "bbox": [
+          687.8265380859375,
+          537.8853149414062,
+          528.2301025390625,
+          98.69677734375
+        ]
+      },
+      "pred_area": 0.0251420760110745,
+      "iou": 0.9502088403182094,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 248.93934599822387
+    },
+    {
+      "source_stamp_ns": 118888000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        752,
+        553,
+        547,
+        99
+      ],
+      "reference_area": 0.026115451388888888,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9291423559188843,
+        "bbox": [
+          746.8472290039062,
+          550.7724609375,
+          553.2070922851562,
+          97.95648193359375
+        ]
+      },
+      "pred_area": 0.02613340110964836,
+      "iou": 0.9354092522437384,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 260.7293160108384
+    },
+    {
+      "source_stamp_ns": 119252000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        775,
+        555,
+        548,
+        100
+      ],
+      "reference_area": 0.02642746913580247,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9380959868431091,
+        "bbox": [
+          779.8271484375,
+          553.5478515625,
+          536.0164794921875,
+          100.26763916015625
+        ]
+      },
+      "pred_area": 0.025918743706413942,
+      "iou": 0.9530097090182366,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 248.74114102567546
+    },
+    {
+      "source_stamp_ns": 119812000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        827,
+        561,
+        549,
+        102
+      ],
+      "reference_area": 0.027005208333333332,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9021323919296265,
+        "bbox": [
+          821.7540893554688,
+          560.1951293945312,
+          564.1361694335938,
+          101.4371337890625
+        ]
+      },
+      "pred_area": 0.027596622344755344,
+      "iou": 0.9529431711054911,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.1396780044306
+    },
+    {
+      "source_stamp_ns": 120296000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        867,
+        564,
+        555,
+        103
+      ],
+      "reference_area": 0.027567997685185187,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9045262932777405,
+        "bbox": [
+          866.0855712890625,
+          564.0413818359375,
+          562.4696044921875,
+          103.41668701171875
+        ]
+      },
+      "pred_area": 0.028052055864860044,
+      "iou": 0.9819617454104684,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 252.2108160192147
+    },
+    {
+      "source_stamp_ns": 120904000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        1021,
+        565,
+        451,
+        105
+      ],
+      "reference_area": 0.02283709490740741,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9353817701339722,
+        "bbox": [
+          1009.8312377929688,
+          565.197021484375,
+          464.86907958984375,
+          103.45452880859375
+        ]
+      },
+      "pred_area": 0.023192906822266567,
+      "iou": 0.9563059129775787,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 273.924117005663
+    },
+    {
+      "source_stamp_ns": 121432000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        1021,
+        562,
+        478,
+        107
+      ],
+      "reference_area": 0.024665316358024693,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9482954144477844,
+        "bbox": [
+          1010.0256958007812,
+          560.9953002929688,
+          485.26849365234375,
+          108.050537109375
+        ]
+      },
+      "pred_area": 0.025286227518032927,
+      "iou": 0.9606177713295468,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 264.1568899853155
+    },
+    {
+      "source_stamp_ns": 122160000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        1021,
+        549,
+        492,
+        119
+      ],
+      "reference_area": 0.028234953703703703,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9494937658309937,
+        "bbox": [
+          1006.966552734375,
+          548.865478515625,
+          513.047607421875,
+          119.0555419921875
+        ]
+      },
+      "pred_area": 0.029456578399597977,
+      "iou": 0.9572827882323856,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 246.91268798778765
+    },
+    {
+      "source_stamp_ns": 122636000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        1021,
+        538,
+        488,
+        126
+      ],
+      "reference_area": 0.029652777777777778,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9353995323181152,
+        "bbox": [
+          1015.6106567382812,
+          538.916015625,
+          496.30975341796875,
+          120.80108642578125
+        ]
+      },
+      "pred_area": 0.028913366809704005,
+      "iou": 0.9433382376323486,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 247.84120998810977
+    },
+    {
+      "source_stamp_ns": 123316000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        1021,
+        522,
+        463,
+        134
+      ],
+      "reference_area": 0.02991994598765432,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9294916391372681,
+        "bbox": [
+          1018.297119140625,
+          521.6235961914062,
+          468.14990234375,
+          132.53558349609375
+        ]
+      },
+      "pred_area": 0.029922125998634364,
+      "iou": 0.9728274700120227,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 264.48089198675007
+    },
+    {
+      "source_stamp_ns": 123984000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        878,
+        503,
+        561,
+        141
+      ],
+      "reference_area": 0.03814670138888889,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9063266515731812,
+        "bbox": [
+          873.8474731445312,
+          504.911865234375,
+          564.1032104492188,
+          136.9422607421875
+        ]
+      },
+      "pred_area": 0.03725384304149401,
+      "iou": 0.9624857940351039,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 280.12785100145265
+    },
+    {
+      "source_stamp_ns": 124592000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        833,
+        486,
+        549,
+        131
+      ],
+      "reference_area": 0.034683159722222225,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9292845726013184,
+        "bbox": [
+          832.354248046875,
+          488.96392822265625,
+          556.6534423828125,
+          126.71307373046875
+        ]
+      },
+      "pred_area": 0.034015851025739084,
+      "iou": 0.9544056956385631,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 266.88274400657974
+    },
+    {
+      "source_stamp_ns": 125160000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        782,
+        469,
+        534,
+        146
+      ],
+      "reference_area": 0.03759837962962963,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9233835935592651,
+        "bbox": [
+          778.796630859375,
+          470.0514221191406,
+          537.0010986328125,
+          145.63821411132812
+        ]
+      },
+      "pred_area": 0.0377159919852932,
+      "iou": 0.9819103844778602,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 247.99750701640733
+    },
+    {
+      "source_stamp_ns": 125844000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        725,
+        454,
+        519,
+        144
+      ],
+      "reference_area": 0.036041666666666666,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9385942220687866,
+        "bbox": [
+          723.7869262695312,
+          453.4638977050781,
+          516.3886108398438,
+          140.74325561523438
+        ]
+      },
+      "pred_area": 0.035049293138613,
+      "iou": 0.9607407737661872,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 254.47985698701814
+    },
+    {
+      "source_stamp_ns": 126448000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        652,
+        435,
+        502,
+        142
+      ],
+      "reference_area": 0.03437692901234568,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9390754699707031,
+        "bbox": [
+          651.1822509765625,
+          437.02752685546875,
+          501.80615234375,
+          144.10931396484375
+        ]
+      },
+      "pred_area": 0.03487410318171088,
+      "iou": 0.9544090081476588,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.91948298178613
+    },
+    {
+      "source_stamp_ns": 126928000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        588,
+        422,
+        505,
+        137
+      ],
+      "reference_area": 0.033364679783950614,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9091417789459229,
+        "bbox": [
+          588.1222534179688,
+          421.76727294921875,
+          503.54522705078125,
+          136.68438720703125
+        ]
+      },
+      "pred_area": 0.03319192264200494,
+      "iou": 0.9914489511399218,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 259.2669610166922
+    },
+    {
+      "source_stamp_ns": 127440000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        501,
+        405,
+        525,
+        131
+      ],
+      "reference_area": 0.03316695601851852,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.8976255655288696,
+        "bbox": [
+          498.7467956542969,
+          403.5368347167969,
+          537.1122131347656,
+          132.14254760742188
+        ]
+      },
+      "pred_area": 0.03422809422969159,
+      "iou": 0.9643394322007598,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 279.4053249817807
+    },
+    {
+      "source_stamp_ns": 127908000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        423,
+        390,
+        476,
+        131
+      ],
+      "reference_area": 0.030071373456790125,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.8900655508041382,
+        "bbox": [
+          425.13922119140625,
+          391.42822265625,
+          493.23876953125,
+          132.862060546875
+        ]
+      },
+      "pred_area": 0.031603356125350625,
+      "iou": 0.923435511627796,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 272.5076659990009
+    },
+    {
+      "source_stamp_ns": 128460000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        369,
+        381,
+        530,
+        132
+      ],
+      "reference_area": 0.03373842592592593,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9301967620849609,
+        "bbox": [
+          366.7221374511719,
+          383.445556640625,
+          529.2724304199219,
+          127.74884033203125
+        ]
+      },
+      "pred_area": 0.03260703086702388,
+      "iou": 0.9583201715299273,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 294.01665600016713
+    },
+    {
+      "source_stamp_ns": 129064000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        310,
+        370,
+        589,
+        135
+      ],
+      "reference_area": 0.038346354166666666,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.8774558901786804,
+        "bbox": [
+          313.7108459472656,
+          370.5779113769531,
+          608.3035583496094,
+          132.43231201171875
+        ]
+      },
+      "pred_area": 0.03884984887981975,
+      "iou": 0.9388144321947355,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 263.23124798364006
+    },
+    {
+      "source_stamp_ns": 129648000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        270,
+        362,
+        629,
+        138
+      ],
+      "reference_area": 0.041860532407407405,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9343113899230957,
+        "bbox": [
+          270.38232421875,
+          362.7864074707031,
+          631.5277099609375,
+          134.57904052734375
+        ]
+      },
+      "pred_area": 0.04098687947192014,
+      "iou": 0.9702401889414821,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 270.97942601540126
+    },
+    {
+      "source_stamp_ns": 130256000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        263,
+        360,
+        636,
+        140
+      ],
+      "reference_area": 0.04293981481481481,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.931241512298584,
+        "bbox": [
+          264.24188232421875,
+          362.2826843261719,
+          639.8640747070312,
+          135.27081298828125
+        ]
+      },
+      "pred_area": 0.04174138386748382,
+      "iou": 0.9569106126250213,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.1063290126622
+    },
+    {
+      "source_stamp_ns": 130760000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        286,
+        360,
+        613,
+        151
+      ],
+      "reference_area": 0.0446387924382716,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9062540531158447,
+        "bbox": [
+          284.5883483886719,
+          360.4215087890625,
+          669.9536437988281,
+          149.2628173828125
+        ]
+      },
+      "pred_area": 0.048224907595145784,
+      "iou": 0.9053476166331049,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 255.63356798375025
+    },
+    {
+      "source_stamp_ns": 131408000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        318,
+        362,
+        581,
+        151
+      ],
+      "reference_area": 0.042308545524691356,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9151512384414673,
+        "bbox": [
+          317.69219970703125,
+          362.36041259765625,
+          582.2779541015625,
+          149.19158935546875
+        ]
+      },
+      "pred_area": 0.04189379505163136,
+      "iou": 0.9858812198500553,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 251.73437601188198
+    },
+    {
+      "source_stamp_ns": 132216000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        416,
+        373,
+        638,
+        159
+      ],
+      "reference_area": 0.048920717592592596,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9279624819755554,
+        "bbox": [
+          414.58575439453125,
+          373.2293701171875,
+          635.9105834960938,
+          163.72540283203125
+        ]
+      },
+      "pred_area": 0.050209643348789544,
+      "iou": 0.9610946980599432,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 257.83761899219826
+    },
+    {
+      "source_stamp_ns": 132824000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        527,
+        390,
+        614,
+        185
+      ],
+      "reference_area": 0.05477912808641975,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9424700140953064,
+        "bbox": [
+          529.6109619140625,
+          390.9612121582031,
+          612.3359375,
+          184.62869262695312
+        ]
+      },
+      "pred_area": 0.05452101832037263,
+      "iou": 0.9859261177714573,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 267.92354800272733
+    },
+    {
+      "source_stamp_ns": 133444000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        615,
+        407,
+        599,
+        189
+      ],
+      "reference_area": 0.054596354166666666,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9343950748443604,
+        "bbox": [
+          618.7715454101562,
+          407.7374267578125,
+          594.6405639648438,
+          186.1983642578125
+        ]
+      },
+      "pred_area": 0.05339559236670381,
+      "iou": 0.97800655706245,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 284.4567229913082
+    },
+    {
+      "source_stamp_ns": 133940000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        647,
+        415,
+        598,
+        190
+      ],
+      "reference_area": 0.05479359567901235,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9340089559555054,
+        "bbox": [
+          650.5446166992188,
+          417.14080810546875,
+          593.8893432617188,
+          183.7672119140625
+        ]
+      },
+      "pred_area": 0.05263184259099136,
+      "iou": 0.960547340227774,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 269.0423690073658
+    },
+    {
+      "source_stamp_ns": 134712000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        778,
+        454,
+        621,
+        184
+      ],
+      "reference_area": 0.05510416666666667,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.924095630645752,
+        "bbox": [
+          777.8089599609375,
+          451.73236083984375,
+          619.1524658203125,
+          181.1883544921875
+        ]
+      },
+      "pred_area": 0.054100702383180356,
+      "iou": 0.9571557452537672,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 256.93179297377355
+    },
+    {
+      "source_stamp_ns": 135312000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        853,
+        503,
+        656,
+        156
+      ],
+      "reference_area": 0.049351851851851855,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9401829838752747,
+        "bbox": [
+          850.8203125,
+          504.050537109375,
+          660.0032958984375,
+          154.24310302734375
+        ]
+      },
+      "pred_area": 0.04909382540878141,
+      "iou": 0.9828077187644874,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 248.7083000014536
+    },
+    {
+      "source_stamp_ns": 135964000000,
+      "phase": "partial_occlusion",
+      "reference": [
+        1021,
+        510,
+        561,
+        163
+      ],
+      "reference_area": 0.04409866898148148,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9171310067176819,
+        "bbox": [
+          1021.5206909179688,
+          510.2577209472656,
+          561.3726196289062,
+          161.95858764648438
+        ]
+      },
+      "pred_area": 0.04384602460383138,
+      "iou": 0.9911206177884927,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 251.60206502187066
+    },
+    {
+      "source_stamp_ns": 136604000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        1021,
+        535,
+        611,
+        147
+      ],
+      "reference_area": 0.043314525462962966,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9062903523445129,
+        "bbox": [
+          971.3602294921875,
+          536.4619140625,
+          658.2928466796875,
+          143.18316650390625
+        ]
+      },
+      "pred_area": 0.04545546598884458,
+      "iou": 0.8991411175057228,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 253.38310698862188
+    },
+    {
+      "source_stamp_ns": 137348000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        1021,
+        557,
+        636,
+        131
+      ],
+      "reference_area": 0.04017939814814815,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9246407747268677,
+        "bbox": [
+          1014.1880493164062,
+          558.7266235351562,
+          645.1570434570312,
+          126.481201171875
+        ]
+      },
+      "pred_area": 0.03935196653208954,
+      "iou": 0.9522676722170671,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 267.27672200649977
+    },
+    {
+      "source_stamp_ns": 137984000000,
+      "phase": "warmup_or_boundary",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 258.3320159756113
+    },
+    {
+      "source_stamp_ns": 138276000000,
+      "phase": "warmup_or_boundary",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 275.7370089821052
+    },
+    {
+      "source_stamp_ns": 138800000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 271.8127209809609
+    },
+    {
+      "source_stamp_ns": 139008000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 286.6219559800811
+    },
+    {
+      "source_stamp_ns": 139460000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 259.8676429770421
+    },
+    {
+      "source_stamp_ns": 140036000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 259.44503297796473
+    },
+    {
+      "source_stamp_ns": 140292000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 282.4926630128175
+    },
+    {
+      "source_stamp_ns": 140568000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 273.13094498822466
+    },
+    {
+      "source_stamp_ns": 140856000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 256.7442659928929
+    },
+    {
+      "source_stamp_ns": 141536000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 279.3141790025402
+    },
+    {
+      "source_stamp_ns": 141860000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 274.84357499633916
+    },
+    {
+      "source_stamp_ns": 142116000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 241.1498060100712
+    },
+    {
+      "source_stamp_ns": 142568000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 253.2631819776725
+    },
+    {
+      "source_stamp_ns": 142860000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 342.9964369861409
+    },
+    {
+      "source_stamp_ns": 143116000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 284.27798600750975
+    },
+    {
+      "source_stamp_ns": 143380000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 261.2454610061832
+    },
+    {
+      "source_stamp_ns": 143984000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 256.52076001279056
+    },
+    {
+      "source_stamp_ns": 144536000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 261.7404689954128
+    },
+    {
+      "source_stamp_ns": 144956000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 268.14981299685314
+    },
+    {
+      "source_stamp_ns": 145380000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 250.96952100284398
+    },
+    {
+      "source_stamp_ns": 145628000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 262.7764889912214
+    },
+    {
+      "source_stamp_ns": 146124000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 284.2995749961119
+    },
+    {
+      "source_stamp_ns": 146628000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 248.25975301791914
+    },
+    {
+      "source_stamp_ns": 146944000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 252.5183499965351
+    },
+    {
+      "source_stamp_ns": 147252000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 271.16987298359163
+    },
+    {
+      "source_stamp_ns": 147500000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 280.1466769888066
+    },
+    {
+      "source_stamp_ns": 148208000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 273.00331700826064
+    },
+    {
+      "source_stamp_ns": 148792000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 258.3116739988327
+    },
+    {
+      "source_stamp_ns": 149096000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 259.20839500031434
+    },
+    {
+      "source_stamp_ns": 149644000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 245.60218199621886
+    },
+    {
+      "source_stamp_ns": 150180000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 249.4532710115891
+    },
+    {
+      "source_stamp_ns": 150444000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 254.77528900955804
+    },
+    {
+      "source_stamp_ns": 150692000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 246.92651801160537
+    },
+    {
+      "source_stamp_ns": 151336000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 260.90233100694604
+    },
+    {
+      "source_stamp_ns": 151652000000,
+      "phase": "no_target",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 254.18997200904414
+    },
+    {
+      "source_stamp_ns": 152516000000,
+      "phase": "warmup_or_boundary",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 265.160217997618
+    },
+    {
+      "source_stamp_ns": 152836000000,
+      "phase": "warmup_or_boundary",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 278.45542499562725
+    },
+    {
+      "source_stamp_ns": 153084000000,
+      "phase": "warmup_or_boundary",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 269.489808997605
+    },
+    {
+      "source_stamp_ns": 153336000000,
+      "phase": "warmup_or_boundary",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 251.94092199672014
+    },
+    {
+      "source_stamp_ns": 153580000000,
+      "phase": "warmup_or_boundary",
+      "reference": null,
+      "reference_area": 0,
+      "clipped": false,
+      "top": null,
+      "pred_area": 0.0,
+      "iou": 0.0,
+      "correct": false,
+      "joint": false,
+      "cpu_predict_ms": 255.54959697183222
+    },
+    {
+      "source_stamp_ns": 153920000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        482,
+        398,
+        572,
+        112
+      ],
+      "reference_area": 0.03089506172839506,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9169280529022217,
+        "bbox": [
+          484.60894775390625,
+          397.4548645019531,
+          566.5823364257812,
+          113.12603759765625
+        ]
+      },
+      "pred_area": 0.030910115110277223,
+      "iou": 0.9807614684597726,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 282.310797017999
+    },
+    {
+      "source_stamp_ns": 154488000000,
+      "phase": "warmup_or_boundary",
+      "reference": [
+        438,
+        404,
+        576,
+        115
+      ],
+      "reference_area": 0.03194444444444444,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9180936813354492,
+        "bbox": [
+          435.5177307128906,
+          403.94512939453125,
+          575.9309387207031,
+          113.87371826171875
+        ]
+      },
+      "pred_area": 0.03162779584012758,
+      "iou": 0.9806944520119918,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 281.47768700728193
+    },
+    {
+      "source_stamp_ns": 155112000000,
+      "phase": "reentry",
+      "reference": [
+        410,
+        413,
+        576,
+        118
+      ],
+      "reference_area": 0.03277777777777778,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9375396966934204,
+        "bbox": [
+          414.4307556152344,
+          415.4940490722656,
+          573.2597351074219,
+          112.51876831054688
+        ]
+      },
+      "pred_area": 0.031106519732020388,
+      "iou": 0.9435732769029112,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 274.59032597835176
+    },
+    {
+      "source_stamp_ns": 155592000000,
+      "phase": "reentry",
+      "reference": [
+        408,
+        416,
+        573,
+        117
+      ],
+      "reference_area": 0.03233072916666667,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9418131113052368,
+        "bbox": [
+          397.23834228515625,
+          416.725341796875,
+          582.9724731445312,
+          117.3292236328125
+        ]
+      },
+      "pred_area": 0.03298597013568118,
+      "iou": 0.9655554503727412,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 254.98628098284826
+    },
+    {
+      "source_stamp_ns": 156264000000,
+      "phase": "reentry",
+      "reference": [
+        401,
+        435,
+        572,
+        118
+      ],
+      "reference_area": 0.03255015432098765,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9296987056732178,
+        "bbox": [
+          405.7337951660156,
+          432.76190185546875,
+          566.6097717285156,
+          118.0894775390625
+        ]
+      },
+      "pred_area": 0.03226786839889462,
+      "iou": 0.9546041704629126,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 256.3099090184551
+    },
+    {
+      "source_stamp_ns": 156696000000,
+      "phase": "reentry",
+      "reference": [
+        410,
+        442,
+        565,
+        118
+      ],
+      "reference_area": 0.03215181327160494,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9186131954193115,
+        "bbox": [
+          404.7618713378906,
+          444.448974609375,
+          572.6745300292969,
+          114.07891845703125
+        ]
+      },
+      "pred_area": 0.03150563802740686,
+      "iou": 0.9542395413202018,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 260.089691990288
+    },
+    {
+      "source_stamp_ns": 157148000000,
+      "phase": "reentry",
+      "reference": [
+        435,
+        461,
+        562,
+        115
+      ],
+      "reference_area": 0.031168016975308643,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9432954788208008,
+        "bbox": [
+          449.50103759765625,
+          461.8077697753906,
+          547.612060546875,
+          112.79183959960938
+        ]
+      },
+      "pred_area": 0.029786926936735486,
+      "iou": 0.9553029364178836,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 257.9469489865005
+    },
+    {
+      "source_stamp_ns": 157812000000,
+      "phase": "reentry",
+      "reference": [
+        467,
+        474,
+        554,
+        113
+      ],
+      "reference_area": 0.030190007716049384,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9242074489593506,
+        "bbox": [
+          461.3114318847656,
+          475.9420166015625,
+          555.4536437988281,
+          110.87109375
+        ]
+      },
+      "pred_area": 0.029698954964987933,
+      "iou": 0.9639483589558251,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 287.28610498365015
+    },
+    {
+      "source_stamp_ns": 158364000000,
+      "phase": "reentry",
+      "reference": [
+        524,
+        493,
+        542,
+        109
+      ],
+      "reference_area": 0.028490547839506174,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9370007514953613,
+        "bbox": [
+          524.1600952148438,
+          494.3521728515625,
+          539.7516479492188,
+          108.20819091796875
+        ]
+      },
+      "pred_area": 0.028166256447519925,
+      "iou": 0.9784884585720273,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 261.16941100917757
+    },
+    {
+      "source_stamp_ns": 158956000000,
+      "phase": "reentry",
+      "reference": [
+        571,
+        510,
+        544,
+        104
+      ],
+      "reference_area": 0.02728395061728395,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9485134482383728,
+        "bbox": [
+          572.1021118164062,
+          513.0579833984375,
+          545.6956176757812,
+          99.58026123046875
+        ]
+      },
+      "pred_area": 0.02620587970701982,
+      "iou": 0.9508802247486525,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 291.5417949843686
+    },
+    {
+      "source_stamp_ns": 159440000000,
+      "phase": "reentry",
+      "reference": [
+        615,
+        524,
+        544,
+        100
+      ],
+      "reference_area": 0.026234567901234566,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9327317476272583,
+        "bbox": [
+          629.7495727539062,
+          524.458251953125,
+          527.0220336914062,
+          98.44732666015625
+        ]
+      },
+      "pred_area": 0.025021175881518972,
+      "iou": 0.9537483512484879,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 293.87584899086505
+    },
+    {
+      "source_stamp_ns": 160080000000,
+      "phase": "reentry",
+      "reference": [
+        665,
+        536,
+        544,
+        99
+      ],
+      "reference_area": 0.025972222222222223,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9334431886672974,
+        "bbox": [
+          672.3687744140625,
+          533.653076171875,
+          528.75,
+          100.37823486328125
+        ]
+      },
+      "pred_area": 0.02559557855129242,
+      "iou": 0.940779279163277,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 298.46275100135244
+    },
+    {
+      "source_stamp_ns": 160632000000,
+      "phase": "reentry",
+      "reference": [
+        724,
+        547,
+        543,
+        100
+      ],
+      "reference_area": 0.02618634259259259,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9459972381591797,
+        "bbox": [
+          721.7988891601562,
+          544.8026733398438,
+          537.7241821289062,
+          99.85968017578125
+        ]
+      },
+      "pred_area": 0.02589552703037043,
+      "iou": 0.9390253150451328,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 280.72744398377836
+    },
+    {
+      "source_stamp_ns": 161268000000,
+      "phase": "reentry",
+      "reference": [
+        783,
+        556,
+        550,
+        101
+      ],
+      "reference_area": 0.026789158950617283,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9378329515457153,
+        "bbox": [
+          784.3327026367188,
+          555.3555908203125,
+          551.4074096679688,
+          100.3287353515625
+        ]
+      },
+      "pred_area": 0.026679209141333066,
+      "iou": 0.9735673079541193,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 290.23626100388356
+    },
+    {
+      "source_stamp_ns": 161768000000,
+      "phase": "reentry",
+      "reference": [
+        819,
+        561,
+        552,
+        101
+      ],
+      "reference_area": 0.026886574074074073,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9390652179718018,
+        "bbox": [
+          832.5794677734375,
+          560.3345947265625,
+          531.64599609375,
+          100.10888671875
+        ]
+      },
+      "pred_area": 0.02566670948949953,
+      "iou": 0.9423048311166464,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 281.8241659842897
+    },
+    {
+      "source_stamp_ns": 162376000000,
+      "phase": "reentry",
+      "reference": [
+        868,
+        565,
+        551,
+        102
+      ],
+      "reference_area": 0.02710358796296296,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9269973039627075,
+        "bbox": [
+          856.8526611328125,
+          565.1435546875,
+          570.489990234375,
+          101.761962890625
+        ]
+      },
+      "pred_area": 0.02799680807084466,
+      "iou": 0.963659263270049,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 266.79052799590863
+    },
+    {
+      "source_stamp_ns": 162920000000,
+      "phase": "reentry",
+      "reference": [
+        899,
+        565,
+        557,
+        105
+      ],
+      "reference_area": 0.02820457175925926,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9315487146377563,
+        "bbox": [
+          897.8118896484375,
+          565.4317016601562,
+          556.0294189453125,
+          102.217041015625
+        ]
+      },
+      "pred_area": 0.027409183025765404,
+      "iou": 0.967713306568493,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 315.26062299963087
+    },
+    {
+      "source_stamp_ns": 163560000000,
+      "phase": "reentry",
+      "reference": [
+        920,
+        564,
+        561,
+        106
+      ],
+      "reference_area": 0.028677662037037036,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9328135251998901,
+        "bbox": [
+          905.272705078125,
+          564.6464233398438,
+          579.4661865234375,
+          103.97491455078125
+        ]
+      },
+      "pred_area": 0.029055723007736053,
+      "iou": 0.9502151614551987,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 324.9049309815746
+    },
+    {
+      "source_stamp_ns": 164204000000,
+      "phase": "reentry",
+      "reference": [
+        936,
+        558,
+        571,
+        110
+      ],
+      "reference_area": 0.03029031635802469,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9358018636703491,
+        "bbox": [
+          943.2696533203125,
+          558.4295043945312,
+          562.212646484375,
+          109.679443359375
+        ]
+      },
+      "pred_area": 0.02973725410687082,
+      "iou": 0.9798105897742759,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 345.46449698973447
+    },
+    {
+      "source_stamp_ns": 164836000000,
+      "phase": "reentry",
+      "reference": [
+        941,
+        546,
+        572,
+        121
+      ],
+      "reference_area": 0.03337770061728395,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9405259490013123,
+        "bbox": [
+          951.8778076171875,
+          544.49755859375,
+          562.6981201171875,
+          122.64111328125
+        ]
+      },
+      "pred_area": 0.03328024879072068,
+      "iou": 0.9654416781058716,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 505.3589019807987
+    },
+    {
+      "source_stamp_ns": 165576000000,
+      "phase": "reentry",
+      "reference": [
+        923,
+        527,
+        571,
+        132
+      ],
+      "reference_area": 0.036348379629629626,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9176210165023804,
+        "bbox": [
+          928.8175048828125,
+          528.4052124023438,
+          572.3197021484375,
+          131.3197021484375
+        ]
+      },
+      "pred_area": 0.036244624237951044,
+      "iou": 0.9620813834556723,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 832.1920619928278
+    },
+    {
+      "source_stamp_ns": 166176000000,
+      "phase": "reentry",
+      "reference": [
+        875,
+        502,
+        560,
+        141
+      ],
+      "reference_area": 0.038078703703703705,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9143737554550171,
+        "bbox": [
+          873.6758422851562,
+          503.7505187988281,
+          564.3004760742188,
+          136.47341918945312
+        ]
+      },
+      "pred_area": 0.03713928212774152,
+      "iou": 0.9607554046550297,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 487.98518598778173
+    },
+    {
+      "source_stamp_ns": 166804000000,
+      "phase": "reentry",
+      "reference": [
+        810,
+        478,
+        543,
+        145
+      ],
+      "reference_area": 0.03797019675925926,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9280807971954346,
+        "bbox": [
+          809.262451171875,
+          479.8956298828125,
+          544.5179443359375,
+          141.08660888671875
+        ]
+      },
+      "pred_area": 0.037048702857023774,
+      "iou": 0.9703716550577042,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 365.8438410202507
+    },
+    {
+      "source_stamp_ns": 167404000000,
+      "phase": "reentry",
+      "reference": [
+        736,
+        457,
+        522,
+        144
+      ],
+      "reference_area": 0.03625,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9332689046859741,
+        "bbox": [
+          735.5767822265625,
+          457.8858947753906,
+          520.0482177734375,
+          137.68832397460938
+        ]
+      },
+      "pred_area": 0.03453152367438622,
+      "iou": 0.9510812287300747,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 280.49671798362397
+    },
+    {
+      "source_stamp_ns": 167864000000,
+      "phase": "reentry",
+      "reference": [
+        673,
+        440,
+        504,
+        143
+      ],
+      "reference_area": 0.034756944444444444,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.937603771686554,
+        "bbox": [
+          673.724609375,
+          444.1401672363281,
+          504.331787109375,
+          140.76058959960938
+        ]
+      },
+      "pred_area": 0.034235165753925684,
+      "iou": 0.9550056313372999,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 285.35482101142406
+    },
+    {
+      "source_stamp_ns": 168384000000,
+      "phase": "reentry",
+      "reference": [
+        616,
+        427,
+        500,
+        140
+      ],
+      "reference_area": 0.03375771604938271,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9267971515655518,
+        "bbox": [
+          613.8304443359375,
+          428.8453674316406,
+          504.3570556640625,
+          135.20303344726562
+        ]
+      },
+      "pred_area": 0.03288512917935602,
+      "iou": 0.9576765964828482,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 298.7041180022061
+    },
+    {
+      "source_stamp_ns": 168916000000,
+      "phase": "reentry",
+      "reference": [
+        537,
+        411,
+        514,
+        134
+      ],
+      "reference_area": 0.03321566358024691,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9209260940551758,
+        "bbox": [
+          535.0450439453125,
+          410.71014404296875,
+          514.705810546875,
+          133.20428466796875
+        ]
+      },
+      "pred_area": 0.03306376316953295,
+      "iou": 0.9836466047984221,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 303.38232198846526
+    },
+    {
+      "source_stamp_ns": 169380000000,
+      "phase": "reentry",
+      "reference": [
+        472,
+        400,
+        536,
+        130
+      ],
+      "reference_area": 0.033603395061728394,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9193307161331177,
+        "bbox": [
+          472.6634216308594,
+          398.1290588378906,
+          536.1691589355469,
+          132.76736450195312
+        ]
+      },
+      "pred_area": 0.03432955543938146,
+      "iou": 0.9764528072063936,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 294.242819014471
+    },
+    {
+      "source_stamp_ns": 170016000000,
+      "phase": "reentry",
+      "reference": [
+        381,
+        383,
+        576,
+        132
+      ],
+      "reference_area": 0.03666666666666667,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.928816020488739,
+        "bbox": [
+          384.059326171875,
+          387.3988037109375,
+          574.62158203125,
+          127.1737060546875
+        ]
+      },
+      "pred_area": 0.03524149120655946,
+      "iou": 0.9556332291721188,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 296.91887498483993
+    },
+    {
+      "source_stamp_ns": 170568000000,
+      "phase": "reentry",
+      "reference": [
+        320,
+        372,
+        607,
+        134
+      ],
+      "reference_area": 0.039225501543209876,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9272806644439697,
+        "bbox": [
+          321.24462890625,
+          374.7919921875,
+          606.2999267578125,
+          127.9127197265625
+        ]
+      },
+      "pred_area": 0.03740040152469495,
+      "iou": 0.9518001278659932,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 271.20039900182746
+    },
+    {
+      "source_stamp_ns": 171304000000,
+      "phase": "reentry",
+      "reference": [
+        276,
+        363,
+        634,
+        137
+      ],
+      "reference_area": 0.041887538580246915,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9360592365264893,
+        "bbox": [
+          276.9666748046875,
+          363.5058288574219,
+          634.0325317382812,
+          135.70751953125
+        ]
+      },
+      "pred_area": 0.04149449372314848,
+      "iou": 0.9875138228496071,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 250.03632000880316
+    },
+    {
+      "source_stamp_ns": 172016000000,
+      "phase": "reentry",
+      "reference": [
+        263,
+        360,
+        650,
+        140
+      ],
+      "reference_area": 0.04388503086419753,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9352061748504639,
+        "bbox": [
+          264.39111328125,
+          362.3178405761719,
+          649.9347534179688,
+          135.5635986328125
+        ]
+      },
+      "pred_area": 0.04249011094225959,
+      "iou": 0.9643343521423451,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 256.84327000635676
+    },
+    {
+      "source_stamp_ns": 172552000000,
+      "phase": "reentry",
+      "reference": [
+        268,
+        361,
+        654,
+        141
+      ],
+      "reference_area": 0.04447048611111111,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9352781772613525,
+        "bbox": [
+          265.7859191894531,
+          361.8741760253906,
+          653.7273254394531,
+          140.2965087890625
+        ]
+      },
+      "pred_area": 0.044230160811712264,
+      "iou": 0.9855131543224231,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 252.41697000456043
+    },
+    {
+      "source_stamp_ns": 173120000000,
+      "phase": "reentry",
+      "reference": [
+        306,
+        361,
+        655,
+        157
+      ],
+      "reference_area": 0.049592496141975306,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9263767004013062,
+        "bbox": [
+          306.1029968261719,
+          362.7267150878906,
+          658.3938903808594,
+          151.72824096679688
+        ]
+      },
+      "pred_area": 0.048175610942695735,
+      "iou": 0.9613100765992652,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 290.90333299245685
+    },
+    {
+      "source_stamp_ns": 173648000000,
+      "phase": "reentry",
+      "reference": [
+        349,
+        365,
+        651,
+        166
+      ],
+      "reference_area": 0.05211516203703704,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9348134994506836,
+        "bbox": [
+          350.30328369140625,
+          366.0345153808594,
+          649.0988159179688,
+          161.47225952148438
+        ]
+      },
+      "pred_area": 0.0505456464404873,
+      "iou": 0.9698837049487763,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 270.46517000417225
+    },
+    {
+      "source_stamp_ns": 174276000000,
+      "phase": "reentry",
+      "reference": [
+        442,
+        376,
+        632,
+        179
+      ],
+      "reference_area": 0.05455632716049383,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9332234859466553,
+        "bbox": [
+          440.9704284667969,
+          375.20672607421875,
+          634.7500305175781,
+          174.50726318359375
+        ]
+      },
+      "pred_area": 0.053418446485014065,
+      "iou": 0.9621239449790127,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 264.6751409920398
+    },
+    {
+      "source_stamp_ns": 174764000000,
+      "phase": "reentry",
+      "reference": [
+        521,
+        389,
+        615,
+        185
+      ],
+      "reference_area": 0.054868344907407406,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9434421062469482,
+        "bbox": [
+          521.7286376953125,
+          389.10662841796875,
+          613.9705810546875,
+          181.242431640625
+        ]
+      },
+      "pred_area": 0.05366392798329427,
+      "iou": 0.9780489656441135,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 277.7506329875905
+    },
+    {
+      "source_stamp_ns": 175488000000,
+      "phase": "reentry",
+      "reference": [
+        632,
+        411,
+        598,
+        190
+      ],
+      "reference_area": 0.05479359567901235,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9302687644958496,
+        "bbox": [
+          632.6019287109375,
+          409.60284423828125,
+          599.3345947265625,
+          186.43914794921875
+        ]
+      },
+      "pred_area": 0.053886685560045645,
+      "iou": 0.9627927833506805,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 273.1042279920075
+    },
+    {
+      "source_stamp_ns": 176072000000,
+      "phase": "reentry",
+      "reference": [
+        712,
+        433,
+        602,
+        188
+      ],
+      "reference_area": 0.054579475308641975,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9312278032302856,
+        "bbox": [
+          712.5968017578125,
+          435.2559814453125,
+          603.3314208984375,
+          179.77972412109375
+        ]
+      },
+      "pred_area": 0.05230842804914573,
+      "iou": 0.9524099021854793,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 279.7264699765947
+    },
+    {
+      "source_stamp_ns": 176680000000,
+      "phase": "reentry",
+      "reference": [
+        801,
+        462,
+        631,
+        182
+      ],
+      "reference_area": 0.05538290895061728,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9316021203994751,
+        "bbox": [
+          802.0431518554688,
+          462.10125732421875,
+          633.1672973632812,
+          180.93438720703125
+        ]
+      },
+      "pred_area": 0.055247751228760335,
+      "iou": 0.9875065986234366,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 252.46196202351712
+    },
+    {
+      "source_stamp_ns": 177376000000,
+      "phase": "reentry",
+      "reference": [
+        863,
+        489,
+        661,
+        172
+      ],
+      "reference_area": 0.05482831790123457,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9530206918716431,
+        "bbox": [
+          864.2730102539062,
+          488.3540954589844,
+          662.2689819335938,
+          169.13516235351562
+        ]
+      },
+      "pred_area": 0.054018601360453264,
+      "iou": 0.9703953953352326,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 258.70230299187824
+    },
+    {
+      "source_stamp_ns": 178052000000,
+      "phase": "reentry",
+      "reference": [
+        910,
+        516,
+        686,
+        159
+      ],
+      "reference_area": 0.05260127314814815,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.934770941734314,
+        "bbox": [
+          905.8284301757812,
+          517.9563598632812,
+          689.2417602539062,
+          154.601806640625
+        ]
+      },
+      "pred_area": 0.05138793467757447,
+      "iou": 0.9653127948122928,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 298.8308970234357
+    },
+    {
+      "source_stamp_ns": 178532000000,
+      "phase": "reentry",
+      "reference": [
+        934,
+        536,
+        700,
+        147
+      ],
+      "reference_area": 0.049623842592592594,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9394749402999878,
+        "bbox": [
+          938.4702758789062,
+          537.492431640625,
+          693.7208862304688,
+          143.9578857421875
+        ]
+      },
+      "pred_area": 0.0481609722593243,
+      "iou": 0.970520817074197,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 267.25918700685725
+    },
+    {
+      "source_stamp_ns": 179128000000,
+      "phase": "reentry",
+      "reference": [
+        949,
+        554,
+        706,
+        133
+      ],
+      "reference_area": 0.04528260030864197,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9240837693214417,
+        "bbox": [
+          944.158447265625,
+          555.2547607421875,
+          713.4158935546875,
+          130.34027099609375
+        ]
+      },
+      "pred_area": 0.04484318137482559,
+      "iou": 0.9700166493622223,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 281.45540901459754
+    },
+    {
+      "source_stamp_ns": 179780000000,
+      "phase": "reentry",
+      "reference": [
+        955,
+        567,
+        700,
+        123
+      ],
+      "reference_area": 0.04152199074074074,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9399943351745605,
+        "bbox": [
+          948.41748046875,
+          566.7076416015625,
+          706.4832763671875,
+          123.07720947265625
+        ]
+      },
+      "pred_area": 0.0419328656415764,
+      "iou": 0.9864825486018342,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 281.61770800943486
+    },
+    {
+      "source_stamp_ns": 180288000000,
+      "phase": "reentry",
+      "reference": [
+        927,
+        573,
+        702,
+        123
+      ],
+      "reference_area": 0.041640625,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9334374070167542,
+        "bbox": [
+          935.6923828125,
+          574.2422485351562,
+          688.587158203125,
+          121.972412109375
+        ]
+      },
+      "pred_area": 0.04050377924072867,
+      "iou": 0.9693274187575174,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 286.26170600182377
+    },
+    {
+      "source_stamp_ns": 180868000000,
+      "phase": "reentry",
+      "reference": [
+        894,
+        574,
+        694,
+        122
+      ],
+      "reference_area": 0.040831404320987655,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9232800006866455,
+        "bbox": [
+          890.5667724609375,
+          575.9696044921875,
+          692.807373046875,
+          117.359619140625
+        ]
+      },
+      "pred_area": 0.03921084560117581,
+      "iou": 0.951026331880121,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 260.6630339869298
+    },
+    {
+      "source_stamp_ns": 181548000000,
+      "phase": "reentry",
+      "reference": [
+        847,
+        571,
+        680,
+        121
+      ],
+      "reference_area": 0.03967978395061728,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9243033528327942,
+        "bbox": [
+          851.0771484375,
+          572.8107299804688,
+          675.5855712890625,
+          117.7305908203125
+        ]
+      },
+      "pred_area": 0.03835700639348943,
+      "iou": 0.9666636905388877,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 261.2988509936258
+    },
+    {
+      "source_stamp_ns": 181988000000,
+      "phase": "reentry",
+      "reference": [
+        814,
+        567,
+        670,
+        121
+      ],
+      "reference_area": 0.03909625771604938,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9337466955184937,
+        "bbox": [
+          810.8792724609375,
+          566.0486450195312,
+          668.0943603515625,
+          119.3599853515625
+        ]
+      },
+      "pred_area": 0.03845666139324075,
+      "iou": 0.9593482283013359,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 265.4873399878852
+    },
+    {
+      "source_stamp_ns": 182560000000,
+      "phase": "reentry",
+      "reference": [
+        750,
+        558,
+        646,
+        118
+      ],
+      "reference_area": 0.03676118827160494,
+      "clipped": false,
+      "top": {
+        "class_id": 0,
+        "confidence": 0.9277323484420776,
+        "bbox": [
+          749.8483276367188,
+          559.4288940429688,
+          637.9413452148438,
+          118.117919921875
+        ]
+      },
+      "pred_area": 0.03633888152437313,
+      "iou": 0.9626502927773573,
+      "correct": true,
+      "joint": true,
+      "cpu_predict_ms": 274.8220509965904
+    }
+  ]
+}

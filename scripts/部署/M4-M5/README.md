@@ -99,3 +99,7 @@ python3 "$TOOLS/export/export_verified_drone.py" --weights /实际原始best.pt 
   --output-dir /全新导出目录 --acknowledge-third-party-pickle
 ```
 适配器未实际重导出，不能沿用原验收；完整原始许可在内部ZIP，仓库不再复制。HF Apache与ONNX AGPL声明均保留，未自行解决许可差异或给团队指定LICENSE。另一台VM的首次安装/构建/实时启动还需实际确认。
+
+## 可选的新仿真模型（2026-12-07）
+
+本目录原入口仍对应原验收模型。需要本次微调模型时，按[日期模型说明](../../../design_module/M4/模块说明文档/模型更新-20261207.md)执行`download-finetuned.py`，再用M0-M4原组合入口显式指定新日期模型；不覆盖原模型、不重建环境。

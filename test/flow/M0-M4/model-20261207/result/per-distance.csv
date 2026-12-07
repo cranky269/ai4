@@ -1,0 +1,6 @@
+phase,camera_frames,processed,correct,empty,unprocessed_camera
+far_050,29,28,28,0,1
+far_090,33,28,28,0,5
+far_130,33,22,21,1,11
+far_150,39,29,22,7,10
+far_170,36,32,17,15,4

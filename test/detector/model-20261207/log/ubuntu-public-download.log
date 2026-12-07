@@ -1,0 +1,2 @@
+Scratch model destination only; dependencies imported from existing environment, no pip.
+新模型获取失败；未覆盖旧模型或环境：<urlopen error [Errno 111] Connection refused>

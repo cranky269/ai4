@@ -1,0 +1,16 @@
+
+==================================== ERRORS ====================================
+_______________ ERROR collecting test/detector/test_detector.py ________________
+ImportError while importing test module '/home/demo/m4-update-check.kOfNeR/test/detector/test_detector.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.8/importlib/__init__.py:127: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+test/detector/test_detector.py:22: in <module>
+    import detector
+E   ModuleNotFoundError: No module named 'detector'
+----- generated xml file: /home/demo/m4-update-check.kOfNeR/regression.xml -----
+=========================== short test summary info ============================
+ERROR test/detector/test_detector.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 4.53s

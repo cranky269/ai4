@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "/camera/camera_info": 1037,
+    "/camera/image_raw": 1037,
+    "/clock": 121356,
+    "/detections": 941,
+    "/detector/debug_image": 941,
+    "/gazebo/model_states": 121306,
+    "/visual/tracks": 938
+  },
+  "duration_sim": 541.1320000000001,
+  "all_camera_headers_checked": true,
+  "selected_raw_debug_images_read": true,
+  "saved_samples": 154
+}

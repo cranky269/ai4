@@ -1,0 +1,78 @@
+{
+  "release_url": "https://github.com/YYSY-FISH7/ai4/releases/tag/m4-drone-finetuned-20261207",
+  "source_tag": "m4-drone-finetuned-20261207",
+  "tag_source_commit": "7b6037e7876709edf531a45747d2ddae2ea53b19",
+  "prerelease": true,
+  "public_download": {
+    "release_url": "https://github.com/YYSY-FISH7/ai4/releases/tag/m4-drone-finetuned-20261207",
+    "verified": [
+      {
+        "name": "yolo11s-drone-finetuned-20261207.onnx",
+        "bytes": 37746783,
+        "sha256": "7e0b116990b28aa6011bddf4114fe040528065041e02539cd01dcd6698cdbd1c",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/yolo11s-drone-finetuned-20261207.onnx",
+        "authorization_header_used": false
+      },
+      {
+        "name": "yolo11s-drone-finetuned-20261207.pt",
+        "bytes": 49179753,
+        "sha256": "7a7b10951f1fa5b2669df86d5d91c66bd76120246663c4aac960616934a8317f",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/yolo11s-drone-finetuned-20261207.pt",
+        "authorization_header_used": false
+      },
+      {
+        "name": "m4-data-20261207.tar.gz",
+        "bytes": 32064950,
+        "sha256": "a27d3d32051471a73e5dc83115c5d378bea689aeca1ce59d14bdadafe25cd140",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/m4-data-20261207.tar.gz",
+        "authorization_header_used": false
+      },
+      {
+        "name": "evidence.tar.gz",
+        "bytes": 27097263,
+        "sha256": "9a2e02f9dd5f9d4ee538e78d9f9012c5cba7fc3efb7419c42324dfff3eaffb52",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/evidence.tar.gz",
+        "authorization_header_used": false
+      },
+      {
+        "name": "MODEL_SOURCE_LICENSE.md",
+        "bytes": 7997,
+        "sha256": "f185bae95b511e6c66f2587656958e45b9dc1e8a14723877e796ecfbe1c155df",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/MODEL_SOURCE_LICENSE.md",
+        "authorization_header_used": false
+      },
+      {
+        "name": "UPSTREAM_MODEL_CARD.md",
+        "bytes": 1512,
+        "sha256": "0f9efeab6351bd1b60dd1e6528c3f144a14c67d2e8ac33719e880e98ce4cf27a",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/UPSTREAM_MODEL_CARD.md",
+        "authorization_header_used": false
+      },
+      {
+        "name": "ONNX_METADATA.json",
+        "bytes": 727,
+        "sha256": "3d791394f46cd4367ed2f75a744b4688a19be5a38f42ca026265bfd69f2306a1",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/ONNX_METADATA.json",
+        "authorization_header_used": false
+      },
+      {
+        "name": "ULTRALYTICS_LICENSE.txt",
+        "bytes": 34523,
+        "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/ULTRALYTICS_LICENSE.txt",
+        "authorization_header_used": false
+      },
+      {
+        "name": "SHA256SUMS",
+        "bytes": 740,
+        "sha256": "7ffa376146484503aa2850eda7f664ab0008db01afda03a714ee77d1833f68bd",
+        "public_url": "https://github.com/YYSY-FISH7/ai4/releases/download/m4-drone-finetuned-20261207/SHA256SUMS",
+        "authorization_header_used": false
+      }
+    ],
+    "all_sizes_and_sha256_match": true,
+    "note": "Upload checks passed first; initial download used draft untagged URLs and returned404. Final published URLs were refreshed; all downloads below are unauthenticated."
+  },
+  "raw_models_unchanged": true,
+  "core_algorithms_unchanged": true
+}
